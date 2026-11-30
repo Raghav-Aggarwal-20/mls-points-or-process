@@ -54,7 +54,9 @@ def main(refresh: bool = False):
     rtab.to_csv(OUT / "persistence_summary.csv", index=False)
     sens.to_csv(OUT / "persistence_sensitivity.csv", index=False)
     proj.to_csv(OUT / "projection.csv", index=False)
-    pgames.to_csv(OUT / "playoff_games.csv", index=False)
+    pgames[["game_id", "season_name", "date_time_utc", "home_team", "away_team", "home_score", "away_score",
+            "home_penalties", "away_penalties", "shootout", "home_won", "home_ppg", "away_ppg",
+            "home_xgd_pg", "away_xgd_pg"]].round(4).to_csv(OUT / "playoff_games.csv", index=False)
     ptest.round(3).to_csv(OUT / "playoff_test.csv", index=False)
     venue.round(3).to_csv(OUT / "playoff_by_venue.csv", index=False)
     after.to_csv(OUT / "nashville_after_memo.csv", index=False)

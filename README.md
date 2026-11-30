@@ -98,7 +98,7 @@ The original version of this analysis was written on 2026-10-21, before the last
 | Last 4 regular-season games | 5 / 8.3 | 2 / 5.5 |
 | Playoffs vs FC Cincinnati (2 games) | 0 / 3.3 | 1 / 1.2 |
 
-Shot goals only. ASA records no shot goal for Cincinnati in the first game, so its 1-0 winner was an own goal. The finishing cooled as expected. The defence and goalkeeping held through the regular season and in the playoffs, but Nashville scored no goals from 3.3 xG across two games. That is the short-sample risk in a knockout round: the better side on chance quality lost both games.
+Shot goals only, so Cincinnati's Game 1 winner, a 6th-minute Nashville own goal, is not in these columns. The finishing cooled as expected. The defence and goalkeeping held through the regular season and in the playoffs, but Nashville scored no goals from 3.3 xG across two games. That is the short-sample risk in a knockout round: the better side on chance quality lost both games.
 
 ## Method
 

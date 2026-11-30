@@ -53,6 +53,7 @@ def decompose(t: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
     ts = team_seasons(t)
     cur = ts[ts.season_name == SEASON].copy()
     cur.insert(0, "team", cur.team_id.map(teams))
+    cur.insert(1, "team_name", cur.team_id.map(t["teams"].set_index("team_id").team_name))
     cur["is_nashville"] = cur.team_id == NSH
     for c, asc in [("points", False), ("xpoints", False), ("xgoal_difference_pg", False),
                    ("goals_against", True), ("xgoals_against", True), ("xgoals_for", False),
@@ -70,7 +71,7 @@ def decompose(t: dict) -> tuple[pd.DataFrame, pd.DataFrame]:
     ], columns=["component", "goals", "type"])
     parts["per_game"] = parts.goals / n.count_games
     parts["share_of_gd"] = parts.goals / n.goal_difference
-    team_cols = ["team", "team_id", "is_nashville", "count_games", "points", "xpoints", "points_minus_xpoints",
+    team_cols = ["team", "team_name", "team_id", "is_nashville", "count_games", "points", "xpoints", "points_minus_xpoints",
                  "goals_for", "xgoals_for", "goals_against", "xgoals_against", "xgoals_gk_faced",
                  "goal_difference", "xgoal_difference", "finishing", "opp_shooting", "goalkeeping",
                  "shots_for", "shots_against"] + [c for c in cur.columns if c.endswith("_pg") or c.startswith("rank_")]
