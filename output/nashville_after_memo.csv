@@ -1,0 +1,7 @@
+date,stage,opponent,venue,nsh_score,opp_score,nsh_shot_goals,opp_shot_goals,nsh_xg,opp_xg,opponent_name
+2026-10-24,Regular season,MTL,away,2,0,2,0,2.169,0.741,CF Montréal
+2026-10-29,Regular season,PHI,home,0,0,0,0,1.246,0.731,Philadelphia Union
+2026-11-01,Regular season,NYRB,home,3,2,1,2,2.981,2.797,New York Red Bulls
+2026-11-07,Regular season,CIN,away,2,0,2,0,1.879,1.191,FC Cincinnati
+2026-11-22,Playoffs,CIN,home,0,1,0,0,2.311,0.375,FC Cincinnati
+2026-11-28,Playoffs,CIN,away,0,1,0,1,0.944,0.874,FC Cincinnati

@@ -121,3 +121,42 @@ def league_context(team: pd.DataFrame, path: Path, as_of: str):
            "Source: American Soccer Analysis xPoints: each match simulated from both teams' shot xG.")
     fig.savefig(path)
     plt.close(fig)
+
+
+def playoff_predictors(test: pd.DataFrame, venue: pd.DataFrame, path: Path):
+    """Win rate with 95% CI: overall predictors on top, the venue split below."""
+    top = test[test.predictor.isin(["Home team", "More regular-season points per game",
+                                    "Better regular-season xG difference per game"])]
+    rows = [("Home team", *top.iloc[0][["win_rate", "ci_low", "ci_high", "games"]], INK2),
+            ("Team with more points per game", *top.iloc[1][["win_rate", "ci_low", "ci_high", "games"]], ORANGE),
+            ("Team with better xG difference", *top.iloc[2][["win_rate", "ci_low", "ci_high", "games"]], BLUE),
+            None]
+    rows += [(r.home_team.replace("Home team", "Home team,"), r.home_win_rate, r.ci_low, r.ci_high, r.games, INK2)
+             for r in venue.itertuples()]
+    fig, ax = plt.subplots(figsize=(8.5, 4.8))
+    y = 0
+    ticks, labels = [], []
+    for r in rows:
+        y -= 1
+        if r is None:
+            ax.axhline(y, color=GRID, lw=0.8)
+            continue
+        lab, p, lo, hi, n, c = r
+        ax.plot([lo, hi], [y, y], color=c, lw=2, solid_capstyle="round", zorder=3)
+        ax.scatter(p, y, s=70, color=c, edgecolor=SURFACE, lw=1.5, zorder=4)
+        ax.text(hi + 0.012, y, f"{p:.0%}  (n={n:.0f})", va="center", fontsize=9, color=INK)
+        ticks.append(y)
+        labels.append(lab)
+    ax.axvline(0.5, color=AXIS, lw=1)
+    ax.set_yticks(ticks, labels)
+    ax.tick_params(axis="y", colors=INK2, length=0)
+    ax.set_xlim(0.25, 1.0)
+    ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
+    ax.set_xlabel("Share of playoff games won (95% interval)")
+    ax.grid(axis="y", visible=False)
+    _title(fig, "In MLS playoff games, venue beats both points and xG",
+           "Top: how often each team wins. Bottom: home win rate by which regular-season measure the home team led on",
+           "Source: American Soccer Analysis. MLS playoff games 2013-2026 with a winner (shootouts count); "
+           "2020 MLS is Back excluded. Games in the same series are not independent.")
+    fig.savefig(path)
+    plt.close(fig)

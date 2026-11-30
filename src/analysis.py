@@ -15,7 +15,7 @@ import pandas as pd
 
 from src.fetch import NSH, SEASON
 
-LAST_FULL_SEASON = 2025  # N+1 in persistence pairs must be a complete season
+LAST_FULL_SEASON = 2026  # N+1 in persistence pairs must be a complete regular season
 
 
 # ---------------------------------------------------------------- helpers
@@ -231,3 +231,99 @@ def keeper_table(t: dict, min_minutes: int = 900) -> pd.DataFrame:
     cols = ["keeper", "team", "player_id", "team_id", "is_nashville", "minutes_played", "shots_faced", "saves",
             "save_pct", "goals_conceded", "xgoals_gk_faced", "goals_prevented", "gp_p90", "rank_goals_prevented"]
     return k[cols].sort_values("goals_prevented", ascending=False).round(3)
+
+
+# ---------------------------------------------------------------- 4. playoffs: points or xG?
+
+MEMO_DATE = "2026-10-21"  # last game in the data when the pre-playoff memo was written
+
+
+def _wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
+    p, d = k / n, 1 + z * z / n
+    c, h = (p + z * z / (2 * n)) / d, z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return c - h, c + h
+
+
+def playoff_games(t: dict) -> pd.DataFrame:
+    """One row per MLS playoff game with a winner, plus both teams' regular-season rates."""
+    teams, _ = _names(t)
+    g = t["games_all"]
+    g = g[g.knockout_game.astype(bool) & (g.status == "FullTime")].copy()
+    g = g[g.date_time_utc.str[5:7].astype(int) >= 10]  # drops the July-Aug 2020 MLS is Back tournament
+    # winner in play, else shootout winner; two-legged first legs that ended level have no winner
+    hp, ap = g.home_penalties.fillna(-1), g.away_penalties.fillna(-1)
+    g["home_won"] = np.where(g.home_score != g.away_score, g.home_score > g.away_score,
+                             np.where(hp != ap, hp > ap, np.nan))
+    g["shootout"] = (g.home_score == g.away_score) & (hp != ap)
+    g = g.dropna(subset=["home_won"])
+    rs = team_seasons(t).set_index(["season_name", "team_id"])
+    for side in ("home", "away"):
+        r = rs.reindex(list(zip(g.season_name, g[f"{side}_team_id"])))
+        g[f"{side}_ppg"] = r.points_pg.to_numpy()
+        g[f"{side}_xgd_pg"] = r.xgoal_difference_pg.to_numpy()
+        g[f"{side}_team"] = g[f"{side}_team_id"].map(teams)
+    g["home_won"] = g.home_won.astype(bool)
+    return g.dropna(subset=["home_ppg", "away_ppg"])
+
+
+def playoff_test(games: pd.DataFrame) -> pd.DataFrame:
+    """How often does the team that was better on X in the regular season win the playoff game?"""
+    def row(label, mask, better_home):
+        d = games[mask & better_home.notna()]
+        won = (d.home_won == better_home[d.index].astype(bool))
+        k, n = int(won.sum()), len(d)
+        lo, hi = _wilson(k, n)
+        return dict(predictor=label, games=n, correct=k, win_rate=k / n, ci_low=lo, ci_high=hi)
+
+    pts = (games.home_ppg > games.away_ppg).where(games.home_ppg != games.away_ppg)
+    xgd = (games.home_xgd_pg > games.away_xgd_pg).where(games.home_xgd_pg != games.away_xgd_pg)
+    allg = pd.Series(True, index=games.index)
+    disagree = pts.notna() & xgd.notna() & (pts != xgd)
+    no_so = ~games.shootout
+    return pd.DataFrame([
+        row("Home team", allg, allg),
+        row("More regular-season points per game", allg, pts),
+        row("Better regular-season xG difference per game", allg, xgd),
+        row("Points leader, when points and xG disagree", disagree, pts),
+        row("xG leader, when points and xG disagree", disagree, xgd),
+        row("More points per game (no shootouts)", no_so, pts),
+        row("Better xG difference per game (no shootouts)", no_so, xgd),
+    ])
+
+
+def what_happened(t: dict) -> pd.DataFrame:
+    """Nashville after the memo: last regular-season games and playoff games, goals vs xG."""
+    teams, _ = _names(t)
+    x = t["nsh_game_xg_2026"].merge(t["games_2026"][["game_id", "home_score", "away_score", "knockout_game"]],
+                                    on="game_id")
+    x = x[x.date_time_utc.str[:10] > MEMO_DATE].sort_values("date_time_utc")
+    home = x.home_team_id == NSH
+    out = pd.DataFrame({
+        "date": x.date_time_utc.str[:10],
+        "stage": np.where(x.knockout_game.astype(bool), "Playoffs", "Regular season"),
+        "opponent": np.where(home, x.away_team_id, x.home_team_id),
+        "venue": np.where(home, "home", "away"),
+        "nsh_score": np.where(home, x.home_score, x.away_score),
+        "opp_score": np.where(home, x.away_score, x.home_score),
+        "nsh_shot_goals": np.where(home, x.home_goals, x.away_goals),
+        "opp_shot_goals": np.where(home, x.away_goals, x.home_goals),
+        "nsh_xg": np.where(home, x.home_team_xgoals, x.away_team_xgoals),
+        "opp_xg": np.where(home, x.away_team_xgoals, x.home_team_xgoals),
+    })
+    out["opponent_name"] = out.opponent.map(t["teams"].set_index("team_id").team_name)
+    out["opponent"] = out.opponent.map(teams)
+    return out.round(3).reset_index(drop=True)
+
+
+def playoff_by_venue(games: pd.DataFrame) -> pd.DataFrame:
+    """Home win rate split by which regular-season measure the home team led on (the venue control)."""
+    hp, hx = games.home_ppg > games.away_ppg, games.home_xgd_pg > games.away_xgd_pg
+    lp, lx = games.home_ppg < games.away_ppg, games.home_xgd_pg < games.away_xgd_pg
+    rows = []
+    for label, m in [("Home team better on both", hp & hx), ("Home team better on points only", hp & lx),
+                     ("Home team better on xG only", lp & hx), ("Home team worse on both", lp & lx)]:
+        d = games[m]
+        lo, hi = _wilson(int(d.home_won.sum()), len(d))
+        rows.append(dict(home_team=label, games=len(d), home_wins=int(d.home_won.sum()),
+                         home_win_rate=d.home_won.mean(), ci_low=lo, ci_high=hi))
+    return pd.DataFrame(rows)

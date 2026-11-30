@@ -9,13 +9,14 @@ import pandas as pd
 
 from src.fetch import NSH, SEASON, fetch
 
-# Public reference: MLS standings table for Nashville SC after 30 games (week of 2026-10-21),
-# found via web search on 2026-10-23. Update these when you rerun after Decision Day.
-PUBLIC = dict(games=30, wins=20, draws=7, losses=3, points=67, goals_for=64, goals_against=23)
+# Public reference: mlssoccer.com Supporters' Shield standings, final 2026 regular season,
+# read 2026-11-30 (https://www.mlssoccer.com/standings/2026/supporters-shield).
+PUBLIC = dict(games=34, wins=23, draws=8, losses=3, points=77, goals_for=71, goals_against=25)
 
 
 def _nsh_scoreboard(games: pd.DataFrame) -> dict:
-    g = games[((games.home_team_id == NSH) | (games.away_team_id == NSH)) & (games.status == "FullTime")]
+    g = games[((games.home_team_id == NSH) | (games.away_team_id == NSH)) & (games.status == "FullTime")
+              & ~games.knockout_game.astype(bool)]
     home = g.home_team_id == NSH
     gf = g.home_score.where(home, g.away_score)
     ga = g.away_score.where(home, g.home_score)
@@ -52,8 +53,9 @@ def run_checks(t: dict | None = None, verbose: bool = True) -> list[str]:
     # 3. Players add up to the team
     ph = t["player_xg_hist"]
     nshp = ph[(ph.season_name == SEASON) & ph.team_id.str.contains(NSH)]
-    multi = nshp.team_id.str.contains(r"\|").sum()
-    check(multi == 0, f"no Nashville 2026 player split across clubs ({multi} found)")
+    # A player split across clubs has season totals that include the other club; harmless only without shots.
+    multi = nshp[nshp.team_id.str.contains(r"\|") & (nshp.shots > 0)]
+    check(multi.empty, f"no Nashville 2026 player with shots split across clubs ({len(multi)} found)")
     check(nshp.goals.sum() == team.goals_for, f"sum of player goals {nshp.goals.sum()} = team goals {team.goals_for}")
     xg_gap = nshp.xgoals.sum() / team.xgoals_for - 1
     # ASA's team xG is not a plain sum of player shot xG (it is slightly lower), so allow 5%.

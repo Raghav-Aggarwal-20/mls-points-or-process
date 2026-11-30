@@ -2,6 +2,8 @@ level,metric,entity_id,season,this,next,entity
 player,Player xG per 90 (control),0Oq60VgM6D,2013,0.0837,0.1997,Jeff Larentowicz
 player,Player xG per 90 (control),0Oq60VgM6D,2014,0.1997,0.2072,Jeff Larentowicz
 player,Player xG per 90 (control),0Oq630dXQ6,2021,0.3257,0.254,Kévin Cabral
+player,Player xG per 90 (control),0Oq63YndQ6,2025,0.1556,0.1996,Onni Valakari
+player,Player xG per 90 (control),0Oq6ENn256,2025,0.7629,0.4036,Danny Musovski
 player,Player xG per 90 (control),0Oq6bAPq6D,2022,0.1575,0.1802,Douglas Costa
 player,Player xG per 90 (control),0Oq6ebd56D,2014,0.1513,0.103,Marco Pappa
 player,Player xG per 90 (control),0Oq6ebd56D,2015,0.103,0.1162,Marco Pappa
@@ -28,6 +30,7 @@ player,Player xG per 90 (control),0Oq6wv26Q6,2022,0.2665,0.2098,Jonathan Lewis
 player,Player xG per 90 (control),0Oq6wvbgQ6,2024,0.0692,0.1473,Vitor Costa
 player,Player xG per 90 (control),0x5g2EKLM7,2023,0.0942,0.1521,Indiana Vassilev
 player,Player xG per 90 (control),0x5g2EKLM7,2024,0.1521,0.1414,Indiana Vassilev
+player,Player xG per 90 (control),0x5g2EKLM7,2025,0.1414,0.1122,Indiana Vassilev
 player,Player xG per 90 (control),0x5g2LVRM7,2018,0.0858,0.0745,Ronald Matarrita
 player,Player xG per 90 (control),0x5gA17Q7O,2015,0.4407,0.5516,Juan Agudelo
 player,Player xG per 90 (control),0x5gA17Q7O,2016,0.5516,0.3182,Juan Agudelo
@@ -51,6 +54,7 @@ player,Player xG per 90 (control),0x5gjnwM7O,2016,0.1995,0.3063,Mauro Díaz
 player,Player xG per 90 (control),0x5gvyXM7O,2021,0.0546,0.0525,Jonathan Mensah
 player,Player xG per 90 (control),2lqR1JJ5r0,2017,0.3349,0.438,Marco Ureña
 player,Player xG per 90 (control),2lqR7wZaQr,2024,0.122,0.1749,Max Arfsten
+player,Player xG per 90 (control),2lqR7wZaQr,2025,0.1749,0.17,Max Arfsten
 player,Player xG per 90 (control),2lqRBW0qr0,2018,0.2084,0.2853,Aleksandar Katai
 player,Player xG per 90 (control),2lqRR4Rxqr,2020,0.2126,0.083,Lewis Morgan
 player,Player xG per 90 (control),2lqRR4Rxqr,2021,0.083,0.3144,Lewis Morgan
@@ -75,9 +79,12 @@ player,Player xG per 90 (control),2lqRkZXDQr,2021,0.1872,0.2265,Cristian Espinoz
 player,Player xG per 90 (control),2lqRkZXDQr,2022,0.2265,0.2187,Cristian Espinoza
 player,Player xG per 90 (control),2lqRkZXDQr,2023,0.2187,0.1525,Cristian Espinoza
 player,Player xG per 90 (control),2lqRkZXDQr,2024,0.1525,0.1168,Cristian Espinoza
+player,Player xG per 90 (control),2lqRkZXDQr,2025,0.1168,0.1542,Cristian Espinoza
 player,Player xG per 90 (control),2lqRkbN4Qr,2024,0.2054,0.173,Paul Rothrock
+player,Player xG per 90 (control),2lqRkbN4Qr,2025,0.173,0.1956,Paul Rothrock
 player,Player xG per 90 (control),2lqRked4Qr,2023,0.1944,0.2441,Eduard Löwen
 player,Player xG per 90 (control),2lqRked4Qr,2024,0.2441,0.274,Eduard Löwen
+player,Player xG per 90 (control),2lqRked4Qr,2025,0.274,0.1766,Eduard Löwen
 player,Player xG per 90 (control),2lqRkoADQr,2016,0.0841,0.1942,Jack Harrison
 player,Player xG per 90 (control),2lqRpEnMr0,2020,0.3519,0.5539,Franco Jara
 player,Player xG per 90 (control),2lqRpEnMr0,2021,0.5539,0.4512,Franco Jara
@@ -89,6 +96,7 @@ player,Player xG per 90 (control),2vQ14B6Kqr,2022,0.022,0.0321,José Martínez
 player,Player xG per 90 (control),2vQ14JO8qr,2020,0.1249,0.161,Ignacio Aliseda
 player,Player xG per 90 (control),2vQ14d4xqr,2022,0.2694,0.265,Riqui Puig
 player,Player xG per 90 (control),2vQ14d4xqr,2023,0.265,0.2974,Riqui Puig
+player,Player xG per 90 (control),2vQ14xl0qr,2025,0.1037,0.0473,Dylan Chambost
 player,Player xG per 90 (control),2vQ1L4XOqr,2015,0.3106,0.3496,C.J. Sapong
 player,Player xG per 90 (control),2vQ1L4XOqr,2016,0.3496,0.4409,C.J. Sapong
 player,Player xG per 90 (control),2vQ1L4XOqr,2017,0.4409,0.3308,C.J. Sapong
@@ -102,16 +110,20 @@ player,Player xG per 90 (control),2vQ1LYxbqr,2021,0.3245,0.2115,Paul Arriola
 player,Player xG per 90 (control),2vQ1LYxbqr,2022,0.2115,0.1896,Paul Arriola
 player,Player xG per 90 (control),2vQ1LYxbqr,2023,0.1896,0.1765,Paul Arriola
 player,Player xG per 90 (control),2vQ1N6yLMr,2023,0.4006,0.3976,Giacomo Vrioni
+player,Player xG per 90 (control),2vQ1NBY8Mr,2025,0.1777,0.1232,Joaquín Pereyra
 player,Player xG per 90 (control),2vQ1NO0OMr,2021,0.241,0.1968,Jáder Obrian
 player,Player xG per 90 (control),2vQ1NO0OMr,2022,0.1968,0.2497,Jáder Obrian
 player,Player xG per 90 (control),2vQ1NO0OMr,2023,0.2497,0.168,Jáder Obrian
+player,Player xG per 90 (control),2vQ1NPw4Mr,2025,0.3633,0.3676,Emmanuel Sabbi
 player,Player xG per 90 (control),2vQ1Nv7LMr,2020,0.1236,0.139,Randall Leal
 player,Player xG per 90 (control),2vQ1Nv7LMr,2021,0.139,0.1203,Randall Leal
 player,Player xG per 90 (control),2vQ1Y30QrA,2013,0.0571,0.0572,Juninho
 player,Player xG per 90 (control),2vQ1Y30QrA,2014,0.0572,0.0869,Juninho
 player,Player xG per 90 (control),2vQ1dVAwqr,2023,0.1955,0.0975,Célio Pompeu
 player,Player xG per 90 (control),2vQ1dVAwqr,2024,0.0975,0.1082,Célio Pompeu
+player,Player xG per 90 (control),315V7AgEq9,2025,0.1077,0.2981,Peyton Miller
 player,Player xG per 90 (control),315VPR6vQ9,2024,0.3781,0.5107,Petar Musa
+player,Player xG per 90 (control),315VPR6vQ9,2025,0.5107,0.796,Petar Musa
 player,Player xG per 90 (control),315VPVXbQ9,2023,0.3304,0.1831,Ibrahim Aliyu
 player,Player xG per 90 (control),315VPVXbQ9,2024,0.1831,0.228,Ibrahim Aliyu
 player,Player xG per 90 (control),315VPZmnQ9,2023,0.1366,0.2273,Aziel Jackson
@@ -145,19 +157,25 @@ player,Player xG per 90 (control),4JMAaoZ6MK,2015,0.2601,0.3464,Joao Plata
 player,Player xG per 90 (control),4JMAaoZ6MK,2016,0.3464,0.5015,Joao Plata
 player,Player xG per 90 (control),4JMAaoZ6MK,2017,0.5015,0.3259,Joao Plata
 player,Player xG per 90 (control),4JMAaoa7MK,2013,0.1697,0.0788,Héctor Jiménez
+player,Player xG per 90 (control),4JMAkkK1qK,2025,0.4645,0.5415,Preston Judd
 player,Player xG per 90 (control),4JMAoJgYqK,2021,0.2132,0.1637,Cade Cowell
 player,Player xG per 90 (control),4JMAoJgYqK,2022,0.1637,0.216,Cade Cowell
 player,Player xG per 90 (control),4JMAoL97qK,2022,0.54,0.3777,Julián Carranza
 player,Player xG per 90 (control),4JMAoL97qK,2023,0.3777,0.381,Julián Carranza
+player,Player xG per 90 (control),4JMAormOqK,2025,0.1403,0.1539,David Da Costa
 player,Player xG per 90 (control),4wM40zyMjB,2016,0.4694,0.4613,Yura Movsisyan
 player,Player xG per 90 (control),4wM46RpqjB,2024,0.4212,0.2702,Emil Forsberg
+player,Player xG per 90 (control),4wM46RpqjB,2025,0.2702,0.3381,Emil Forsberg
 player,Player xG per 90 (control),4wM4E6A5jB,2015,0.2891,0.3944,Kaká
 player,Player xG per 90 (control),4wM4E6A5jB,2016,0.3944,0.2083,Kaká
+player,Player xG per 90 (control),4wM4J0KNqj,2025,0.1412,0.1372,Peglow
 player,Player xG per 90 (control),4wM4JGblqj,2021,0.0714,0.0484,Sean Nealis
 player,Player xG per 90 (control),4wM4JmKAqj,2022,0.2511,0.1912,Santiago Moreno
 player,Player xG per 90 (control),4wM4JmKAqj,2023,0.1912,0.1793,Santiago Moreno
 player,Player xG per 90 (control),4wM4JmKAqj,2024,0.1793,0.1935,Santiago Moreno
+player,Player xG per 90 (control),4wM4JmKAqj,2025,0.1935,0.3637,Santiago Moreno
 player,Player xG per 90 (control),4wM4JrbBqj,2024,0.0951,0.0568,Pavel Bucha
+player,Player xG per 90 (control),4wM4JrbBqj,2025,0.0568,0.0739,Pavel Bucha
 player,Player xG per 90 (control),4wM4JyWBqj,2021,0.2619,0.2639,Thiago Andrade
 player,Player xG per 90 (control),4wM4NZyqjB,2013,0.0466,0.0399,Sam Cronin
 player,Player xG per 90 (control),4wM4a9Gl5j,2022,0.0614,0.1296,Coco Carrasquilla
@@ -166,10 +184,13 @@ player,Player xG per 90 (control),4wM4ejN5jB,2015,0.5916,0.6312,David Villa
 player,Player xG per 90 (control),4wM4ejN5jB,2016,0.6312,0.5366,David Villa
 player,Player xG per 90 (control),4wM4ejN5jB,2017,0.5366,0.5609,David Villa
 player,Player xG per 90 (control),7VqG08wXQv,2024,0.0983,0.0894,Wikelman Carmona
+player,Player xG per 90 (control),7VqG08wXQv,2025,0.0894,0.1781,Wikelman Carmona
 player,Player xG per 90 (control),7VqG0ZGYQv,2023,0.169,0.2296,Diego Luna
 player,Player xG per 90 (control),7VqG0ZGYQv,2024,0.2296,0.2802,Diego Luna
+player,Player xG per 90 (control),7VqG0ZGYQv,2025,0.2802,0.2237,Diego Luna
 player,Player xG per 90 (control),7VqG0jDzQv,2023,0.175,0.2556,Maren Haile-Selassie
 player,Player xG per 90 (control),7VqG0jDzQv,2024,0.2556,0.2346,Maren Haile-Selassie
+player,Player xG per 90 (control),7VqG0jDzQv,2025,0.2346,0.2417,Maren Haile-Selassie
 player,Player xG per 90 (control),7VqG0wE6Qv,2023,0.0405,0.0518,Nathan Saliba
 player,Player xG per 90 (control),7VqGWEeqvW,2015,0.1905,0.2861,Kevin Doyle
 player,Player xG per 90 (control),7VqGWEeqvW,2016,0.2861,0.2618,Kevin Doyle
@@ -193,12 +214,15 @@ player,Player xG per 90 (control),7vQ73wYGQD,2022,0.4515,0.4669,Héber
 player,Player xG per 90 (control),7vQ74zEMD1,2013,0.1021,0.1141,Andrew Driver
 player,Player xG per 90 (control),7vQ7BmAzqD,2023,0.1621,0.1029,Hassani Dotson
 player,Player xG per 90 (control),7vQ7J8JYqD,2024,0.3814,0.4129,Joseph Paintsil
+player,Player xG per 90 (control),7vQ7J8JYqD,2025,0.4129,0.3883,Joseph Paintsil
+player,Player xG per 90 (control),7vQ7eNPO5D,2025,0.2223,0.1946,Mohammed Sofo
 player,Player xG per 90 (control),7vQ7rmxEqD,2019,0.2747,0.1445,Jamiro Monteiro
 player,Player xG per 90 (control),7vQ7rmxEqD,2020,0.1445,0.0986,Jamiro Monteiro
 player,Player xG per 90 (control),7vQ7rmxEqD,2021,0.0986,0.0964,Jamiro Monteiro
 player,Player xG per 90 (control),7vQ7rmxEqD,2022,0.0964,0.1128,Jamiro Monteiro
 player,Player xG per 90 (control),7vQ7rvNDqD,2020,0.1177,0.2566,Cristian Dájome
 player,Player xG per 90 (control),7vQ7rvNDqD,2021,0.2566,0.1357,Cristian Dájome
+player,Player xG per 90 (control),7vQ7xWmYMD,2025,0.086,0.0337,Édier Ocampo
 player,Player xG per 90 (control),9Yqd2xmMvJ,2018,0.2151,0.2961,Felipe Gutiérrez
 player,Player xG per 90 (control),9Yqd4Y7qvJ,2014,0.2678,0.3801,Quincy Amarikwa
 player,Player xG per 90 (control),9Yqd4Y7qvJ,2015,0.3801,0.2773,Quincy Amarikwa
@@ -209,6 +233,7 @@ player,Player xG per 90 (control),9Yqd6yrkMv,2020,0.4575,0.3966,Sergio Santos
 player,Player xG per 90 (control),9Yqd6yrkMv,2023,0.4408,0.4031,Sergio Santos
 player,Player xG per 90 (control),9YqdEVkQvJ,2016,0.1455,0.1165,Arturo Álvarez
 player,Player xG per 90 (control),9Yqdk9bk5v,2018,0.2066,0.1816,Yohan Croizet
+player,Player xG per 90 (control),9Yqdwlrj5v,2025,0.3192,0.161,Marco Pašalić
 player,Player xG per 90 (control),9Yqdx3EqvJ,2013,0.1038,0.1336,Benny Feilhaber
 player,Player xG per 90 (control),9Yqdx3EqvJ,2014,0.1336,0.1817,Benny Feilhaber
 player,Player xG per 90 (control),9Yqdx3EqvJ,2015,0.1817,0.2132,Benny Feilhaber
@@ -218,13 +243,17 @@ player,Player xG per 90 (control),9Yqdx3EqvJ,2018,0.0521,0.1441,Benny Feilhaber
 player,Player xG per 90 (control),9vQ229oLQK,2022,0.2161,0.1716,Erik Thommy
 player,Player xG per 90 (control),9vQ229oLQK,2023,0.1716,0.1933,Erik Thommy
 player,Player xG per 90 (control),9vQ229oLQK,2024,0.1933,0.1399,Erik Thommy
+player,Player xG per 90 (control),9vQ229oLQK,2025,0.1399,0.1233,Erik Thommy
 player,Player xG per 90 (control),9vQ22BR7QK,2021,0.2021,0.3434,Jesús Ferreira
 player,Player xG per 90 (control),9vQ22BR7QK,2022,0.3434,0.3655,Jesús Ferreira
 player,Player xG per 90 (control),9vQ22BR7QK,2023,0.3655,0.2811,Jesús Ferreira
 player,Player xG per 90 (control),9vQ22BR7QK,2024,0.2811,0.2339,Jesús Ferreira
+player,Player xG per 90 (control),9vQ22BR7QK,2025,0.2339,0.2095,Jesús Ferreira
 player,Player xG per 90 (control),9vQ22OOoQK,2021,0.0744,0.0468,Jackson Yueill
 player,Player xG per 90 (control),9vQ22OOoQK,2022,0.0468,0.0498,Jackson Yueill
 player,Player xG per 90 (control),9vQ22nALQK,2024,0.3717,0.3975,Daniel Ríos
+player,Player xG per 90 (control),9vQ22nALQK,2025,0.3975,0.3552,Daniel Ríos
+player,Player xG per 90 (control),9vQ248BL5K,2025,0.4685,0.418,Idan Toklomati
 player,Player xG per 90 (control),9vQ2d3X75K,2015,0.094,0.0549,Kellyn Acosta
 player,Player xG per 90 (control),9vQ2d3X75K,2016,0.0549,0.1542,Kellyn Acosta
 player,Player xG per 90 (control),9vQ2d3X75K,2017,0.1542,0.1432,Kellyn Acosta
@@ -246,6 +275,7 @@ player,Player xG per 90 (control),9vQ2zAYQK6,2015,0.2521,0.1733,Sebastien Le Tou
 player,Player xG per 90 (control),9z5k76Yd5A,2024,0.0247,0.0617,Alexandros Katranis
 player,Player xG per 90 (control),9z5k7rej5A,2021,0.35,0.465,Brandon Vázquez
 player,Player xG per 90 (control),9z5k7rej5A,2022,0.465,0.39,Brandon Vázquez
+player,Player xG per 90 (control),9z5k7rej5A,2025,0.5122,0.3035,Brandon Vázquez
 player,Player xG per 90 (control),9z5kRvdMA3,2015,0.072,0.0472,Andrea Pirlo
 player,Player xG per 90 (control),9z5ka8adQA,2021,0.2415,0.2992,Ryan Gauld
 player,Player xG per 90 (control),9z5ka8adQA,2022,0.2992,0.448,Ryan Gauld
@@ -259,7 +289,9 @@ player,Player xG per 90 (control),BLMv1GlQxe,2021,0.2116,0.0801,Albert Rusnák
 player,Player xG per 90 (control),BLMv1GlQxe,2022,0.0801,0.1406,Albert Rusnák
 player,Player xG per 90 (control),BLMv1GlQxe,2023,0.1406,0.2387,Albert Rusnák
 player,Player xG per 90 (control),BLMv1GlQxe,2024,0.2387,0.3242,Albert Rusnák
+player,Player xG per 90 (control),BLMv1GlQxe,2025,0.3242,0.2279,Albert Rusnák
 player,Player xG per 90 (control),BLMv70wl5x,2019,0.1986,0.2263,Brenden Aaronson
+player,Player xG per 90 (control),BLMv7DLA5x,2025,0.3556,0.2827,Darren Yapi
 player,Player xG per 90 (control),BLMv7ZBA5x,2021,0.15,0.106,Álvaro Barreal
 player,Player xG per 90 (control),BLMv7ZBA5x,2022,0.106,0.087,Álvaro Barreal
 player,Player xG per 90 (control),BLMv7ygB5x,2023,0.0381,0.0433,César Araújo
@@ -267,16 +299,19 @@ player,Player xG per 90 (control),BLMvOGX5xe,2017,0.3047,0.299,Roland Lamah
 player,Player xG per 90 (control),BLMvOGX5xe,2018,0.299,0.0813,Roland Lamah
 player,Player xG per 90 (control),BLMvXJOqxe,2013,0.1531,0.0817,Shea Salinas
 player,Player xG per 90 (control),BLMvXJOqxe,2014,0.0817,0.094,Shea Salinas
+player,Player xG per 90 (control),BLMvkAAR5x,2025,0.1707,0.1457,Danley Jean Jacques
 player,Player xG per 90 (control),BLMvnEjMxe,2013,0.3544,0.3684,Federico Higuaín
 player,Player xG per 90 (control),BLMvnEjMxe,2014,0.3684,0.2304,Federico Higuaín
 player,Player xG per 90 (control),BLMvnEjMxe,2015,0.2304,0.2381,Federico Higuaín
 player,Player xG per 90 (control),BLMvnEjMxe,2016,0.2381,0.2325,Federico Higuaín
 player,Player xG per 90 (control),BLMvnEjMxe,2017,0.2325,0.211,Federico Higuaín
 player,Player xG per 90 (control),BLMvrwBMxe,2013,0.1266,0.0872,Justin Mapp
+player,Player xG per 90 (control),BLMvzyGjMx,2025,0.4029,0.3588,Emmanuel Latte Lath
 player,Player xG per 90 (control),EGMP1jAA5a,2023,0.0983,0.0423,Frankie Amaya
 player,Player xG per 90 (control),EGMP72kQaY,2013,0.0641,0.1797,Dillon Powers
 player,Player xG per 90 (control),EGMP72kQaY,2014,0.1797,0.1495,Dillon Powers
 player,Player xG per 90 (control),EGMP72kQaY,2015,0.1495,0.0923,Dillon Powers
+player,Player xG per 90 (control),EGMPRpB0qa,2025,0.1314,0.1797,Luca Langoni
 player,Player xG per 90 (control),EGMPZ0m3qa,2023,0.0636,0.0385,Juan Mosquera
 player,Player xG per 90 (control),EGMPZ0m3qa,2024,0.0385,0.0472,Juan Mosquera
 player,Player xG per 90 (control),EGMPZOJVqa,2022,0.1824,0.1302,Alan Velasco
@@ -305,6 +340,7 @@ player,Player xG per 90 (control),KAqB9mYm5b,2022,0.3104,0.3633,Karol Swiderski
 player,Player xG per 90 (control),KAqBNEpWqb,2022,0.4197,0.4389,Leonardo Campana
 player,Player xG per 90 (control),KAqBNEpWqb,2023,0.4389,0.3572,Leonardo Campana
 player,Player xG per 90 (control),KAqBNEpWqb,2024,0.3572,0.3981,Leonardo Campana
+player,Player xG per 90 (control),KAqBNdyZqb,2025,0.5118,0.6821,Kelvin Yeboah
 player,Player xG per 90 (control),KAqBRzvqbg,2014,0.1343,0.1985,Lloyd Sam
 player,Player xG per 90 (control),KAqBRzvqbg,2015,0.1985,0.1712,Lloyd Sam
 player,Player xG per 90 (control),KAqBRzvqbg,2016,0.1712,0.1014,Lloyd Sam
@@ -338,8 +374,10 @@ player,Player xG per 90 (control),KAqBwAWQbg,2015,0.2587,0.1462,Sacha Kljestan
 player,Player xG per 90 (control),KAqBwAWQbg,2016,0.1462,0.0886,Sacha Kljestan
 player,Player xG per 90 (control),KAqBwAWQbg,2017,0.0886,0.2184,Sacha Kljestan
 player,Player xG per 90 (control),KAqBwOBQbg,2013,0.092,0.0742,Ned Grabavoy
+player,Player xG per 90 (control),KAqBxEWMbg,2025,0.2405,0.2729,Wilfried Zaha
 player,Player xG per 90 (control),KAqBxLWMbg,2015,0.334,0.2137,Kennedy Igboananike
 player,Player xG per 90 (control),KPqj71NyQ6,2024,0.3437,0.7372,Sam Surridge
+player,Player xG per 90 (control),KPqj71NyQ6,2025,0.7372,0.7319,Sam Surridge
 player,Player xG per 90 (control),KPqj7OVPQ6,2020,0.2251,0.0958,Fabian Herbers
 player,Player xG per 90 (control),KPqj7OVPQ6,2021,0.0958,0.0837,Fabian Herbers
 player,Player xG per 90 (control),KPqj7OVPQ6,2022,0.0837,0.1227,Fabian Herbers
@@ -352,6 +390,7 @@ player,Player xG per 90 (control),KPqjAeR56v,2013,0.1758,0.2735,Steven Lenhart
 player,Player xG per 90 (control),KPqjKLjnQ6,2023,0.0996,0.256,Cameron Harper
 player,Player xG per 90 (control),KPqjKRARQ6,2023,0.3175,0.2639,Tomás Chancalay
 player,Player xG per 90 (control),KPqjKRARQ6,2024,0.2639,0.4222,Tomás Chancalay
+player,Player xG per 90 (control),KPqjKRARQ6,2025,0.4222,0.235,Tomás Chancalay
 player,Player xG per 90 (control),KPqjKWwPQ6,2022,0.1465,0.1456,Brian Gutiérrez
 player,Player xG per 90 (control),KPqjKWwPQ6,2023,0.1456,0.1992,Brian Gutiérrez
 player,Player xG per 90 (control),KPqjKWwPQ6,2024,0.1992,0.3155,Brian Gutiérrez
@@ -392,6 +431,7 @@ player,Player xG per 90 (control),KXMekOprq6,2023,0.3668,0.3406,Sebastián Drius
 player,Player xG per 90 (control),KXMekX42q6,2022,0.6084,0.4271,Dejan Joveljic
 player,Player xG per 90 (control),KXMekX42q6,2023,0.4271,0.6082,Dejan Joveljic
 player,Player xG per 90 (control),KXMekX42q6,2024,0.6082,0.4135,Dejan Joveljic
+player,Player xG per 90 (control),KXMekX42q6,2025,0.4135,0.3134,Dejan Joveljic
 player,Player xG per 90 (control),KXMekgE6q6,2015,0.4822,0.4243,Cyle Larin
 player,Player xG per 90 (control),KXMekgE6q6,2016,0.4243,0.3751,Cyle Larin
 player,Player xG per 90 (control),KXMeklJ1q6,2019,0.3703,0.5974,Taty Castellanos
@@ -413,7 +453,9 @@ player,Player xG per 90 (control),N6Mm7oGZqE,2016,0.589,0.5375,Fanendo Adi
 player,Player xG per 90 (control),N6Mm7oGZqE,2017,0.5375,0.5188,Fanendo Adi
 player,Player xG per 90 (control),N6MmWzkwqE,2024,0.4954,0.4754,Tani Oluwaseyi
 player,Player xG per 90 (control),N6MmeAowME,2024,0.3904,0.5301,Amahl Pellegrino
+player,Player xG per 90 (control),N6MmeAowME,2025,0.5301,0.2656,Amahl Pellegrino
 player,Player xG per 90 (control),N6MmeE3wME,2024,0.1825,0.214,Hannes Wolf
+player,Player xG per 90 (control),N6MmeE3wME,2025,0.214,0.2114,Hannes Wolf
 player,Player xG per 90 (control),N6MmebxeME,2023,0.0617,0.0852,Rodrigues
 player,Player xG per 90 (control),N6MmoVwqEG,2013,0.2935,0.4334,Conor Casey
 player,Player xG per 90 (control),N6MmoXVxqE,2021,0.2886,0.2099,Santiago Rodríguez
@@ -431,6 +473,7 @@ player,Player xG per 90 (control),NPqxz7mM9d,2013,0.1168,0.0491,Luis Gil
 player,Player xG per 90 (control),NPqxz7mM9d,2014,0.0491,0.1076,Luis Gil
 player,Player xG per 90 (control),NWMW07D5lz,2013,0.1136,0.2347,Michel
 player,Player xG per 90 (control),NWMWL3nL5l,2024,0.0942,0.1648,Mathías Laborda
+player,Player xG per 90 (control),NWMWL3nL5l,2025,0.1648,0.1428,Mathías Laborda
 player,Player xG per 90 (control),NWMWRvjQlz,2015,0.0915,0.0921,Matías Pérez García
 player,Player xG per 90 (control),NWMWV93KQl,2021,0.1566,0.2102,Joaquín Torres
 player,Player xG per 90 (control),NWMWVA9NQl,2020,0.2056,0.1644,Khiry Shelton
@@ -445,11 +488,14 @@ player,Player xG per 90 (control),NWMWeDYqlz,2019,0.1957,0.2307,Nicolás Lodeiro
 player,Player xG per 90 (control),NWMWeDYqlz,2022,0.2213,0.133,Nicolás Lodeiro
 player,Player xG per 90 (control),NWMWeDYqlz,2023,0.133,0.1058,Nicolás Lodeiro
 player,Player xG per 90 (control),NWMWgLbEMl,2024,0.2715,0.3387,Kevin Kelsy
+player,Player xG per 90 (control),NWMWgLbEMl,2025,0.3387,0.6068,Kevin Kelsy
 player,Player xG per 90 (control),NWMWkejMlz,2015,0.2611,0.1711,Mike Grella
 player,Player xG per 90 (control),NWMWlWle5l,2021,0.3424,0.2507,Brian White
 player,Player xG per 90 (control),NWMWlWle5l,2022,0.2507,0.5346,Brian White
 player,Player xG per 90 (control),NWMWlWle5l,2023,0.5346,0.4415,Brian White
 player,Player xG per 90 (control),NWMWlWle5l,2024,0.4415,0.7515,Brian White
+player,Player xG per 90 (control),NWMWlWle5l,2025,0.7515,0.7039,Brian White
+player,Player xG per 90 (control),NWMWlX6K5l,2025,0.1786,0.1386,Andrés Perea
 player,Player xG per 90 (control),NWMWnVEQlz,2022,0.3667,0.2669,Lorenzo Insigne
 player,Player xG per 90 (control),NWMWnVEQlz,2023,0.2669,0.2435,Lorenzo Insigne
 player,Player xG per 90 (control),NWMWrgeQlz,2018,0.0769,0.0933,Larrys Mabiala
@@ -460,8 +506,10 @@ player,Player xG per 90 (control),Oa5wJkgM14,2021,0.4243,0.3413,Carlos Vela
 player,Player xG per 90 (control),Oa5wJkgM14,2022,0.3413,0.4062,Carlos Vela
 player,Player xG per 90 (control),Oa5wV17gM1,2023,0.2434,0.1917,Martín Ojeda
 player,Player xG per 90 (control),Oa5wV17gM1,2024,0.1917,0.3894,Martín Ojeda
+player,Player xG per 90 (control),Oa5wV17gM1,2025,0.3894,0.4506,Martín Ojeda
 player,Player xG per 90 (control),Oa5wVYJAM1,2017,0.487,0.5345,Alberth Elis
 player,Player xG per 90 (control),Oa5wVYJAM1,2018,0.5345,0.4509,Alberth Elis
+player,Player xG per 90 (control),Oa5wVYvWM1,2025,0.4092,0.2589,Ezequiel Ponce
 player,Player xG per 90 (control),Oa5wVgVYM1,2018,0.1447,0.1571,Chris Mueller
 player,Player xG per 90 (control),Oa5wVgVYM1,2019,0.1571,0.291,Chris Mueller
 player,Player xG per 90 (control),Oa5wVgVYM1,2020,0.291,0.1449,Chris Mueller
@@ -474,6 +522,7 @@ player,Player xG per 90 (control),Oa5wY8RXQ1,2021,0.3981,0.6136,Hany Mukhtar
 player,Player xG per 90 (control),Oa5wY8RXQ1,2022,0.6136,0.3946,Hany Mukhtar
 player,Player xG per 90 (control),Oa5wY8RXQ1,2023,0.3946,0.3557,Hany Mukhtar
 player,Player xG per 90 (control),Oa5wY8RXQ1,2024,0.3557,0.4557,Hany Mukhtar
+player,Player xG per 90 (control),Oa5wY8RXQ1,2025,0.4557,0.4329,Hany Mukhtar
 player,Player xG per 90 (control),Oa5wYKEXQ1,2023,0.039,0.0556,João Paulo
 player,Player xG per 90 (control),Oa5wdYB9q1,2023,0.324,0.4813,Elias Manoel
 player,Player xG per 90 (control),OlMl6GPqLz,2018,0.124,0.0999,Ike Opara
@@ -489,6 +538,8 @@ player,Player xG per 90 (control),OlMlam05Lz,2016,0.0855,0.1185,Brek Shea
 player,Player xG per 90 (control),OlMlam05Lz,2017,0.1185,0.1089,Brek Shea
 player,Player xG per 90 (control),OlMleWzR5L,2023,0.273,0.5265,Rafael Navarro
 player,Player xG per 90 (control),OlMleWzR5L,2024,0.5265,0.5087,Rafael Navarro
+player,Player xG per 90 (control),OlMleWzR5L,2025,0.5087,0.5918,Rafael Navarro
+player,Player xG per 90 (control),OlMlonPQLz,2025,0.2348,0.3815,Marco Reus
 player,Player xG per 90 (control),OlMlrpyAqL,2020,0.4771,0.2729,Lucas Cavallini
 player,Player xG per 90 (control),OlMlrpyAqL,2021,0.2729,0.4037,Lucas Cavallini
 player,Player xG per 90 (control),Pk5L1BXPqO,2020,0.2047,0.1137,Júnior Urso
@@ -506,11 +557,13 @@ player,Player xG per 90 (control),Pk5Lb0NQOW,2016,0.0713,0.0755,Tony Tchani
 player,Player xG per 90 (control),Pk5LbW7QOW,2013,0.0871,0.0803,Amobi Okugo
 player,Player xG per 90 (control),Pk5LeDgmqO,2023,0.1815,0.2692,Mateusz Bogusz
 player,Player xG per 90 (control),Pk5LeG0YqO,2024,0.1491,0.1877,Quinn Sullivan
+player,Player xG per 90 (control),Pk5LeG0YqO,2025,0.1877,0.368,Quinn Sullivan
 player,Player xG per 90 (control),Pk5LedyLqO,2022,0.205,0.2781,Thiago Almada
 player,Player xG per 90 (control),Pk5LedyLqO,2023,0.2781,0.3126,Thiago Almada
 player,Player xG per 90 (control),Pk5LegYPqO,2022,0.4251,0.2438,Ercan Kara
 player,Player xG per 90 (control),Pk5LgAwOMO,2022,0.4393,0.6492,Cucho Hernández
 player,Player xG per 90 (control),Pk5LgAwOMO,2023,0.6492,0.5385,Cucho Hernández
+player,Player xG per 90 (control),Pk5Lggy7MO,2025,0.3698,0.3835,Myrto Uzuni
 player,Player xG per 90 (control),Pk5LljN5OW,2018,0.0953,0.0913,Marc Rzatkowski
 player,Player xG per 90 (control),Vj580LD58n,2013,0.4871,0.4599,Mike Magee
 player,Player xG per 90 (control),Vj587nmM8n,2014,0.1868,0.1159,Teal Bunbury
@@ -540,6 +593,7 @@ player,Player xG per 90 (control),Vj58YwDDq8,2021,0.1272,0.1112,Justin Meram
 player,Player xG per 90 (control),Vj58YwDDq8,2022,0.1112,0.1393,Justin Meram
 player,Player xG per 90 (control),Vj58zZ2Q8n,2014,0.1122,0.169,Michael Bradley
 player,Player xG per 90 (control),XVqK0vNQ01,2016,0.268,0.1322,Michael de Leeuw
+player,Player xG per 90 (control),XVqKG1XWq0,2025,0.5332,0.4724,Simon Becher
 player,Player xG per 90 (control),XVqKLVBQ01,2013,0.1434,0.1922,Brad Davis
 player,Player xG per 90 (control),XVqKLVBQ01,2014,0.1922,0.1301,Brad Davis
 player,Player xG per 90 (control),XVqKLVBQ01,2015,0.1301,0.1401,Brad Davis
@@ -564,7 +618,9 @@ player,Player xG per 90 (control),Xj5Y68Olqb,2021,0.3569,0.5087,Dániel Gazdag
 player,Player xG per 90 (control),Xj5Y68Olqb,2022,0.5087,0.3948,Dániel Gazdag
 player,Player xG per 90 (control),Xj5Y68Olqb,2023,0.3948,0.4385,Dániel Gazdag
 player,Player xG per 90 (control),Xj5Y68Olqb,2024,0.4385,0.3429,Dániel Gazdag
+player,Player xG per 90 (control),Xj5Y68Olqb,2025,0.3429,0.2784,Dániel Gazdag
 player,Player xG per 90 (control),Xj5Y6DJAqb,2018,0.1893,0.1256,Sebastián Saucedo
+player,Player xG per 90 (control),Xj5Y6KKaqb,2025,0.4355,0.4511,Anders Dreyer
 player,Player xG per 90 (control),Xj5Y6bvaqb,2021,0.1039,0.1394,Rayan Raveloson
 player,Player xG per 90 (control),Xj5Y6kWaqb,2023,0.0901,0.1095,Timothy Tillman
 player,Player xG per 90 (control),Xj5Y6kWaqb,2024,0.1095,0.0571,Timothy Tillman
@@ -574,6 +630,7 @@ player,Player xG per 90 (control),Xj5Y87GAMb,2021,0.2778,0.1977,Yordy Reyna
 player,Player xG per 90 (control),Xj5Y8R7AMb,2021,0.6545,0.5615,Cristian Arango
 player,Player xG per 90 (control),Xj5Y8R7AMb,2024,0.5226,0.5059,Cristian Arango
 player,Player xG per 90 (control),Xj5Y8jyyMb,2023,0.3436,0.2182,Alan Pulido
+player,Player xG per 90 (control),Xj5Y9XmX5b,2025,0.1094,0.1536,Beau Leroux
 player,Player xG per 90 (control),Xj5Yrryqbd,2014,0.1274,0.1265,Maurice Edu
 player,Player xG per 90 (control),Z315V3nq9x,2015,0.1659,0.178,Steven Gerrard
 player,Player xG per 90 (control),a35rK94AqL,2018,0.2826,0.2089,Corey Baird
@@ -588,6 +645,7 @@ player,Player xG per 90 (control),a35rKGpLqL,2021,0.3828,0.2036,Dániel Sallói
 player,Player xG per 90 (control),a35rKGpLqL,2022,0.2036,0.1921,Dániel Sallói
 player,Player xG per 90 (control),a35rKGpLqL,2023,0.1921,0.1417,Dániel Sallói
 player,Player xG per 90 (control),a35rKGpLqL,2024,0.1417,0.2243,Dániel Sallói
+player,Player xG per 90 (control),a35rKGpLqL,2025,0.2243,0.2178,Dániel Sallói
 player,Player xG per 90 (control),a35rKZZwqL,2021,0.1578,0.265,Marvin Loría
 player,Player xG per 90 (control),a35rlRnwQL,2017,0.0693,0.0713,Francisco Calvo
 player,Player xG per 90 (control),a35rlRnwQL,2018,0.0713,0.1209,Francisco Calvo
@@ -595,6 +653,7 @@ player,Player xG per 90 (control),a35rm92ML6,2023,0.1027,0.0938,Mateusz Klich
 player,Player xG per 90 (control),a35rrkbG5L,2020,0.2508,0.2795,Tajon Buchanan
 player,Player xG per 90 (control),a35ry7P2ML,2023,0.3222,0.3686,João Klauss
 player,Player xG per 90 (control),a35ry7P2ML,2024,0.3686,0.4011,João Klauss
+player,Player xG per 90 (control),a35ry7P2ML,2025,0.4011,0.5346,João Klauss
 player,Player xG per 90 (control),a35ryXO2ML,2020,0.1971,0.1643,Luis Díaz
 player,Player xG per 90 (control),aDQ00OGQEv,2015,0.3668,0.4151,Jozy Altidore
 player,Player xG per 90 (control),aDQ00OGQEv,2016,0.4151,0.4897,Jozy Altidore
@@ -604,6 +663,8 @@ player,Player xG per 90 (control),aDQ0LRYWQE,2023,0.341,0.1913,Amine Bassi
 player,Player xG per 90 (control),aDQ0LoylQE,2024,0.0686,0.0842,Griffin Dorsey
 player,Player xG per 90 (control),aDQ0PDEpQE,2018,0.2548,0.1908,Santiago Mosquera
 player,Player xG per 90 (control),aDQ0PJpPQE,2024,0.4513,0.6087,Tai Baribo
+player,Player xG per 90 (control),aDQ0PJpPQE,2025,0.6087,0.5623,Tai Baribo
+player,Player xG per 90 (control),aDQ0PZY3QE,2025,0.3113,0.2141,Pep Biel
 player,Player xG per 90 (control),aDQ0PjnGQE,2015,0.1589,0.1558,Tommy McNamara
 player,Player xG per 90 (control),aDQ0PjnGQE,2016,0.1558,0.1335,Tommy McNamara
 player,Player xG per 90 (control),aDQ0PjnGQE,2021,0.0951,0.0944,Tommy McNamara
@@ -614,11 +675,13 @@ player,Player xG per 90 (control),aDQ0PnvBQE,2019,0.1158,0.2098,Djordje Mihailov
 player,Player xG per 90 (control),aDQ0PnvBQE,2020,0.2098,0.1555,Djordje Mihailovic
 player,Player xG per 90 (control),aDQ0PnvBQE,2021,0.1555,0.2284,Djordje Mihailovic
 player,Player xG per 90 (control),aDQ0PnvBQE,2024,0.3774,0.3254,Djordje Mihailovic
+player,Player xG per 90 (control),aDQ0PnvBQE,2025,0.3254,0.1687,Djordje Mihailovic
 player,Player xG per 90 (control),aDQ0PwXWQE,2021,0.1643,0.1848,Efrain Álvarez
 player,Player xG per 90 (control),aDQ0a0x3ME,2015,0.3901,0.4539,David Accam
 player,Player xG per 90 (control),aDQ0a0x3ME,2016,0.4539,0.3735,David Accam
 player,Player xG per 90 (control),aDQ0a0x3ME,2017,0.3735,0.2363,David Accam
 player,Player xG per 90 (control),aDQ0a0x3ME,2018,0.2363,0.2523,David Accam
+player,Player xG per 90 (control),aDQ0aG9pME,2025,0.1723,0.2121,Aleksey Miranchuk
 player,Player xG per 90 (control),aDQ0aVkWME,2024,0.3758,0.4792,Jamal Thiaré
 player,Player xG per 90 (control),aDQ0adk3ME,2016,0.4682,0.3853,Roland Alberg
 player,Player xG per 90 (control),aDQ0avK3ME,2016,0.1102,0.088,Steven Birnbaum
@@ -639,6 +702,7 @@ player,Player xG per 90 (control),e7MzXXKqr0,2015,0.1054,0.0804,Cristián Maidan
 player,Player xG per 90 (control),e7MzXrOqr0,2017,0.2027,0.2695,Víctor Vázquez
 player,Player xG per 90 (control),e7MzXrOqr0,2021,0.1159,0.0915,Víctor Vázquez
 player,Player xG per 90 (control),e7MzZ63OMr,2024,0.1872,0.1862,Bernard Kamungo
+player,Player xG per 90 (control),e7MzZ63OMr,2025,0.1862,0.1078,Bernard Kamungo
 player,Player xG per 90 (control),e7MzZprjMr,2024,0.6642,0.2921,William Agada
 player,Player xG per 90 (control),e7Mze47Qr0,2016,0.0355,0.0649,Maynor Figueroa
 player,Player xG per 90 (control),e7Mzljpjqr,2017,0.1419,0.1183,Yangel Herrera
@@ -669,6 +733,7 @@ player,Player xG per 90 (control),eV5DjyaQKn,2018,0.4452,0.5864,Nemanja Nikolic
 player,Player xG per 90 (control),eV5Dy9OqKn,2014,0.1786,0.1869,Gabriel Torres
 player,Player xG per 90 (control),eV5DzXvnQK,2023,0.04,0.063,Brayan Vera
 player,Player xG per 90 (control),eV5DzXvnQK,2024,0.063,0.0425,Brayan Vera
+player,Player xG per 90 (control),eV5DzXvnQK,2025,0.0425,0.0535,Brayan Vera
 player,Player xG per 90 (control),eVq3EEXMWO,2014,0.0865,0.123,Paulo Nagamura
 player,Player xG per 90 (control),eVq3a8XyMW,2018,0.2237,0.1557,Ismael Tajouri-Shradi
 player,Player xG per 90 (control),eVq3apWvMW,2018,0.1525,0.1663,Pedro Santos
@@ -686,6 +751,8 @@ player,Player xG per 90 (control),eVq3xXDDQW,2021,0.1221,0.137,Cristian Cássere
 player,Player xG per 90 (control),eVq3xXDDQW,2022,0.137,0.0688,Cristian Cásseres Jr
 player,Player xG per 90 (control),eVq3xXL6QW,2020,0.2908,0.225,Brian Rodríguez
 player,Player xG per 90 (control),eVq3xk1VQW,2024,0.074,0.0997,Sebastian Berhalter
+player,Player xG per 90 (control),eVq3xk1VQW,2025,0.0997,0.2231,Sebastian Berhalter
+player,Player xG per 90 (control),eVq3y6KGMW,2025,0.2827,0.2969,David Martínez
 player,Player xG per 90 (control),eVq3yp76MW,2024,0.5005,0.7249,Alonso Martínez
 player,Player xG per 90 (control),gOMn4PlqwN,2013,0.207,0.2036,Rodney Wallace
 player,Player xG per 90 (control),gOMn4PlqwN,2014,0.2036,0.1245,Rodney Wallace
@@ -702,6 +769,7 @@ player,Player xG per 90 (control),gOMn6n8XMw,2017,0.3786,0.3127,Christian Ramír
 player,Player xG per 90 (control),gOMn6n8XMw,2018,0.3127,0.5091,Christian Ramírez
 player,Player xG per 90 (control),gOMn6n8XMw,2023,0.3091,0.4389,Christian Ramírez
 player,Player xG per 90 (control),gOMn6n8XMw,2024,0.4389,0.4349,Christian Ramírez
+player,Player xG per 90 (control),gOMn6n8XMw,2025,0.4349,0.3202,Christian Ramírez
 player,Player xG per 90 (control),gOMn6oPAMw,2022,0.4504,0.2145,Federico Bernardeschi
 player,Player xG per 90 (control),gOMn6oPAMw,2023,0.2145,0.307,Federico Bernardeschi
 player,Player xG per 90 (control),gOMn6oPAMw,2024,0.307,0.2783,Federico Bernardeschi
@@ -725,6 +793,7 @@ player,Player xG per 90 (control),gOMnR96lMw,2021,0.1352,0.1166,Alex Muyl
 player,Player xG per 90 (control),gOMnR96lMw,2022,0.1166,0.0751,Alex Muyl
 player,Player xG per 90 (control),gOMnR96lMw,2023,0.0751,0.1802,Alex Muyl
 player,Player xG per 90 (control),gOMnR96lMw,2024,0.1802,0.176,Alex Muyl
+player,Player xG per 90 (control),gOMnRE8BMw,2025,0.2051,0.3935,Marcel Hartel
 player,Player xG per 90 (control),gOMnRPxXMw,2015,0.2236,0.1891,Michael Barrios
 player,Player xG per 90 (control),gOMnRPxXMw,2016,0.1891,0.1754,Michael Barrios
 player,Player xG per 90 (control),gOMnRPxXMw,2017,0.1754,0.1969,Michael Barrios
@@ -738,6 +807,7 @@ player,Player xG per 90 (control),gOMnRxreMw,2020,0.2604,0.2788,Andre Shinyashik
 player,Player xG per 90 (control),gOMnRxreMw,2021,0.2788,0.2757,Andre Shinyashiki
 player,Player xG per 90 (control),gOMnl3y6qw,2023,0.2864,0.2084,Jeong Sang-Bin
 player,Player xG per 90 (control),gOMnlKNeqw,2024,0.3347,0.3914,Liel Abada
+player,Player xG per 90 (control),gOMnlKNeqw,2025,0.3914,0.4097,Liel Abada
 player,Player xG per 90 (control),gOMnv1XMwN,2018,0.1746,0.1663,Magnus Eriksson
 player,Player xG per 90 (control),gOMnzEOMwN,2014,0.1288,0.1818,Andrés Romero
 player,Player xG per 90 (control),gjMN614vMK,2023,0.2897,0.5038,Ramiro Enrique
@@ -778,15 +848,19 @@ player,Player xG per 90 (control),gpMOa0lnqz,2021,0.2808,0.331,Luiz Araújo
 player,Player xG per 90 (control),gpMOa0lnqz,2022,0.331,0.2574,Luiz Araújo
 player,Player xG per 90 (control),gpMOa6zrqz,2021,0.1369,0.241,Derrick Etienne Jr.
 player,Player xG per 90 (control),gpMOalwDqz,2024,0.0481,0.0608,Ian Harkes
+player,Player xG per 90 (control),gpMOeEnOqz,2025,0.2491,0.2176,Zavier Gozo
 player,Player xG per 90 (control),gpMOeGdrqz,2024,0.155,0.2985,Antony
+player,Player xG per 90 (control),gpMOeGdrqz,2025,0.2985,0.2303,Antony
 player,Player xG per 90 (control),gpMOk9rMzy,2015,0.2473,0.2843,Chris Pontius
 player,Player xG per 90 (control),gpMOk9rMzy,2016,0.2843,0.1565,Chris Pontius
 player,Player xG per 90 (control),gpMOk9rMzy,2017,0.1565,0.1561,Chris Pontius
 player,Player xG per 90 (control),gpMOmoOqzy,2013,0.1219,0.1273,Marcelo Sarvas
 player,Player xG per 90 (control),gpMOmoOqzy,2014,0.1273,0.0734,Marcelo Sarvas
 player,Player xG per 90 (control),gpMOmoOqzy,2015,0.0734,0.0704,Marcelo Sarvas
+player,Player xG per 90 (control),gpMOo1JyMz,2025,0.2162,0.161,Theo Corbeanu
 player,Player xG per 90 (control),gpMOoOpOMz,2023,0.0619,0.0938,Bryce Duke
 player,Player xG per 90 (control),gpMOoayMzy,2018,0.5718,0.8005,Zlatan Ibrahimovic
+player,Player xG per 90 (control),gpMOogB1Mz,2025,0.1392,0.1435,Telasco Segovia
 player,Player xG per 90 (control),gpMOpB15zy,2019,0.3379,0.3974,Fredy Montero
 player,Player xG per 90 (control),gpMOpB15zy,2020,0.3974,0.359,Fredy Montero
 player,Player xG per 90 (control),gpMOpB15zy,2021,0.359,0.3468,Fredy Montero
@@ -815,26 +889,32 @@ player,Player xG per 90 (control),gpMOzKV7Qz,2014,0.3073,0.242,Kekuta Manneh
 player,Player xG per 90 (control),gpMOzKV7Qz,2015,0.242,0.2529,Kekuta Manneh
 player,Player xG per 90 (control),gpMOzKV7Qz,2016,0.2529,0.1954,Kekuta Manneh
 player,Player xG per 90 (control),gpMOzZlrQz,2020,0.1149,0.1035,Álvaro Medrán
+player,Player xG per 90 (control),jYQJ14KyqG,2025,0.2798,0.3868,Philip Zinckernagel
 player,Player xG per 90 (control),jYQJ1GRWqG,2016,0.0224,0.0216,Carlos Gruezo
 player,Player xG per 90 (control),jYQJ1GRWqG,2017,0.0216,0.0809,Carlos Gruezo
 player,Player xG per 90 (control),jYQJB7wVQG,2020,0.2024,0.2796,Cole Bassett
 player,Player xG per 90 (control),jYQJB7wVQG,2023,0.1577,0.2108,Cole Bassett
 player,Player xG per 90 (control),jYQJB7wVQG,2024,0.2108,0.229,Cole Bassett
+player,Player xG per 90 (control),jYQJB7wVQG,2025,0.229,0.2007,Cole Bassett
 player,Player xG per 90 (control),jYQJNEyQGR,2017,0.0423,0.0716,Haris Medunjanin
 player,Player xG per 90 (control),jYQJNEyQGR,2018,0.0716,0.0315,Haris Medunjanin
 player,Player xG per 90 (control),jYQJOaZMGR,2013,0.0636,0.0753,Osvaldo Alonso
 player,Player xG per 90 (control),jYQJOaZMGR,2016,0.0578,0.0591,Osvaldo Alonso
+player,Player xG per 90 (control),jYQJYXpPqG,2025,0.1169,0.4859,Tyrese Spicer
 player,Player xG per 90 (control),jYQJa7wWqG,2022,0.2723,0.2333,Gabriel Pereira
 player,Player xG per 90 (control),jYQJaaBdqG,2023,0.0524,0.0678,Jack McGlynn
 player,Player xG per 90 (control),jYQJaaBdqG,2024,0.0678,0.1358,Jack McGlynn
+player,Player xG per 90 (control),jYQJaaBdqG,2025,0.1358,0.0364,Jack McGlynn
 player,Player xG per 90 (control),jYQJamlEqG,2022,0.2248,0.4367,Bongokuhle Hlongwane
 player,Player xG per 90 (control),jYQJamlEqG,2023,0.4367,0.3897,Bongokuhle Hlongwane
 player,Player xG per 90 (control),jYQJamlEqG,2024,0.3897,0.1547,Bongokuhle Hlongwane
 player,Player xG per 90 (control),jYQJznnkQG,2023,0.0538,0.0521,Chris Durkin
 player,Player xG per 90 (control),jYQJznrBQG,2024,0.4491,0.5088,Prince Owusu
+player,Player xG per 90 (control),jYQJznrBQG,2025,0.5088,0.5485,Prince Owusu
 player,Player xG per 90 (control),kRQa22abMK,2021,0.0828,0.1155,Bill Tuiloma
 player,Player xG per 90 (control),kRQa2AvjMK,2023,0.254,0.369,Evander
 player,Player xG per 90 (control),kRQa2AvjMK,2024,0.369,0.249,Evander
+player,Player xG per 90 (control),kRQa2AvjMK,2025,0.249,0.3511,Evander
 player,Player xG per 90 (control),kRQaG3Y5KZ,2014,0.0966,0.0716,Vincent Nogueira
 player,Player xG per 90 (control),kRQaYR8QKZ,2013,0.3144,0.1958,Dominic Oduro
 player,Player xG per 90 (control),kRQaYR8QKZ,2014,0.1958,0.3671,Dominic Oduro
@@ -852,6 +932,7 @@ player,Player xG per 90 (control),kRQabvYbMK,2021,0.0815,0.1069,Walker Zimmerman
 player,Player xG per 90 (control),kRQadBoqKZ,2014,0.0716,0.0468,Chris Tierney
 player,Player xG per 90 (control),kRQaoNZj5K,2021,0.5556,0.2241,Miguel Berry
 player,Player xG per 90 (control),kRQaovVo5K,2024,0.452,0.3458,Gabriel Pec
+player,Player xG per 90 (control),kRQaovVo5K,2025,0.3458,0.4415,Gabriel Pec
 player,Player xG per 90 (control),l7vQ7125D1,2013,0.3336,0.2226,Thierry Henry
 player,Player xG per 90 (control),ljqE20nYQx,2024,0.1779,0.0718,Sebastian Kowalczyk
 player,Player xG per 90 (control),ljqE2EWkQx,2018,0.1081,0.1929,Cristhian Paredes
@@ -870,7 +951,10 @@ player,Player xG per 90 (control),ljqE2VkOQx,2022,0.3589,0.4464,Luciano Acosta
 player,Player xG per 90 (control),ljqE2VkOQx,2023,0.4464,0.3375,Luciano Acosta
 player,Player xG per 90 (control),ljqE2VkOQx,2024,0.3375,0.2509,Luciano Acosta
 player,Player xG per 90 (control),ljqE83Y5x0,2018,0.0566,0.0872,Anton Tinnerholm
+player,Player xG per 90 (control),ljqEJonzQx,2025,0.481,0.3963,Bruno Damiani
 player,Player xG per 90 (control),ljqEL4wo5x,2024,0.0933,0.3084,Gerardo Valenzuela
+player,Player xG per 90 (control),ljqEL4wo5x,2025,0.3084,0.1025,Gerardo Valenzuela
+player,Player xG per 90 (control),ljqELmeo5x,2025,0.3112,0.2409,Ousseni Bouda
 player,Player xG per 90 (control),ljqENjNQx0,2013,0.3881,0.2951,Eddie Johnson
 player,Player xG per 90 (control),ljqEjAWwQx,2017,0.2739,0.2494,Romain Alessandrini
 player,Player xG per 90 (control),ljqEjLaEQx,2013,0.2668,0.2458,Diego Fagundez
@@ -892,16 +976,19 @@ player,Player xG per 90 (control),mvzqojj5ap,2013,0.4722,0.5898,Robbie Keane
 player,Player xG per 90 (control),mvzqojj5ap,2014,0.5898,0.5444,Robbie Keane
 player,Player xG per 90 (control),mvzqojj5ap,2015,0.5444,0.6501,Robbie Keane
 player,Player xG per 90 (control),odMX70VAQY,2024,0.2399,0.3242,Calvin Harris
+player,Player xG per 90 (control),odMX70VAQY,2025,0.3242,0.27,Calvin Harris
 player,Player xG per 90 (control),odMX8nN0MY,2020,0.282,0.3158,Jesús Medina
 player,Player xG per 90 (control),odMXBZeqYL,2013,0.3063,0.2565,Fabian Espindola
 player,Player xG per 90 (control),odMXBZeqYL,2014,0.2565,0.3548,Fabian Espindola
 player,Player xG per 90 (control),odMXBZeqYL,2015,0.3548,0.4561,Fabian Espindola
 player,Player xG per 90 (control),odMXGL8JQY,2024,0.2436,0.1734,Logan Farrington
+player,Player xG per 90 (control),odMXGL8JQY,2025,0.1734,0.4228,Logan Farrington
 player,Player xG per 90 (control),odMXR9k2qY,2018,0.0546,0.0364,Luis Caicedo
 player,Player xG per 90 (control),odMXRLKWqY,2021,0.0323,0.0353,Claudio Bravo
 player,Player xG per 90 (control),odMXRLKWqY,2022,0.0353,0.0329,Claudio Bravo
 player,Player xG per 90 (control),odMXRxV2qY,2023,0.4646,0.6275,Dénis Bouanga
 player,Player xG per 90 (control),odMXRxV2qY,2024,0.6275,0.7177,Dénis Bouanga
+player,Player xG per 90 (control),odMXRxV2qY,2025,0.7177,0.465,Dénis Bouanga
 player,Player xG per 90 (control),odMXeda5YL,2013,0.2618,0.2204,Lamar Neagle
 player,Player xG per 90 (control),odMXeda5YL,2014,0.2204,0.2227,Lamar Neagle
 player,Player xG per 90 (control),odMXeda5YL,2015,0.2227,0.3535,Lamar Neagle
@@ -917,10 +1004,13 @@ player,Player xG per 90 (control),p6qbOeRXQ0,2023,0.4033,0.385,Jordan Morris
 player,Player xG per 90 (control),p6qbOkywQ0,2020,0.0726,0.0474,Pablo Ruiz
 player,Player xG per 90 (control),p6qbOkywQ0,2021,0.0474,0.1375,Pablo Ruiz
 player,Player xG per 90 (control),p6qbOkywQ0,2022,0.1375,0.0554,Pablo Ruiz
+player,Player xG per 90 (control),p6qbOn3DQ0,2025,0.2105,0.3426,Jonathan Bamba
 player,Player xG per 90 (control),p6qbOnb8Q0,2024,0.359,0.1837,Saba Lobjanidze
+player,Player xG per 90 (control),p6qbOnb8Q0,2025,0.1837,0.2664,Saba Lobjanidze
 player,Player xG per 90 (control),p6qbeZ1p50,2020,0.2355,0.3973,Robin Lod
 player,Player xG per 90 (control),p6qbeZ1p50,2021,0.3973,0.217,Robin Lod
 player,Player xG per 90 (control),p6qbeZ1p50,2024,0.1478,0.1165,Robin Lod
+player,Player xG per 90 (control),p6qbeZ1p50,2025,0.1165,0.2515,Robin Lod
 player,Player xG per 90 (control),p6qbenoB50,2014,0.3093,0.2544,Ethan Finlay
 player,Player xG per 90 (control),p6qbenoB50,2015,0.2544,0.2827,Ethan Finlay
 player,Player xG per 90 (control),p6qbenoB50,2016,0.2827,0.2308,Ethan Finlay
@@ -928,6 +1018,7 @@ player,Player xG per 90 (control),p6qbenoB50,2021,0.1705,0.1532,Ethan Finlay
 player,Player xG per 90 (control),p6qbenoB50,2022,0.1532,0.1847,Ethan Finlay
 player,Player xG per 90 (control),p6qbgGEpQ0,2023,0.1085,0.1891,Kerwin Vargas
 player,Player xG per 90 (control),p6qbgGEpQ0,2024,0.1891,0.226,Kerwin Vargas
+player,Player xG per 90 (control),p6qbgGEpQ0,2025,0.226,0.2324,Kerwin Vargas
 player,Player xG per 90 (control),p6qboAn8Q0,2024,0.2206,0.1414,Luca Orellano
 player,Player xG per 90 (control),raMy4eBQd2,2014,0.5968,0.473,Dom Dwyer
 player,Player xG per 90 (control),raMy4eBQd2,2015,0.473,0.4734,Dom Dwyer
@@ -941,6 +1032,7 @@ player,Player xG per 90 (control),raMyAGEBMd,2020,0.1858,0.3172,Fafa Picault
 player,Player xG per 90 (control),raMyAGEBMd,2021,0.3172,0.2571,Fafa Picault
 player,Player xG per 90 (control),raMyAGEBMd,2022,0.2571,0.2208,Fafa Picault
 player,Player xG per 90 (control),raMyAGEBMd,2023,0.2208,0.4087,Fafa Picault
+player,Player xG per 90 (control),raMyAWZAMd,2025,0.4959,0.5602,Kévin Denkey
 player,Player xG per 90 (control),raMyAZR2Md,2016,0.0827,0.1491,Cristian Roldan
 player,Player xG per 90 (control),raMyAZR2Md,2017,0.1491,0.0916,Cristian Roldan
 player,Player xG per 90 (control),raMyAZR2Md,2018,0.0916,0.1023,Cristian Roldan
@@ -950,10 +1042,13 @@ player,Player xG per 90 (control),raMyAZR2Md,2021,0.2042,0.1544,Cristian Roldan
 player,Player xG per 90 (control),raMyAZR2Md,2022,0.1544,0.2152,Cristian Roldan
 player,Player xG per 90 (control),raMyAZR2Md,2023,0.2152,0.0485,Cristian Roldan
 player,Player xG per 90 (control),raMyAZR2Md,2024,0.0485,0.0639,Cristian Roldan
+player,Player xG per 90 (control),raMyAZR2Md,2025,0.0639,0.0905,Cristian Roldan
 player,Player xG per 90 (control),raMyAywlMd,2017,0.2978,0.4846,Miguel Almirón
+player,Player xG per 90 (control),raMyAywlMd,2025,0.3098,0.4137,Miguel Almirón
 player,Player xG per 90 (control),raMyDGeQd2,2013,0.1962,0.1408,Dilly Duka
 player,Player xG per 90 (control),raMyDGeQd2,2014,0.1408,0.1558,Dilly Duka
 player,Player xG per 90 (control),raMyJE25d2,2013,0.0905,0.0841,Eric Alexander
+player,Player xG per 90 (control),raMyrEDR5d,2025,0.0774,0.1666,Patrickson Delgado
 player,Player xG per 90 (control),raMyxpAQd2,2014,0.4757,0.1816,Vicente Sánchez
 player,Player xG per 90 (control),raMyyJaAMd,2022,0.0478,0.0591,Paul Marie
 player,Player xG per 90 (control),vzqo4GNQap,2013,0.1479,0.1031,Graham Zusi
@@ -965,11 +1060,18 @@ player,Player xG per 90 (control),vzqo4GNQap,2018,0.0739,0.0468,Graham Zusi
 player,Player xG per 90 (control),vzqo4PJQap,2013,0.1341,0.1988,Danny Cruz
 player,Player xG per 90 (control),vzqo78BJqa,2022,0.1438,0.2658,Omir Fernández
 player,Player xG per 90 (control),vzqo78BJqa,2023,0.2658,0.1687,Omir Fernández
+player,Player xG per 90 (control),vzqo7EpLqa,2025,0.1829,0.2399,Anthony Markanich
 player,Player xG per 90 (control),vzqo7mXJqa,2023,0.178,0.149,Iván Angulo
 player,Player xG per 90 (control),vzqo7mXJqa,2024,0.149,0.1457,Iván Angulo
+player,Player xG per 90 (control),vzqo7mXJqa,2025,0.1457,0.169,Iván Angulo
+player,Player xG per 90 (control),vzqo7o4kqa,2025,0.4424,0.6872,Milan Iloski
 player,Player xG per 90 (control),vzqo7zWLqa,2024,0.3601,0.6376,Hugo Cuypers
+player,Player xG per 90 (control),vzqo7zWLqa,2025,0.6376,0.835,Hugo Cuypers
+player,Player xG per 90 (control),vzqo7zdZqa,2025,0.056,0.0579,Oliver Larraz
 player,Player xG per 90 (control),vzqoWWYqap,2013,0.0928,0.0528,Nick LaBrocca
+player,Player xG per 90 (control),vzqod7xBQa,2025,0.104,0.1266,Shapi Suleymanov
 player,Player xG per 90 (control),vzqoddvZQa,2024,0.1294,0.2081,Dante Sealy
+player,Player xG per 90 (control),vzqoddvZQa,2025,0.2081,0.1693,Dante Sealy
 player,Player xG per 90 (control),vzqodgRYQa,2023,0.338,0.3406,Sunusi Ibrahim
 player,Player xG per 90 (control),vzqodxN7Qa,2024,0.3255,0.3133,Jacen Russell-Rowe
 player,Player xG per 90 (control),vzqorGW75a,2023,0.0951,0.064,Gastón Brugman
@@ -977,8 +1079,10 @@ player,Player xG per 90 (control),vzqorrRk5a,2021,0.1826,0.2408,Carles Gil
 player,Player xG per 90 (control),vzqorrRk5a,2022,0.2408,0.2387,Carles Gil
 player,Player xG per 90 (control),vzqorrRk5a,2023,0.2387,0.1264,Carles Gil
 player,Player xG per 90 (control),vzqorrRk5a,2024,0.1264,0.1982,Carles Gil
+player,Player xG per 90 (control),vzqorrRk5a,2025,0.1982,0.3079,Carles Gil
 player,Player xG per 90 (control),vzqorvWB5a,2017,0.1,0.0914,Dillon Serna
 player,Player xG per 90 (control),vzqowm7qap,2024,0.625,0.7969,Lionel Messi
+player,Player xG per 90 (control),vzqowm7qap,2025,0.7969,0.7377,Lionel Messi
 player,Player xG per 90 (control),vzqozAB5ap,2019,0.3211,0.3054,Gustavo Bou
 player,Player xG per 90 (control),vzqozAB5ap,2020,0.3054,0.3532,Gustavo Bou
 player,Player xG per 90 (control),vzqozAB5ap,2021,0.3532,0.333,Gustavo Bou
@@ -987,19 +1091,23 @@ player,Player xG per 90 (control),wvq90Ym5Wn,2022,0.2335,0.1434,Xherdan Shaqiri
 player,Player xG per 90 (control),wvq94DB5Wn,2018,0.3066,0.4876,Krisztián Németh
 player,Player xG per 90 (control),wvq9XGwN5W,2023,0.1619,0.3871,Andrés Gómez
 player,Player xG per 90 (control),wvq9Xp1B5W,2024,0.2628,0.2536,Gabriel Pirani
+player,Player xG per 90 (control),wvq9Xp1B5W,2025,0.2536,0.1559,Gabriel Pirani
 player,Player xG per 90 (control),wvq9bOBQWn,2013,0.1824,0.1692,Felipe
 player,Player xG per 90 (control),wvq9bOBQWn,2014,0.1692,0.1153,Felipe
 player,Player xG per 90 (control),wvq9bOBQWn,2015,0.1153,0.1158,Felipe
 player,Player xG per 90 (control),wvq9bOBQWn,2016,0.1158,0.0351,Felipe
 player,Player xG per 90 (control),wvq9bOBQWn,2017,0.0351,0.0508,Felipe
+player,Player xG per 90 (control),wvq9eLBwqW,2025,0.0645,0.1297,Alhassan Yusuf
 player,Player xG per 90 (control),wvq9eWbBqW,2022,0.1971,0.2228,Deandre Kerr
 player,Player xG per 90 (control),wvq9eWbBqW,2023,0.2228,0.2859,Deandre Kerr
 player,Player xG per 90 (control),wvq9gPmNMW,2021,0.0823,0.0814,Jack Elliott
 player,Player xG per 90 (control),wvq9gPmNMW,2022,0.0814,0.0963,Jack Elliott
+player,Player xG per 90 (control),wvq9gPmNMW,2025,0.0665,0.0649,Jack Elliott
 player,Player xG per 90 (control),wvq9go6aMW,2018,0.3512,0.36,Diego Rossi
 player,Player xG per 90 (control),wvq9go6aMW,2019,0.36,0.4685,Diego Rossi
 player,Player xG per 90 (control),wvq9go6aMW,2020,0.4685,0.419,Diego Rossi
 player,Player xG per 90 (control),wvq9go6aMW,2024,0.3433,0.4056,Diego Rossi
+player,Player xG per 90 (control),wvq9go6aMW,2025,0.4056,0.2948,Diego Rossi
 player,Player xG per 90 (control),wvq9p10l5W,2021,0.1622,0.1714,Yimmi Chará
 player,Player xG per 90 (control),wvq9pAjl5W,2019,0.1159,0.1234,Ryan Hollingshead
 player,Player xG per 90 (control),wvq9pAjl5W,2020,0.1234,0.0762,Ryan Hollingshead
@@ -1007,6 +1115,7 @@ player,Player xG per 90 (control),wvq9pAjl5W,2021,0.0762,0.1095,Ryan Hollingshea
 player,Player xG per 90 (control),wvq9pAjl5W,2022,0.1095,0.0586,Ryan Hollingshead
 player,Player xG per 90 (control),wvq9pAjl5W,2023,0.0586,0.0561,Ryan Hollingshead
 player,Player xG per 90 (control),wvq9pAjl5W,2024,0.0561,0.1668,Ryan Hollingshead
+player,Player xG per 90 (control),wvq9pAjl5W,2025,0.1668,0.1471,Ryan Hollingshead
 player,Player xG per 90 (control),wvq9wYNMWn,2020,0.068,0.0923,Victor Wanyama
 player,Player xG per 90 (control),wvq9wYNMWn,2021,0.0923,0.0623,Victor Wanyama
 player,Player xG per 90 (control),xW5p4rJ5g1,2014,0.1383,0.0885,Baggio Husidic
@@ -1024,7 +1133,10 @@ player,Player xG per 90 (control),xW5prl1KQg,2016,0.2768,0.3028,Dominique Badji
 player,Player xG per 90 (control),xW5prl1KQg,2017,0.3028,0.3766,Dominique Badji
 player,Player xG per 90 (control),xW5prl1KQg,2018,0.3766,0.2844,Dominique Badji
 player,Player xG per 90 (control),xW5prl1KQg,2022,0.243,0.3238,Dominique Badji
+player,Player xG per 90 (control),xW5pw3PYMg,2025,0.0938,0.0746,Conrad Wallem
+player,Player xG per 90 (control),xW5pw8KGMg,2025,0.2909,0.0546,Lawrence Ennali
 player,Player xG per 90 (control),xW5pynPBqg,2024,0.0532,0.0556,Guilherme Biro
+player,Player xG per 90 (control),xW5pynPBqg,2025,0.0556,0.0499,Guilherme Biro
 player,Player xG per 90 (control),xW5pyyaJqg,2023,0.0499,0.0894,Braian Ojeda
 player,Player xG per 90 (control),xW5pyyaJqg,2024,0.0894,0.0742,Braian Ojeda
 player,Player xG per 90 (control),zeQZ32rMKw,2013,0.4205,0.5474,Marco Di Vaio
@@ -1037,6 +1149,7 @@ player,Player xG per 90 (control),zeQZJwX1QK,2013,0.1036,0.105,Nick DeLeon
 player,Player xG per 90 (control),zeQZJwX1QK,2014,0.105,0.1198,Nick DeLeon
 player,Player xG per 90 (control),zeQZJwX1QK,2015,0.1198,0.0827,Nick DeLeon
 player,Player xG per 90 (control),zeQZKbYMKw,2024,0.5114,0.4911,Luis Suárez
+player,Player xG per 90 (control),zeQZKbYMKw,2025,0.4911,0.4816,Luis Suárez
 player,Player xG per 90 (control),zeQZbngQKw,2013,0.159,0.2878,Lee Nguyen
 player,Player xG per 90 (control),zeQZbngQKw,2014,0.2878,0.2474,Lee Nguyen
 player,Player xG per 90 (control),zeQZbngQKw,2015,0.2474,0.2229,Lee Nguyen
@@ -1047,6 +1160,8 @@ player,Player xG per 90 (control),zeQZzPgQKw,2018,0.3297,0.5076,Danny Hoesen
 player,Player finishing (goals - xG),0Oq60VgM6D,2013,-0.8128,-1.125,Jeff Larentowicz
 player,Player finishing (goals - xG),0Oq60VgM6D,2014,-1.125,-0.4769,Jeff Larentowicz
 player,Player finishing (goals - xG),0Oq630dXQ6,2021,-2.8965,-4.1701,Kévin Cabral
+player,Player finishing (goals - xG),0Oq63YndQ6,2025,-0.8363,-0.5141,Onni Valakari
+player,Player finishing (goals - xG),0Oq6ENn256,2025,-0.7924,-3.175,Danny Musovski
 player,Player finishing (goals - xG),0Oq6bAPq6D,2022,1.2722,0.3137,Douglas Costa
 player,Player finishing (goals - xG),0Oq6ebd56D,2014,2.5721,1.2302,Marco Pappa
 player,Player finishing (goals - xG),0Oq6ebd56D,2015,1.2302,0.7388,Marco Pappa
@@ -1073,6 +1188,7 @@ player,Player finishing (goals - xG),0Oq6wv26Q6,2022,-2.1602,-2.1258,Jonathan Le
 player,Player finishing (goals - xG),0Oq6wvbgQ6,2024,0.2154,-1.9299,Vitor Costa
 player,Player finishing (goals - xG),0x5g2EKLM7,2023,-0.4377,-0.5057,Indiana Vassilev
 player,Player finishing (goals - xG),0x5g2EKLM7,2024,-0.5057,1.5678,Indiana Vassilev
+player,Player finishing (goals - xG),0x5g2EKLM7,2025,1.5678,1.0538,Indiana Vassilev
 player,Player finishing (goals - xG),0x5g2LVRM7,2018,0.573,-0.7958,Ronald Matarrita
 player,Player finishing (goals - xG),0x5gA17Q7O,2015,-2.2783,-1.8812,Juan Agudelo
 player,Player finishing (goals - xG),0x5gA17Q7O,2016,-1.8812,1.1131,Juan Agudelo
@@ -1096,6 +1212,7 @@ player,Player finishing (goals - xG),0x5gjnwM7O,2016,-0.0987,-2.0664,Mauro Díaz
 player,Player finishing (goals - xG),0x5gvyXM7O,2021,0.2985,0.3401,Jonathan Mensah
 player,Player finishing (goals - xG),2lqR1JJ5r0,2017,-1.8961,-4.4165,Marco Ureña
 player,Player finishing (goals - xG),2lqR7wZaQr,2024,1.0392,-1.5297,Max Arfsten
+player,Player finishing (goals - xG),2lqR7wZaQr,2025,-1.5297,0.8978,Max Arfsten
 player,Player finishing (goals - xG),2lqRBW0qr0,2018,5.9375,-1.2428,Aleksandar Katai
 player,Player finishing (goals - xG),2lqRR4Rxqr,2020,0.7105,-0.828,Lewis Morgan
 player,Player finishing (goals - xG),2lqRR4Rxqr,2021,-0.828,3.8185,Lewis Morgan
@@ -1120,9 +1237,12 @@ player,Player finishing (goals - xG),2lqRkZXDQr,2021,-2.0567,-0.6869,Cristian Es
 player,Player finishing (goals - xG),2lqRkZXDQr,2022,-0.6869,4.8164,Cristian Espinoza
 player,Player finishing (goals - xG),2lqRkZXDQr,2023,4.8164,-1.5495,Cristian Espinoza
 player,Player finishing (goals - xG),2lqRkZXDQr,2024,-1.5495,0.0857,Cristian Espinoza
+player,Player finishing (goals - xG),2lqRkZXDQr,2025,0.0857,-0.1518,Cristian Espinoza
 player,Player finishing (goals - xG),2lqRkbN4Qr,2024,1.6308,-0.5609,Paul Rothrock
+player,Player finishing (goals - xG),2lqRkbN4Qr,2025,-0.5609,0.733,Paul Rothrock
 player,Player finishing (goals - xG),2lqRked4Qr,2023,0.4635,-0.7119,Eduard Löwen
 player,Player finishing (goals - xG),2lqRked4Qr,2024,-0.7119,1.1677,Eduard Löwen
+player,Player finishing (goals - xG),2lqRked4Qr,2025,1.1677,0.5032,Eduard Löwen
 player,Player finishing (goals - xG),2lqRkoADQr,2016,2.4326,3.6707,Jack Harrison
 player,Player finishing (goals - xG),2lqRpEnMr0,2020,1.1811,-1.6776,Franco Jara
 player,Player finishing (goals - xG),2lqRpEnMr0,2021,-1.6776,-2.4046,Franco Jara
@@ -1134,6 +1254,7 @@ player,Player finishing (goals - xG),2vQ14B6Kqr,2022,-0.6802,2.2787,José Martí
 player,Player finishing (goals - xG),2vQ14JO8qr,2020,-1.0203,0.9006,Ignacio Aliseda
 player,Player finishing (goals - xG),2vQ14d4xqr,2022,0.2672,-1.2649,Riqui Puig
 player,Player finishing (goals - xG),2vQ14d4xqr,2023,-1.2649,3.5024,Riqui Puig
+player,Player finishing (goals - xG),2vQ14xl0qr,2025,-2.3489,-1.056,Dylan Chambost
 player,Player finishing (goals - xG),2vQ1L4XOqr,2015,1.9318,-3.5409,C.J. Sapong
 player,Player finishing (goals - xG),2vQ1L4XOqr,2016,-3.5409,1.2067,C.J. Sapong
 player,Player finishing (goals - xG),2vQ1L4XOqr,2017,1.2067,-5.0817,C.J. Sapong
@@ -1147,16 +1268,20 @@ player,Player finishing (goals - xG),2vQ1LYxbqr,2021,0.7612,3.3888,Paul Arriola
 player,Player finishing (goals - xG),2vQ1LYxbqr,2022,3.3888,-1.8051,Paul Arriola
 player,Player finishing (goals - xG),2vQ1LYxbqr,2023,-1.8051,-0.3876,Paul Arriola
 player,Player finishing (goals - xG),2vQ1N6yLMr,2023,-0.3955,-1.8988,Giacomo Vrioni
+player,Player finishing (goals - xG),2vQ1NBY8Mr,2025,0.4335,1.1304,Joaquín Pereyra
 player,Player finishing (goals - xG),2vQ1NO0OMr,2021,2.6529,-1.3054,Jáder Obrian
 player,Player finishing (goals - xG),2vQ1NO0OMr,2022,-1.3054,0.1993,Jáder Obrian
 player,Player finishing (goals - xG),2vQ1NO0OMr,2023,0.1993,2.4105,Jáder Obrian
+player,Player finishing (goals - xG),2vQ1NPw4Mr,2025,-1.0291,-2.3029,Emmanuel Sabbi
 player,Player finishing (goals - xG),2vQ1Nv7LMr,2020,0.6703,4.4362,Randall Leal
 player,Player finishing (goals - xG),2vQ1Nv7LMr,2021,4.4362,-1.0437,Randall Leal
 player,Player finishing (goals - xG),2vQ1Y30QrA,2013,-0.8846,-1.8704,Juninho
 player,Player finishing (goals - xG),2vQ1Y30QrA,2014,-1.8704,1.0521,Juninho
 player,Player finishing (goals - xG),2vQ1dVAwqr,2023,-1.4352,1.4786,Célio Pompeu
 player,Player finishing (goals - xG),2vQ1dVAwqr,2024,1.4786,-0.0683,Célio Pompeu
+player,Player finishing (goals - xG),315V7AgEq9,2025,-0.7311,-0.9919,Peyton Miller
 player,Player finishing (goals - xG),315VPR6vQ9,2024,5.2209,3.332,Petar Musa
+player,Player finishing (goals - xG),315VPR6vQ9,2025,3.332,-0.5277,Petar Musa
 player,Player finishing (goals - xG),315VPVXbQ9,2023,-1.9773,0.0759,Ibrahim Aliyu
 player,Player finishing (goals - xG),315VPVXbQ9,2024,0.0759,-0.9562,Ibrahim Aliyu
 player,Player finishing (goals - xG),315VPZmnQ9,2023,-0.8739,-1.2787,Aziel Jackson
@@ -1190,19 +1315,25 @@ player,Player finishing (goals - xG),4JMAaoZ6MK,2015,-0.395,-1.2336,Joao Plata
 player,Player finishing (goals - xG),4JMAaoZ6MK,2016,-1.2336,-6.7521,Joao Plata
 player,Player finishing (goals - xG),4JMAaoZ6MK,2017,-6.7521,1.2386,Joao Plata
 player,Player finishing (goals - xG),4JMAaoa7MK,2013,0.6165,-0.5875,Héctor Jiménez
+player,Player finishing (goals - xG),4JMAkkK1qK,2025,-0.4662,1.7189,Preston Judd
 player,Player finishing (goals - xG),4JMAoJgYqK,2021,0.6251,-0.0861,Cade Cowell
 player,Player finishing (goals - xG),4JMAoJgYqK,2022,-0.0861,-2.9677,Cade Cowell
 player,Player finishing (goals - xG),4JMAoL97qK,2022,-0.2744,2.4011,Julián Carranza
 player,Player finishing (goals - xG),4JMAoL97qK,2023,2.4011,0.8183,Julián Carranza
+player,Player finishing (goals - xG),4JMAormOqK,2025,-0.308,2.2173,David Da Costa
 player,Player finishing (goals - xG),4wM40zyMjB,2016,-3.0796,-0.8942,Yura Movsisyan
 player,Player finishing (goals - xG),4wM46RpqjB,2024,1.9238,1.4676,Emil Forsberg
+player,Player finishing (goals - xG),4wM46RpqjB,2025,1.4676,-3.9143,Emil Forsberg
 player,Player finishing (goals - xG),4wM4E6A5jB,2015,0.6023,-0.2643,Kaká
 player,Player finishing (goals - xG),4wM4E6A5jB,2016,-0.2643,2.0696,Kaká
+player,Player finishing (goals - xG),4wM4J0KNqj,2025,0.0916,-3.3107,Peglow
 player,Player finishing (goals - xG),4wM4JGblqj,2021,-1.121,-1.7635,Sean Nealis
 player,Player finishing (goals - xG),4wM4JmKAqj,2022,-0.4188,-2.3443,Santiago Moreno
 player,Player finishing (goals - xG),4wM4JmKAqj,2023,-2.3443,0.5454,Santiago Moreno
 player,Player finishing (goals - xG),4wM4JmKAqj,2024,0.5454,0.0186,Santiago Moreno
+player,Player finishing (goals - xG),4wM4JmKAqj,2025,0.0186,-1.1142,Santiago Moreno
 player,Player finishing (goals - xG),4wM4JrbBqj,2024,0.5115,0.9608,Pavel Bucha
+player,Player finishing (goals - xG),4wM4JrbBqj,2025,0.9608,3.5899,Pavel Bucha
 player,Player finishing (goals - xG),4wM4JyWBqj,2021,0.8657,0.42,Thiago Andrade
 player,Player finishing (goals - xG),4wM4NZyqjB,2013,0.3371,0.7454,Sam Cronin
 player,Player finishing (goals - xG),4wM4a9Gl5j,2022,0.1845,-0.2307,Coco Carrasquilla
@@ -1211,10 +1342,13 @@ player,Player finishing (goals - xG),4wM4ejN5jB,2015,0.2113,1.2722,David Villa
 player,Player finishing (goals - xG),4wM4ejN5jB,2016,1.2722,5.6755,David Villa
 player,Player finishing (goals - xG),4wM4ejN5jB,2017,5.6755,2.3399,David Villa
 player,Player finishing (goals - xG),7VqG08wXQv,2024,1.0528,-2.0713,Wikelman Carmona
+player,Player finishing (goals - xG),7VqG08wXQv,2025,-2.0713,0.9888,Wikelman Carmona
 player,Player finishing (goals - xG),7VqG0ZGYQv,2023,2.5272,1.7071,Diego Luna
 player,Player finishing (goals - xG),7VqG0ZGYQv,2024,1.7071,1.2891,Diego Luna
+player,Player finishing (goals - xG),7VqG0ZGYQv,2025,1.2891,1.645,Diego Luna
 player,Player finishing (goals - xG),7VqG0jDzQv,2023,1.8573,-1.4988,Maren Haile-Selassie
 player,Player finishing (goals - xG),7VqG0jDzQv,2024,-1.4988,-0.9774,Maren Haile-Selassie
+player,Player finishing (goals - xG),7VqG0jDzQv,2025,-0.9774,5.4933,Maren Haile-Selassie
 player,Player finishing (goals - xG),7VqG0wE6Qv,2023,-0.8772,-0.0615,Nathan Saliba
 player,Player finishing (goals - xG),7VqGWEeqvW,2015,1.6012,-1.4321,Kevin Doyle
 player,Player finishing (goals - xG),7VqGWEeqvW,2016,-1.4321,-1.1744,Kevin Doyle
@@ -1238,12 +1372,15 @@ player,Player finishing (goals - xG),7vQ73wYGQD,2022,2.1261,-4.2456,Héber
 player,Player finishing (goals - xG),7vQ74zEMD1,2013,0.913,-2.6107,Andrew Driver
 player,Player finishing (goals - xG),7vQ7BmAzqD,2023,-2.0693,2.1198,Hassani Dotson
 player,Player finishing (goals - xG),7vQ7J8JYqD,2024,-0.7883,-0.1539,Joseph Paintsil
+player,Player finishing (goals - xG),7vQ7J8JYqD,2025,-0.1539,-2.1344,Joseph Paintsil
+player,Player finishing (goals - xG),7vQ7eNPO5D,2025,0.6746,-2.0319,Mohammed Sofo
 player,Player finishing (goals - xG),7vQ7rmxEqD,2019,-2.858,0.0468,Jamiro Monteiro
 player,Player finishing (goals - xG),7vQ7rmxEqD,2020,0.0468,-0.7621,Jamiro Monteiro
 player,Player finishing (goals - xG),7vQ7rmxEqD,2021,-0.7621,0.9491,Jamiro Monteiro
 player,Player finishing (goals - xG),7vQ7rmxEqD,2022,0.9491,-1.8755,Jamiro Monteiro
 player,Player finishing (goals - xG),7vQ7rvNDqD,2020,-0.959,1.7614,Cristian Dájome
 player,Player finishing (goals - xG),7vQ7rvNDqD,2021,1.7614,-0.9635,Cristian Dájome
+player,Player finishing (goals - xG),7vQ7xWmYMD,2025,-0.3221,0.9943,Édier Ocampo
 player,Player finishing (goals - xG),9Yqd2xmMvJ,2018,3.069,2.2657,Felipe Gutiérrez
 player,Player finishing (goals - xG),9Yqd4Y7qvJ,2014,-0.1025,-3.9257,Quincy Amarikwa
 player,Player finishing (goals - xG),9Yqd4Y7qvJ,2015,-3.9257,-2.5481,Quincy Amarikwa
@@ -1254,6 +1391,7 @@ player,Player finishing (goals - xG),9Yqd6yrkMv,2020,1.9604,-0.5437,Sergio Santo
 player,Player finishing (goals - xG),9Yqd6yrkMv,2023,-1.1373,-1.9893,Sergio Santos
 player,Player finishing (goals - xG),9YqdEVkQvJ,2016,1.7019,1.4607,Arturo Álvarez
 player,Player finishing (goals - xG),9Yqdk9bk5v,2018,-1.0423,0.5531,Yohan Croizet
+player,Player finishing (goals - xG),9Yqdwlrj5v,2025,2.0624,0.5152,Marco Pašalić
 player,Player finishing (goals - xG),9Yqdx3EqvJ,2013,0.8429,-0.191,Benny Feilhaber
 player,Player finishing (goals - xG),9Yqdx3EqvJ,2014,-0.191,4.0572,Benny Feilhaber
 player,Player finishing (goals - xG),9Yqdx3EqvJ,2015,4.0572,0.4442,Benny Feilhaber
@@ -1263,13 +1401,17 @@ player,Player finishing (goals - xG),9Yqdx3EqvJ,2018,1.2353,1.0018,Benny Feilhab
 player,Player finishing (goals - xG),9vQ229oLQK,2022,0.7233,-0.3208,Erik Thommy
 player,Player finishing (goals - xG),9vQ229oLQK,2023,-0.3208,1.467,Erik Thommy
 player,Player finishing (goals - xG),9vQ229oLQK,2024,1.467,1.8017,Erik Thommy
+player,Player finishing (goals - xG),9vQ229oLQK,2025,1.8017,0.245,Erik Thommy
 player,Player finishing (goals - xG),9vQ22BR7QK,2021,2.5429,6.8845,Jesús Ferreira
 player,Player finishing (goals - xG),9vQ22BR7QK,2022,6.8845,1.8281,Jesús Ferreira
 player,Player finishing (goals - xG),9vQ22BR7QK,2023,1.8281,0.4056,Jesús Ferreira
 player,Player finishing (goals - xG),9vQ22BR7QK,2024,0.4056,-2.1911,Jesús Ferreira
+player,Player finishing (goals - xG),9vQ22BR7QK,2025,-2.1911,-1.7529,Jesús Ferreira
 player,Player finishing (goals - xG),9vQ22OOoQK,2021,0.6712,2.4806,Jackson Yueill
 player,Player finishing (goals - xG),9vQ22OOoQK,2022,2.4806,-0.6635,Jackson Yueill
 player,Player finishing (goals - xG),9vQ22nALQK,2024,0.541,-4.2874,Daniel Ríos
+player,Player finishing (goals - xG),9vQ22nALQK,2025,-4.2874,1.5306,Daniel Ríos
+player,Player finishing (goals - xG),9vQ248BL5K,2025,0.3747,2.3907,Idan Toklomati
 player,Player finishing (goals - xG),9vQ2d3X75K,2015,1.1927,0.4654,Kellyn Acosta
 player,Player finishing (goals - xG),9vQ2d3X75K,2016,0.4654,-0.5091,Kellyn Acosta
 player,Player finishing (goals - xG),9vQ2d3X75K,2017,-0.5091,0.0031,Kellyn Acosta
@@ -1291,6 +1433,7 @@ player,Player finishing (goals - xG),9vQ2zAYQK6,2015,0.8789,-0.8395,Sebastien Le
 player,Player finishing (goals - xG),9z5k76Yd5A,2024,2.3899,-0.386,Alexandros Katranis
 player,Player finishing (goals - xG),9z5k7rej5A,2021,0.1305,2.6608,Brandon Vázquez
 player,Player finishing (goals - xG),9z5k7rej5A,2022,2.6608,-3.4046,Brandon Vázquez
+player,Player finishing (goals - xG),9z5k7rej5A,2025,-4.8684,-2.1692,Brandon Vázquez
 player,Player finishing (goals - xG),9z5kRvdMA3,2015,-0.9198,-0.5481,Andrea Pirlo
 player,Player finishing (goals - xG),9z5ka8adQA,2021,0.1707,-0.0944,Ryan Gauld
 player,Player finishing (goals - xG),9z5ka8adQA,2022,-0.0944,-3.417,Ryan Gauld
@@ -1304,7 +1447,9 @@ player,Player finishing (goals - xG),BLMv1GlQxe,2021,3.2062,0.4842,Albert Rusná
 player,Player finishing (goals - xG),BLMv1GlQxe,2022,0.4842,0.4836,Albert Rusnák
 player,Player finishing (goals - xG),BLMv1GlQxe,2023,0.4836,2.5799,Albert Rusnák
 player,Player finishing (goals - xG),BLMv1GlQxe,2024,2.5799,2.3547,Albert Rusnák
+player,Player finishing (goals - xG),BLMv1GlQxe,2025,2.3547,-2.3018,Albert Rusnák
 player,Player finishing (goals - xG),BLMv70wl5x,2019,-1.0646,-0.4864,Brenden Aaronson
+player,Player finishing (goals - xG),BLMv7DLA5x,2025,1.7067,-0.7699,Darren Yapi
 player,Player finishing (goals - xG),BLMv7ZBA5x,2021,-0.9745,2.1664,Álvaro Barreal
 player,Player finishing (goals - xG),BLMv7ZBA5x,2022,2.1664,1.9902,Álvaro Barreal
 player,Player finishing (goals - xG),BLMv7ygB5x,2023,-0.2839,-0.326,César Araújo
@@ -1312,16 +1457,19 @@ player,Player finishing (goals - xG),BLMvOGX5xe,2017,3.3171,1.2691,Roland Lamah
 player,Player finishing (goals - xG),BLMvOGX5xe,2018,1.2691,-0.741,Roland Lamah
 player,Player finishing (goals - xG),BLMvXJOqxe,2013,-1.5775,-1.3662,Shea Salinas
 player,Player finishing (goals - xG),BLMvXJOqxe,2014,-1.3662,0.0712,Shea Salinas
+player,Player finishing (goals - xG),BLMvkAAR5x,2025,-2.0059,-0.7656,Danley Jean Jacques
 player,Player finishing (goals - xG),BLMvnEjMxe,2013,0.0303,0.0554,Federico Higuaín
 player,Player finishing (goals - xG),BLMvnEjMxe,2014,0.0554,0.5763,Federico Higuaín
 player,Player finishing (goals - xG),BLMvnEjMxe,2015,0.5763,-0.5141,Federico Higuaín
 player,Player finishing (goals - xG),BLMvnEjMxe,2016,-0.5141,2.8208,Federico Higuaín
 player,Player finishing (goals - xG),BLMvnEjMxe,2017,2.8208,0.0442,Federico Higuaín
 player,Player finishing (goals - xG),BLMvrwBMxe,2013,-1.2517,-1.7862,Justin Mapp
+player,Player finishing (goals - xG),BLMvzyGjMx,2025,-3.9273,-2.0869,Emmanuel Latte Lath
 player,Player finishing (goals - xG),EGMP1jAA5a,2023,2.6627,0.1499,Frankie Amaya
 player,Player finishing (goals - xG),EGMP72kQaY,2013,3.1136,0.0399,Dillon Powers
 player,Player finishing (goals - xG),EGMP72kQaY,2014,0.0399,-0.9371,Dillon Powers
 player,Player finishing (goals - xG),EGMP72kQaY,2015,-0.9371,-1.3357,Dillon Powers
+player,Player finishing (goals - xG),EGMPRpB0qa,2025,-0.6549,-0.0592,Luca Langoni
 player,Player finishing (goals - xG),EGMPZ0m3qa,2023,0.123,-0.3281,Juan Mosquera
 player,Player finishing (goals - xG),EGMPZ0m3qa,2024,-0.3281,-0.3085,Juan Mosquera
 player,Player finishing (goals - xG),EGMPZOJVqa,2022,1.8172,0.4766,Alan Velasco
@@ -1350,6 +1498,7 @@ player,Player finishing (goals - xG),KAqB9mYm5b,2022,0.8395,1.2539,Karol Swiders
 player,Player finishing (goals - xG),KAqBNEpWqb,2022,2.9229,0.178,Leonardo Campana
 player,Player finishing (goals - xG),KAqBNEpWqb,2023,0.178,2.1743,Leonardo Campana
 player,Player finishing (goals - xG),KAqBNEpWqb,2024,2.1743,-1.1432,Leonardo Campana
+player,Player finishing (goals - xG),KAqBNdyZqb,2025,-3.8853,-2.9341,Kelvin Yeboah
 player,Player finishing (goals - xG),KAqBRzvqbg,2014,-0.5539,4.7269,Lloyd Sam
 player,Player finishing (goals - xG),KAqBRzvqbg,2015,4.7269,-0.061,Lloyd Sam
 player,Player finishing (goals - xG),KAqBRzvqbg,2016,-0.061,-0.417,Lloyd Sam
@@ -1383,8 +1532,10 @@ player,Player finishing (goals - xG),KAqBwAWQbg,2015,-0.7238,1.4068,Sacha Kljest
 player,Player finishing (goals - xG),KAqBwAWQbg,2016,1.4068,-0.7529,Sacha Kljestan
 player,Player finishing (goals - xG),KAqBwAWQbg,2017,-0.7529,-0.6112,Sacha Kljestan
 player,Player finishing (goals - xG),KAqBwOBQbg,2013,2.0122,-0.4229,Ned Grabavoy
+player,Player finishing (goals - xG),KAqBxEWMbg,2025,1.8318,-0.9451,Wilfried Zaha
 player,Player finishing (goals - xG),KAqBxLWMbg,2015,-0.1552,0.5223,Kennedy Igboananike
 player,Player finishing (goals - xG),KPqj71NyQ6,2024,1.8007,-2.7523,Sam Surridge
+player,Player finishing (goals - xG),KPqj71NyQ6,2025,-2.7523,0.9227,Sam Surridge
 player,Player finishing (goals - xG),KPqj7OVPQ6,2020,0.9268,-2.105,Fabian Herbers
 player,Player finishing (goals - xG),KPqj7OVPQ6,2021,-2.105,-0.1244,Fabian Herbers
 player,Player finishing (goals - xG),KPqj7OVPQ6,2022,-0.1244,1.0385,Fabian Herbers
@@ -1397,6 +1548,7 @@ player,Player finishing (goals - xG),KPqjAeR56v,2013,1.2107,-1.9687,Steven Lenha
 player,Player finishing (goals - xG),KPqjKLjnQ6,2023,-0.6523,0.4838,Cameron Harper
 player,Player finishing (goals - xG),KPqjKRARQ6,2023,2.7116,-1.1263,Tomás Chancalay
 player,Player finishing (goals - xG),KPqjKRARQ6,2024,-1.1263,-2.3466,Tomás Chancalay
+player,Player finishing (goals - xG),KPqjKRARQ6,2025,-2.3466,-1.0697,Tomás Chancalay
 player,Player finishing (goals - xG),KPqjKWwPQ6,2022,-0.9341,-2.2222,Brian Gutiérrez
 player,Player finishing (goals - xG),KPqjKWwPQ6,2023,-2.2222,0.0939,Brian Gutiérrez
 player,Player finishing (goals - xG),KPqjKWwPQ6,2024,0.0939,0.9761,Brian Gutiérrez
@@ -1437,6 +1589,7 @@ player,Player finishing (goals - xG),KXMekOprq6,2023,0.6122,-2.6456,Sebastián D
 player,Player finishing (goals - xG),KXMekX42q6,2022,2.9292,-2.6837,Dejan Joveljic
 player,Player finishing (goals - xG),KXMekX42q6,2023,-2.6837,0.7538,Dejan Joveljic
 player,Player finishing (goals - xG),KXMekX42q6,2024,0.7538,3.8037,Dejan Joveljic
+player,Player finishing (goals - xG),KXMekX42q6,2025,3.8037,2.5802,Dejan Joveljic
 player,Player finishing (goals - xG),KXMekgE6q6,2015,6.2159,1.5441,Cyle Larin
 player,Player finishing (goals - xG),KXMekgE6q6,2016,1.5441,2.2142,Cyle Larin
 player,Player finishing (goals - xG),KXMeklJ1q6,2019,1.7009,-1.9255,Taty Castellanos
@@ -1458,7 +1611,9 @@ player,Player finishing (goals - xG),N6Mm7oGZqE,2016,-2.8228,-2.2069,Fanendo Adi
 player,Player finishing (goals - xG),N6Mm7oGZqE,2017,-2.2069,-2.194,Fanendo Adi
 player,Player finishing (goals - xG),N6MmWzkwqE,2024,1.0538,-0.8235,Tani Oluwaseyi
 player,Player finishing (goals - xG),N6MmeAowME,2024,-1.2546,-1.5428,Amahl Pellegrino
+player,Player finishing (goals - xG),N6MmeAowME,2025,-1.5428,-0.5675,Amahl Pellegrino
 player,Player finishing (goals - xG),N6MmeE3wME,2024,-0.7636,4.1017,Hannes Wolf
+player,Player finishing (goals - xG),N6MmeE3wME,2025,4.1017,1.2681,Hannes Wolf
 player,Player finishing (goals - xG),N6MmebxeME,2023,-1.2935,0.0902,Rodrigues
 player,Player finishing (goals - xG),N6MmoVwqEG,2013,2.2849,0.71,Conor Casey
 player,Player finishing (goals - xG),N6MmoXVxqE,2021,-0.5022,-2.2186,Santiago Rodríguez
@@ -1476,6 +1631,7 @@ player,Player finishing (goals - xG),NPqxz7mM9d,2013,2.1161,1.1817,Luis Gil
 player,Player finishing (goals - xG),NPqxz7mM9d,2014,1.1817,-0.9264,Luis Gil
 player,Player finishing (goals - xG),NWMW07D5lz,2013,-0.129,3.04,Michel
 player,Player finishing (goals - xG),NWMWL3nL5l,2024,-0.2666,0.509,Mathías Laborda
+player,Player finishing (goals - xG),NWMWL3nL5l,2025,0.509,0.2679,Mathías Laborda
 player,Player finishing (goals - xG),NWMWRvjQlz,2015,-0.1777,-1.8012,Matías Pérez García
 player,Player finishing (goals - xG),NWMWV93KQl,2021,0.4218,-0.4193,Joaquín Torres
 player,Player finishing (goals - xG),NWMWVA9NQl,2020,0.0445,-1.4821,Khiry Shelton
@@ -1490,11 +1646,14 @@ player,Player finishing (goals - xG),NWMWeDYqlz,2019,1.0307,1.8083,Nicolás Lode
 player,Player finishing (goals - xG),NWMWeDYqlz,2022,0.786,-3.0419,Nicolás Lodeiro
 player,Player finishing (goals - xG),NWMWeDYqlz,2023,-3.0419,-1.3333,Nicolás Lodeiro
 player,Player finishing (goals - xG),NWMWgLbEMl,2024,1.7941,0.2001,Kevin Kelsy
+player,Player finishing (goals - xG),NWMWgLbEMl,2025,0.2001,-0.243,Kevin Kelsy
 player,Player finishing (goals - xG),NWMWkejMlz,2015,1.7761,2.0557,Mike Grella
 player,Player finishing (goals - xG),NWMWlWle5l,2021,3.3947,-1.0275,Brian White
 player,Player finishing (goals - xG),NWMWlWle5l,2022,-1.0275,-1.6552,Brian White
 player,Player finishing (goals - xG),NWMWlWle5l,2023,-1.6552,1.7095,Brian White
 player,Player finishing (goals - xG),NWMWlWle5l,2024,1.7095,0.5115,Brian White
+player,Player finishing (goals - xG),NWMWlWle5l,2025,0.5115,-2.2974,Brian White
+player,Player finishing (goals - xG),NWMWlX6K5l,2025,-0.7173,0.9532,Andrés Perea
 player,Player finishing (goals - xG),NWMWnVEQlz,2022,1.8525,-0.905,Lorenzo Insigne
 player,Player finishing (goals - xG),NWMWnVEQlz,2023,-0.905,-0.0942,Lorenzo Insigne
 player,Player finishing (goals - xG),NWMWrgeQlz,2018,2.4275,-0.1859,Larrys Mabiala
@@ -1505,8 +1664,10 @@ player,Player finishing (goals - xG),Oa5wJkgM14,2021,-1.6093,2.4119,Carlos Vela
 player,Player finishing (goals - xG),Oa5wJkgM14,2022,2.4119,-1.2776,Carlos Vela
 player,Player finishing (goals - xG),Oa5wV17gM1,2023,0.6989,-0.5303,Martín Ojeda
 player,Player finishing (goals - xG),Oa5wV17gM1,2024,-0.5303,3.1399,Martín Ojeda
+player,Player finishing (goals - xG),Oa5wV17gM1,2025,3.1399,3.0537,Martín Ojeda
 player,Player finishing (goals - xG),Oa5wVYJAM1,2017,0.416,-4.6739,Alberth Elis
 player,Player finishing (goals - xG),Oa5wVYJAM1,2018,-4.6739,-1.6965,Alberth Elis
+player,Player finishing (goals - xG),Oa5wVYvWM1,2025,-3.5886,-3.605,Ezequiel Ponce
 player,Player finishing (goals - xG),Oa5wVgVYM1,2018,-0.572,2.3322,Chris Mueller
 player,Player finishing (goals - xG),Oa5wVgVYM1,2019,2.3322,2.7766,Chris Mueller
 player,Player finishing (goals - xG),Oa5wVgVYM1,2020,2.7766,0.1072,Chris Mueller
@@ -1519,6 +1680,7 @@ player,Player finishing (goals - xG),Oa5wY8RXQ1,2021,4.1888,1.9863,Hany Mukhtar
 player,Player finishing (goals - xG),Oa5wY8RXQ1,2022,1.9863,1.2012,Hany Mukhtar
 player,Player finishing (goals - xG),Oa5wY8RXQ1,2023,1.2012,-4.1489,Hany Mukhtar
 player,Player finishing (goals - xG),Oa5wY8RXQ1,2024,-4.1489,-0.9119,Hany Mukhtar
+player,Player finishing (goals - xG),Oa5wY8RXQ1,2025,-0.9119,2.017,Hany Mukhtar
 player,Player finishing (goals - xG),Oa5wYKEXQ1,2023,-1.1529,-0.8775,João Paulo
 player,Player finishing (goals - xG),Oa5wdYB9q1,2023,-3.6102,-1.4702,Elias Manoel
 player,Player finishing (goals - xG),OlMl6GPqLz,2018,-1.198,-0.1217,Ike Opara
@@ -1534,6 +1696,8 @@ player,Player finishing (goals - xG),OlMlam05Lz,2016,0.9225,2.1043,Brek Shea
 player,Player finishing (goals - xG),OlMlam05Lz,2017,2.1043,0.9366,Brek Shea
 player,Player finishing (goals - xG),OlMleWzR5L,2023,-1.8818,-2.9192,Rafael Navarro
 player,Player finishing (goals - xG),OlMleWzR5L,2024,-2.9192,-4.8107,Rafael Navarro
+player,Player finishing (goals - xG),OlMleWzR5L,2025,-4.8107,-2.2798,Rafael Navarro
+player,Player finishing (goals - xG),OlMlonPQLz,2025,0.721,-2.2753,Marco Reus
 player,Player finishing (goals - xG),OlMlrpyAqL,2020,-2.3806,-1.1448,Lucas Cavallini
 player,Player finishing (goals - xG),OlMlrpyAqL,2021,-1.1448,1.5278,Lucas Cavallini
 player,Player finishing (goals - xG),Pk5L1BXPqO,2020,-0.8499,0.5635,Júnior Urso
@@ -1551,11 +1715,13 @@ player,Player finishing (goals - xG),Pk5Lb0NQOW,2016,-0.5252,2.1094,Tony Tchani
 player,Player finishing (goals - xG),Pk5LbW7QOW,2013,-0.0258,-0.6824,Amobi Okugo
 player,Player finishing (goals - xG),Pk5LeDgmqO,2023,-0.8688,6.4139,Mateusz Bogusz
 player,Player finishing (goals - xG),Pk5LeG0YqO,2024,0.4916,-2.4949,Quinn Sullivan
+player,Player finishing (goals - xG),Pk5LeG0YqO,2025,-2.4949,-2.4851,Quinn Sullivan
 player,Player finishing (goals - xG),Pk5LedyLqO,2022,0.0289,1.5708,Thiago Almada
 player,Player finishing (goals - xG),Pk5LedyLqO,2023,1.5708,0.5129,Thiago Almada
 player,Player finishing (goals - xG),Pk5LegYPqO,2022,1.8885,2.5132,Ercan Kara
 player,Player finishing (goals - xG),Pk5LgAwOMO,2022,1.9461,-2.9566,Cucho Hernández
 player,Player finishing (goals - xG),Pk5LgAwOMO,2023,-2.9566,4.8264,Cucho Hernández
+player,Player finishing (goals - xG),Pk5Lggy7MO,2025,-3.4577,-0.4948,Myrto Uzuni
 player,Player finishing (goals - xG),Pk5LljN5OW,2018,0.2646,-0.584,Marc Rzatkowski
 player,Player finishing (goals - xG),Vj580LD58n,2013,4.8052,-1.3246,Mike Magee
 player,Player finishing (goals - xG),Vj587nmM8n,2014,-1.4483,1.5165,Teal Bunbury
@@ -1585,6 +1751,7 @@ player,Player finishing (goals - xG),Vj58YwDDq8,2021,-0.1758,-0.0281,Justin Mera
 player,Player finishing (goals - xG),Vj58YwDDq8,2022,-0.0281,1.3728,Justin Meram
 player,Player finishing (goals - xG),Vj58zZ2Q8n,2014,-0.9502,0.4574,Michael Bradley
 player,Player finishing (goals - xG),XVqK0vNQ01,2016,2.3762,-0.4323,Michael de Leeuw
+player,Player finishing (goals - xG),XVqKG1XWq0,2025,-5.7212,-3.6706,Simon Becher
 player,Player finishing (goals - xG),XVqKLVBQ01,2013,0.2752,-0.677,Brad Davis
 player,Player finishing (goals - xG),XVqKLVBQ01,2014,-0.677,-0.0298,Brad Davis
 player,Player finishing (goals - xG),XVqKLVBQ01,2015,-0.0298,-0.1988,Brad Davis
@@ -1609,7 +1776,9 @@ player,Player finishing (goals - xG),Xj5Y68Olqb,2021,-1.7296,3.8242,Dániel Gazd
 player,Player finishing (goals - xG),Xj5Y68Olqb,2022,3.8242,0.5593,Dániel Gazdag
 player,Player finishing (goals - xG),Xj5Y68Olqb,2023,0.5593,3.3231,Dániel Gazdag
 player,Player finishing (goals - xG),Xj5Y68Olqb,2024,3.3231,-4.6342,Dániel Gazdag
+player,Player finishing (goals - xG),Xj5Y68Olqb,2025,-4.6342,0.6449,Dániel Gazdag
 player,Player finishing (goals - xG),Xj5Y6DJAqb,2018,0.5366,0.1816,Sebastián Saucedo
+player,Player finishing (goals - xG),Xj5Y6KKaqb,2025,2.4742,-1.3597,Anders Dreyer
 player,Player finishing (goals - xG),Xj5Y6bvaqb,2021,2.5689,-0.026,Rayan Raveloson
 player,Player finishing (goals - xG),Xj5Y6kWaqb,2023,2.1772,0.6308,Timothy Tillman
 player,Player finishing (goals - xG),Xj5Y6kWaqb,2024,0.6308,-1.698,Timothy Tillman
@@ -1619,6 +1788,7 @@ player,Player finishing (goals - xG),Xj5Y87GAMb,2021,0.7896,0.9504,Yordy Reyna
 player,Player finishing (goals - xG),Xj5Y8R7AMb,2021,2.7723,0.0172,Cristian Arango
 player,Player finishing (goals - xG),Xj5Y8R7AMb,2024,2.0711,-2.9574,Cristian Arango
 player,Player finishing (goals - xG),Xj5Y8jyyMb,2023,4.8577,1.7103,Alan Pulido
+player,Player finishing (goals - xG),Xj5Y9XmX5b,2025,2.1767,-0.6862,Beau Leroux
 player,Player finishing (goals - xG),Xj5Yrryqbd,2014,-1.2489,-1.9959,Maurice Edu
 player,Player finishing (goals - xG),Z315V3nq9x,2015,-0.293,-0.1506,Steven Gerrard
 player,Player finishing (goals - xG),a35rK94AqL,2018,1.5136,-0.2492,Corey Baird
@@ -1633,6 +1803,7 @@ player,Player finishing (goals - xG),a35rKGpLqL,2021,4.5929,0.7586,Dániel Sall�
 player,Player finishing (goals - xG),a35rKGpLqL,2022,0.7586,0.2971,Dániel Sallói
 player,Player finishing (goals - xG),a35rKGpLqL,2023,0.2971,-0.6987,Dániel Sallói
 player,Player finishing (goals - xG),a35rKGpLqL,2024,-0.6987,0.8845,Dániel Sallói
+player,Player finishing (goals - xG),a35rKGpLqL,2025,0.8845,1.6828,Dániel Sallói
 player,Player finishing (goals - xG),a35rKZZwqL,2021,-0.1625,-0.7946,Marvin Loría
 player,Player finishing (goals - xG),a35rlRnwQL,2017,-0.0293,-0.029,Francisco Calvo
 player,Player finishing (goals - xG),a35rlRnwQL,2018,-0.029,0.2249,Francisco Calvo
@@ -1640,6 +1811,7 @@ player,Player finishing (goals - xG),a35rm92ML6,2023,0.5489,-1.1743,Mateusz Klic
 player,Player finishing (goals - xG),a35rrkbG5L,2020,-1.0683,2.198,Tajon Buchanan
 player,Player finishing (goals - xG),a35ry7P2ML,2023,4.7871,-3.9529,João Klauss
 player,Player finishing (goals - xG),a35ry7P2ML,2024,-3.9529,-2.0102,João Klauss
+player,Player finishing (goals - xG),a35ry7P2ML,2025,-2.0102,1.9389,João Klauss
 player,Player finishing (goals - xG),a35ryXO2ML,2020,-2.3739,-0.9734,Luis Díaz
 player,Player finishing (goals - xG),aDQ00OGQEv,2015,5.192,2.6114,Jozy Altidore
 player,Player finishing (goals - xG),aDQ00OGQEv,2016,2.6114,2.3821,Jozy Altidore
@@ -1649,6 +1821,8 @@ player,Player finishing (goals - xG),aDQ0LRYWQE,2023,1.7826,-2.9264,Amine Bassi
 player,Player finishing (goals - xG),aDQ0LoylQE,2024,0.7407,-0.8282,Griffin Dorsey
 player,Player finishing (goals - xG),aDQ0PDEpQE,2018,1.074,0.2488,Santiago Mosquera
 player,Player finishing (goals - xG),aDQ0PJpPQE,2024,1.0412,2.101,Tai Baribo
+player,Player finishing (goals - xG),aDQ0PJpPQE,2025,2.101,1.4997,Tai Baribo
+player,Player finishing (goals - xG),aDQ0PZY3QE,2025,2.379,5.1532,Pep Biel
 player,Player finishing (goals - xG),aDQ0PjnGQE,2015,2.482,0.9397,Tommy McNamara
 player,Player finishing (goals - xG),aDQ0PjnGQE,2016,0.9397,0.5105,Tommy McNamara
 player,Player finishing (goals - xG),aDQ0PjnGQE,2021,-0.2474,1.1988,Tommy McNamara
@@ -1659,11 +1833,13 @@ player,Player finishing (goals - xG),aDQ0PnvBQE,2019,0.9465,-0.8394,Djordje Miha
 player,Player finishing (goals - xG),aDQ0PnvBQE,2020,-0.8394,-1.2773,Djordje Mihailovic
 player,Player finishing (goals - xG),aDQ0PnvBQE,2021,-1.2773,3.4355,Djordje Mihailovic
 player,Player finishing (goals - xG),aDQ0PnvBQE,2024,-0.6493,1.203,Djordje Mihailovic
+player,Player finishing (goals - xG),aDQ0PnvBQE,2025,1.203,0.1918,Djordje Mihailovic
 player,Player finishing (goals - xG),aDQ0PwXWQE,2021,-0.4871,-0.216,Efrain Álvarez
 player,Player finishing (goals - xG),aDQ0a0x3ME,2015,1.3958,-1.5345,David Accam
 player,Player finishing (goals - xG),aDQ0a0x3ME,2016,-1.5345,4.4579,David Accam
 player,Player finishing (goals - xG),aDQ0a0x3ME,2017,4.4579,-2.4451,David Accam
 player,Player finishing (goals - xG),aDQ0a0x3ME,2018,-2.4451,2.86,David Accam
+player,Player finishing (goals - xG),aDQ0aG9pME,2025,0.1116,0.1089,Aleksey Miranchuk
 player,Player finishing (goals - xG),aDQ0aVkWME,2024,0.5257,-1.3099,Jamal Thiaré
 player,Player finishing (goals - xG),aDQ0adk3ME,2016,2.3982,2.839,Roland Alberg
 player,Player finishing (goals - xG),aDQ0avK3ME,2016,-0.0849,-2.3552,Steven Birnbaum
@@ -1684,6 +1860,7 @@ player,Player finishing (goals - xG),e7MzXXKqr0,2015,-1.6374,1.3758,Cristián Ma
 player,Player finishing (goals - xG),e7MzXrOqr0,2017,2.3132,3.4125,Víctor Vázquez
 player,Player finishing (goals - xG),e7MzXrOqr0,2021,0.7302,0.7087,Víctor Vázquez
 player,Player finishing (goals - xG),e7MzZ63OMr,2024,-3.1713,-1.7525,Bernard Kamungo
+player,Player finishing (goals - xG),e7MzZ63OMr,2025,-1.7525,-2.3768,Bernard Kamungo
 player,Player finishing (goals - xG),e7MzZprjMr,2024,-4.3691,-2.6927,William Agada
 player,Player finishing (goals - xG),e7Mze47Qr0,2016,-1.0368,1.1819,Maynor Figueroa
 player,Player finishing (goals - xG),e7Mzljpjqr,2017,-1.0967,-1.5875,Yangel Herrera
@@ -1714,6 +1891,7 @@ player,Player finishing (goals - xG),eV5DjyaQKn,2018,2.0652,-1.963,Nemanja Nikol
 player,Player finishing (goals - xG),eV5Dy9OqKn,2014,0.6011,0.4324,Gabriel Torres
 player,Player finishing (goals - xG),eV5DzXvnQK,2023,2.0007,0.3271,Brayan Vera
 player,Player finishing (goals - xG),eV5DzXvnQK,2024,0.3271,-0.0576,Brayan Vera
+player,Player finishing (goals - xG),eV5DzXvnQK,2025,-0.0576,-0.5371,Brayan Vera
 player,Player finishing (goals - xG),eVq3EEXMWO,2014,0.2051,0.8169,Paulo Nagamura
 player,Player finishing (goals - xG),eVq3a8XyMW,2018,6.844,3.2075,Ismael Tajouri-Shradi
 player,Player finishing (goals - xG),eVq3apWvMW,2018,-2.9994,5.3916,Pedro Santos
@@ -1731,6 +1909,8 @@ player,Player finishing (goals - xG),eVq3xXDDQW,2021,2.9282,-1.7244,Cristian Cá
 player,Player finishing (goals - xG),eVq3xXDDQW,2022,-1.7244,-0.2519,Cristian Cásseres Jr
 player,Player finishing (goals - xG),eVq3xXL6QW,2020,-3.0751,1.1926,Brian Rodríguez
 player,Player finishing (goals - xG),eVq3xk1VQW,2024,0.265,1.1211,Sebastian Berhalter
+player,Player finishing (goals - xG),eVq3xk1VQW,2025,1.1211,2.8712,Sebastian Berhalter
+player,Player finishing (goals - xG),eVq3y6KGMW,2025,-1.1407,2.5161,David Martínez
 player,Player finishing (goals - xG),eVq3yp76MW,2024,6.7244,-5.1091,Alonso Martínez
 player,Player finishing (goals - xG),gOMn4PlqwN,2013,2.0552,2.4092,Rodney Wallace
 player,Player finishing (goals - xG),gOMn4PlqwN,2014,2.4092,-1.9241,Rodney Wallace
@@ -1747,6 +1927,7 @@ player,Player finishing (goals - xG),gOMn6n8XMw,2017,3.1566,2.8737,Christian Ram
 player,Player finishing (goals - xG),gOMn6n8XMw,2018,2.8737,-0.9106,Christian Ramírez
 player,Player finishing (goals - xG),gOMn6n8XMw,2023,1.8549,0.2848,Christian Ramírez
 player,Player finishing (goals - xG),gOMn6n8XMw,2024,0.2848,-1.2137,Christian Ramírez
+player,Player finishing (goals - xG),gOMn6n8XMw,2025,-1.2137,2.8311,Christian Ramírez
 player,Player finishing (goals - xG),gOMn6oPAMw,2022,1.984,-1.7536,Federico Bernardeschi
 player,Player finishing (goals - xG),gOMn6oPAMw,2023,-1.7536,-1.4315,Federico Bernardeschi
 player,Player finishing (goals - xG),gOMn6oPAMw,2024,-1.4315,-0.4616,Federico Bernardeschi
@@ -1770,6 +1951,7 @@ player,Player finishing (goals - xG),gOMnR96lMw,2021,0.4854,-0.8612,Alex Muyl
 player,Player finishing (goals - xG),gOMnR96lMw,2022,-0.8612,-0.8763,Alex Muyl
 player,Player finishing (goals - xG),gOMnR96lMw,2023,-0.8763,-0.1364,Alex Muyl
 player,Player finishing (goals - xG),gOMnR96lMw,2024,-0.1364,-3.8116,Alex Muyl
+player,Player finishing (goals - xG),gOMnRE8BMw,2025,1.2299,-0.7069,Marcel Hartel
 player,Player finishing (goals - xG),gOMnRPxXMw,2015,2.3252,3.5499,Michael Barrios
 player,Player finishing (goals - xG),gOMnRPxXMw,2016,3.5499,-2.3939,Michael Barrios
 player,Player finishing (goals - xG),gOMnRPxXMw,2017,-2.3939,-0.005,Michael Barrios
@@ -1783,6 +1965,7 @@ player,Player finishing (goals - xG),gOMnRxreMw,2020,1.0628,-0.9041,Andre Shinya
 player,Player finishing (goals - xG),gOMnRxreMw,2021,-0.9041,3.2447,Andre Shinyashiki
 player,Player finishing (goals - xG),gOMnl3y6qw,2023,-2.4055,0.363,Jeong Sang-Bin
 player,Player finishing (goals - xG),gOMnlKNeqw,2024,0.3098,-2.1535,Liel Abada
+player,Player finishing (goals - xG),gOMnlKNeqw,2025,-2.1535,2.6204,Liel Abada
 player,Player finishing (goals - xG),gOMnv1XMwN,2018,0.7998,0.3397,Magnus Eriksson
 player,Player finishing (goals - xG),gOMnzEOMwN,2014,2.6692,-0.0052,Andrés Romero
 player,Player finishing (goals - xG),gjMN614vMK,2023,0.0186,1.12,Ramiro Enrique
@@ -1823,15 +2006,19 @@ player,Player finishing (goals - xG),gpMOa0lnqz,2021,0.2121,-4.7599,Luiz Araújo
 player,Player finishing (goals - xG),gpMOa0lnqz,2022,-4.7599,-0.9753,Luiz Araújo
 player,Player finishing (goals - xG),gpMOa6zrqz,2021,-2.0301,2.4902,Derrick Etienne Jr.
 player,Player finishing (goals - xG),gpMOalwDqz,2024,0.0425,1.3889,Ian Harkes
+player,Player finishing (goals - xG),gpMOeEnOqz,2025,-1.6047,2.1072,Zavier Gozo
 player,Player finishing (goals - xG),gpMOeGdrqz,2024,2.3125,-1.0596,Antony
+player,Player finishing (goals - xG),gpMOeGdrqz,2025,-1.0596,-1.4995,Antony
 player,Player finishing (goals - xG),gpMOk9rMzy,2015,-1.5423,3.4552,Chris Pontius
 player,Player finishing (goals - xG),gpMOk9rMzy,2016,3.4552,-2.1346,Chris Pontius
 player,Player finishing (goals - xG),gpMOk9rMzy,2017,-2.1346,2.2029,Chris Pontius
 player,Player finishing (goals - xG),gpMOmoOqzy,2013,-0.1843,-0.357,Marcelo Sarvas
 player,Player finishing (goals - xG),gpMOmoOqzy,2014,-0.357,0.3495,Marcelo Sarvas
 player,Player finishing (goals - xG),gpMOmoOqzy,2015,0.3495,-0.8814,Marcelo Sarvas
+player,Player finishing (goals - xG),gpMOo1JyMz,2025,-0.1344,0.292,Theo Corbeanu
 player,Player finishing (goals - xG),gpMOoOpOMz,2023,0.5698,0.5209,Bryce Duke
 player,Player finishing (goals - xG),gpMOoayMzy,2018,7.177,4.561,Zlatan Ibrahimovic
+player,Player finishing (goals - xG),gpMOogB1Mz,2025,5.1929,-0.8051,Telasco Segovia
 player,Player finishing (goals - xG),gpMOpB15zy,2019,-0.572,-0.074,Fredy Montero
 player,Player finishing (goals - xG),gpMOpB15zy,2020,-0.074,0.4421,Fredy Montero
 player,Player finishing (goals - xG),gpMOpB15zy,2021,0.4421,-1.4331,Fredy Montero
@@ -1860,26 +2047,32 @@ player,Player finishing (goals - xG),gpMOzKV7Qz,2014,-0.4825,0.067,Kekuta Manneh
 player,Player finishing (goals - xG),gpMOzKV7Qz,2015,0.067,1.619,Kekuta Manneh
 player,Player finishing (goals - xG),gpMOzKV7Qz,2016,1.619,1.7077,Kekuta Manneh
 player,Player finishing (goals - xG),gpMOzZlrQz,2020,-0.393,0.1394,Álvaro Medrán
+player,Player finishing (goals - xG),jYQJ14KyqG,2025,6.4138,-5.3335,Philip Zinckernagel
 player,Player finishing (goals - xG),jYQJ1GRWqG,2016,-0.5979,-0.6749,Carlos Gruezo
 player,Player finishing (goals - xG),jYQJ1GRWqG,2017,-0.6749,-0.4843,Carlos Gruezo
 player,Player finishing (goals - xG),jYQJB7wVQG,2020,2.7826,-2.4941,Cole Bassett
 player,Player finishing (goals - xG),jYQJB7wVQG,2023,2.3813,2.2173,Cole Bassett
 player,Player finishing (goals - xG),jYQJB7wVQG,2024,2.2173,-3.1461,Cole Bassett
+player,Player finishing (goals - xG),jYQJB7wVQG,2025,-3.1461,-1.9713,Cole Bassett
 player,Player finishing (goals - xG),jYQJNEyQGR,2017,0.4513,-0.1668,Haris Medunjanin
 player,Player finishing (goals - xG),jYQJNEyQGR,2018,-0.1668,-0.1785,Haris Medunjanin
 player,Player finishing (goals - xG),jYQJOaZMGR,2013,-1.6632,-2.6631,Osvaldo Alonso
 player,Player finishing (goals - xG),jYQJOaZMGR,2016,1.0611,-0.4618,Osvaldo Alonso
+player,Player finishing (goals - xG),jYQJYXpPqG,2025,1.2546,0.5476,Tyrese Spicer
 player,Player finishing (goals - xG),jYQJa7wWqG,2022,3.5041,1.5773,Gabriel Pereira
 player,Player finishing (goals - xG),jYQJaaBdqG,2023,0.9215,2.0311,Jack McGlynn
 player,Player finishing (goals - xG),jYQJaaBdqG,2024,2.0311,2.1032,Jack McGlynn
+player,Player finishing (goals - xG),jYQJaaBdqG,2025,2.1032,1.3749,Jack McGlynn
 player,Player finishing (goals - xG),jYQJamlEqG,2022,-2.3811,-5.1794,Bongokuhle Hlongwane
 player,Player finishing (goals - xG),jYQJamlEqG,2023,-5.1794,1.7175,Bongokuhle Hlongwane
 player,Player finishing (goals - xG),jYQJamlEqG,2024,1.7175,-1.5152,Bongokuhle Hlongwane
 player,Player finishing (goals - xG),jYQJznnkQG,2023,1.6819,-0.4927,Chris Durkin
 player,Player finishing (goals - xG),jYQJznrBQG,2024,-1.3489,-4.6393,Prince Owusu
+player,Player finishing (goals - xG),jYQJznrBQG,2025,-4.6393,0.5124,Prince Owusu
 player,Player finishing (goals - xG),kRQa22abMK,2021,-0.86,2.7517,Bill Tuiloma
 player,Player finishing (goals - xG),kRQa2AvjMK,2023,2.2012,3.6017,Evander
 player,Player finishing (goals - xG),kRQa2AvjMK,2024,3.6017,9.5742,Evander
+player,Player finishing (goals - xG),kRQa2AvjMK,2025,9.5742,2.9535,Evander
 player,Player finishing (goals - xG),kRQaG3Y5KZ,2014,-0.8662,3.3023,Vincent Nogueira
 player,Player finishing (goals - xG),kRQaYR8QKZ,2013,2.4235,-2.9238,Dominic Oduro
 player,Player finishing (goals - xG),kRQaYR8QKZ,2014,-2.9238,0.5854,Dominic Oduro
@@ -1897,6 +2090,7 @@ player,Player finishing (goals - xG),kRQabvYbMK,2021,0.9841,0.692,Walker Zimmerm
 player,Player finishing (goals - xG),kRQadBoqKZ,2014,-0.6566,0.5382,Chris Tierney
 player,Player finishing (goals - xG),kRQaoNZj5K,2021,2.2523,-2.5366,Miguel Berry
 player,Player finishing (goals - xG),kRQaovVo5K,2024,0.6258,-3.62,Gabriel Pec
+player,Player finishing (goals - xG),kRQaovVo5K,2025,-3.62,-1.6955,Gabriel Pec
 player,Player finishing (goals - xG),l7vQ7125D1,2013,-0.135,2.9551,Thierry Henry
 player,Player finishing (goals - xG),ljqE20nYQx,2024,-0.7224,-0.3575,Sebastian Kowalczyk
 player,Player finishing (goals - xG),ljqE2EWkQx,2018,-0.8279,0.1204,Cristhian Paredes
@@ -1915,7 +2109,10 @@ player,Player finishing (goals - xG),ljqE2VkOQx,2022,-0.7977,2.7338,Luciano Acos
 player,Player finishing (goals - xG),ljqE2VkOQx,2023,2.7338,2.4947,Luciano Acosta
 player,Player finishing (goals - xG),ljqE2VkOQx,2024,2.4947,-0.3308,Luciano Acosta
 player,Player finishing (goals - xG),ljqE83Y5x0,2018,2.1621,-1.8258,Anton Tinnerholm
+player,Player finishing (goals - xG),ljqEJonzQx,2025,-5.0634,0.4256,Bruno Damiani
 player,Player finishing (goals - xG),ljqEL4wo5x,2024,-0.182,1.6727,Gerardo Valenzuela
+player,Player finishing (goals - xG),ljqEL4wo5x,2025,1.6727,-1.2066,Gerardo Valenzuela
+player,Player finishing (goals - xG),ljqELmeo5x,2025,-2.3773,-0.4,Ousseni Bouda
 player,Player finishing (goals - xG),ljqENjNQx0,2013,0.9444,0.1698,Eddie Johnson
 player,Player finishing (goals - xG),ljqEjAWwQx,2017,5.0079,5.3003,Romain Alessandrini
 player,Player finishing (goals - xG),ljqEjLaEQx,2013,5.2864,-1.2826,Diego Fagundez
@@ -1937,16 +2134,19 @@ player,Player finishing (goals - xG),mvzqojj5ap,2013,4.8976,0.0831,Robbie Keane
 player,Player finishing (goals - xG),mvzqojj5ap,2014,0.0831,6.5908,Robbie Keane
 player,Player finishing (goals - xG),mvzqojj5ap,2015,6.5908,-1.0886,Robbie Keane
 player,Player finishing (goals - xG),odMX70VAQY,2024,-1.5003,-0.3318,Calvin Harris
+player,Player finishing (goals - xG),odMX70VAQY,2025,-0.3318,-3.7485,Calvin Harris
 player,Player finishing (goals - xG),odMX8nN0MY,2020,-0.3997,0.4323,Jesús Medina
 player,Player finishing (goals - xG),odMXBZeqYL,2013,1.5714,4.4808,Fabian Espindola
 player,Player finishing (goals - xG),odMXBZeqYL,2014,4.4808,-0.6882,Fabian Espindola
 player,Player finishing (goals - xG),odMXBZeqYL,2015,-0.6882,-1.0479,Fabian Espindola
 player,Player finishing (goals - xG),odMXGL8JQY,2024,0.0621,1.5912,Logan Farrington
+player,Player finishing (goals - xG),odMXGL8JQY,2025,1.5912,2.3607,Logan Farrington
 player,Player finishing (goals - xG),odMXR9k2qY,2018,-0.7098,-1.0418,Luis Caicedo
 player,Player finishing (goals - xG),odMXRLKWqY,2021,-0.8042,-0.9564,Claudio Bravo
 player,Player finishing (goals - xG),odMXRLKWqY,2022,-0.9564,1.0676,Claudio Bravo
 player,Player finishing (goals - xG),odMXRxV2qY,2023,5.4688,-1.4338,Dénis Bouanga
 player,Player finishing (goals - xG),odMXRxV2qY,2024,-1.4338,0.3652,Dénis Bouanga
+player,Player finishing (goals - xG),odMXRxV2qY,2025,0.3652,2.341,Dénis Bouanga
 player,Player finishing (goals - xG),odMXeda5YL,2013,0.4606,3.1782,Lamar Neagle
 player,Player finishing (goals - xG),odMXeda5YL,2014,3.1782,-1.3556,Lamar Neagle
 player,Player finishing (goals - xG),odMXeda5YL,2015,-1.3556,0.7861,Lamar Neagle
@@ -1962,10 +2162,13 @@ player,Player finishing (goals - xG),p6qbOeRXQ0,2023,1.2047,-0.1933,Jordan Morri
 player,Player finishing (goals - xG),p6qbOkywQ0,2020,-0.0322,-1.1687,Pablo Ruiz
 player,Player finishing (goals - xG),p6qbOkywQ0,2021,-1.1687,-2.0168,Pablo Ruiz
 player,Player finishing (goals - xG),p6qbOkywQ0,2022,-2.0168,3.0728,Pablo Ruiz
+player,Player finishing (goals - xG),p6qbOn3DQ0,2025,-1.3782,-1.4616,Jonathan Bamba
 player,Player finishing (goals - xG),p6qbOnb8Q0,2024,-1.8807,-4.3691,Saba Lobjanidze
+player,Player finishing (goals - xG),p6qbOnb8Q0,2025,-4.3691,0.7132,Saba Lobjanidze
 player,Player finishing (goals - xG),p6qbeZ1p50,2020,3.1821,0.392,Robin Lod
 player,Player finishing (goals - xG),p6qbeZ1p50,2021,0.392,-0.5151,Robin Lod
 player,Player finishing (goals - xG),p6qbeZ1p50,2024,2.6173,1.5039,Robin Lod
+player,Player finishing (goals - xG),p6qbeZ1p50,2025,1.5039,-0.6158,Robin Lod
 player,Player finishing (goals - xG),p6qbenoB50,2014,3.9126,3.6414,Ethan Finlay
 player,Player finishing (goals - xG),p6qbenoB50,2015,3.6414,-2.2931,Ethan Finlay
 player,Player finishing (goals - xG),p6qbenoB50,2016,-2.2931,-2.2463,Ethan Finlay
@@ -1973,6 +2176,7 @@ player,Player finishing (goals - xG),p6qbenoB50,2021,-0.5601,1.5863,Ethan Finlay
 player,Player finishing (goals - xG),p6qbenoB50,2022,1.5863,1.1358,Ethan Finlay
 player,Player finishing (goals - xG),p6qbgGEpQ0,2023,2.0318,0.2982,Kerwin Vargas
 player,Player finishing (goals - xG),p6qbgGEpQ0,2024,0.2982,1.1062,Kerwin Vargas
+player,Player finishing (goals - xG),p6qbgGEpQ0,2025,1.1062,0.1724,Kerwin Vargas
 player,Player finishing (goals - xG),p6qboAn8Q0,2024,2.8794,-1.2828,Luca Orellano
 player,Player finishing (goals - xG),raMy4eBQd2,2014,2.532,-2.4373,Dom Dwyer
 player,Player finishing (goals - xG),raMy4eBQd2,2015,-2.4373,-0.0737,Dom Dwyer
@@ -1986,6 +2190,7 @@ player,Player finishing (goals - xG),raMyAGEBMd,2020,0.6883,1.5956,Fafa Picault
 player,Player finishing (goals - xG),raMyAGEBMd,2021,1.5956,-0.4377,Fafa Picault
 player,Player finishing (goals - xG),raMyAGEBMd,2022,-0.4377,0.6998,Fafa Picault
 player,Player finishing (goals - xG),raMyAGEBMd,2023,0.6998,0.4676,Fafa Picault
+player,Player finishing (goals - xG),raMyAWZAMd,2025,1.197,-1.3811,Kévin Denkey
 player,Player finishing (goals - xG),raMyAZR2Md,2016,1.4083,0.7506,Cristian Roldan
 player,Player finishing (goals - xG),raMyAZR2Md,2017,0.7506,0.6128,Cristian Roldan
 player,Player finishing (goals - xG),raMyAZR2Md,2018,0.6128,2.8375,Cristian Roldan
@@ -1995,10 +2200,13 @@ player,Player finishing (goals - xG),raMyAZR2Md,2021,0.1426,0.0602,Cristian Rold
 player,Player finishing (goals - xG),raMyAZR2Md,2022,0.0602,-0.2374,Cristian Roldan
 player,Player finishing (goals - xG),raMyAZR2Md,2023,-0.2374,-0.7107,Cristian Roldan
 player,Player finishing (goals - xG),raMyAZR2Md,2024,-0.7107,-1.0999,Cristian Roldan
+player,Player finishing (goals - xG),raMyAZR2Md,2025,-1.0999,2.611,Cristian Roldan
 player,Player finishing (goals - xG),raMyAywlMd,2017,0.4857,-4.2062,Miguel Almirón
+player,Player finishing (goals - xG),raMyAywlMd,2025,-4.3812,-4.6212,Miguel Almirón
 player,Player finishing (goals - xG),raMyDGeQd2,2013,-0.1226,0.7288,Dilly Duka
 player,Player finishing (goals - xG),raMyDGeQd2,2014,0.7288,-1.3009,Dilly Duka
 player,Player finishing (goals - xG),raMyJE25d2,2013,1.3314,-0.6411,Eric Alexander
+player,Player finishing (goals - xG),raMyrEDR5d,2025,-0.6744,1.1158,Patrickson Delgado
 player,Player finishing (goals - xG),raMyxpAQd2,2014,0.307,0.9242,Vicente Sánchez
 player,Player finishing (goals - xG),raMyyJaAMd,2022,-0.2754,-0.4775,Paul Marie
 player,Player finishing (goals - xG),vzqo4GNQap,2013,1.7854,2.336,Graham Zusi
@@ -2010,11 +2218,18 @@ player,Player finishing (goals - xG),vzqo4GNQap,2018,-0.7601,-1.3451,Graham Zusi
 player,Player finishing (goals - xG),vzqo4PJQap,2013,-0.3888,-0.2012,Danny Cruz
 player,Player finishing (goals - xG),vzqo78BJqa,2022,-0.5133,0.2903,Omir Fernández
 player,Player finishing (goals - xG),vzqo78BJqa,2023,0.2903,-1.5382,Omir Fernández
+player,Player finishing (goals - xG),vzqo7EpLqa,2025,4.7577,0.8047,Anthony Markanich
 player,Player finishing (goals - xG),vzqo7mXJqa,2023,-0.3627,-0.137,Iván Angulo
 player,Player finishing (goals - xG),vzqo7mXJqa,2024,-0.137,-4.0759,Iván Angulo
+player,Player finishing (goals - xG),vzqo7mXJqa,2025,-4.0759,0.6306,Iván Angulo
+player,Player finishing (goals - xG),vzqo7o4kqa,2025,5.9043,-2.6003,Milan Iloski
 player,Player finishing (goals - xG),vzqo7zWLqa,2024,-1.6156,-5.0906,Hugo Cuypers
+player,Player finishing (goals - xG),vzqo7zWLqa,2025,-5.0906,2.4695,Hugo Cuypers
+player,Player finishing (goals - xG),vzqo7zdZqa,2025,-1.5288,-0.2216,Oliver Larraz
 player,Player finishing (goals - xG),vzqoWWYqap,2013,-0.3419,-0.6349,Nick LaBrocca
+player,Player finishing (goals - xG),vzqod7xBQa,2025,-0.5535,-0.8509,Shapi Suleymanov
 player,Player finishing (goals - xG),vzqoddvZQa,2024,-0.4153,2.7834,Dante Sealy
+player,Player finishing (goals - xG),vzqoddvZQa,2025,2.7834,-2.9461,Dante Sealy
 player,Player finishing (goals - xG),vzqodgRYQa,2023,-1.8148,1.5307,Sunusi Ibrahim
 player,Player finishing (goals - xG),vzqodxN7Qa,2024,0.6859,0.3435,Jacen Russell-Rowe
 player,Player finishing (goals - xG),vzqorGW75a,2023,-0.222,-0.9852,Gastón Brugman
@@ -2022,8 +2237,10 @@ player,Player finishing (goals - xG),vzqorrRk5a,2021,-1.0519,-1.5114,Carles Gil
 player,Player finishing (goals - xG),vzqorrRk5a,2022,-1.5114,3.3461,Carles Gil
 player,Player finishing (goals - xG),vzqorrRk5a,2023,3.3461,3.3956,Carles Gil
 player,Player finishing (goals - xG),vzqorrRk5a,2024,3.3956,2.4468,Carles Gil
+player,Player finishing (goals - xG),vzqorrRk5a,2025,2.4468,1.5517,Carles Gil
 player,Player finishing (goals - xG),vzqorvWB5a,2017,-0.1691,-0.363,Dillon Serna
 player,Player finishing (goals - xG),vzqowm7qap,2024,8.2644,4.9164,Lionel Messi
+player,Player finishing (goals - xG),vzqowm7qap,2025,4.9164,1.0098,Lionel Messi
 player,Player finishing (goals - xG),vzqozAB5ap,2019,4.4861,-0.1066,Gustavo Bou
 player,Player finishing (goals - xG),vzqozAB5ap,2020,-0.1066,5.2231,Gustavo Bou
 player,Player finishing (goals - xG),vzqozAB5ap,2021,5.2231,1.5619,Gustavo Bou
@@ -2032,19 +2249,23 @@ player,Player finishing (goals - xG),wvq90Ym5Wn,2022,0.629,1.3662,Xherdan Shaqir
 player,Player finishing (goals - xG),wvq94DB5Wn,2018,-2.2638,-1.3023,Krisztián Németh
 player,Player finishing (goals - xG),wvq9XGwN5W,2023,-1.813,4.3196,Andrés Gómez
 player,Player finishing (goals - xG),wvq9Xp1B5W,2024,1.3307,1.1338,Gabriel Pirani
+player,Player finishing (goals - xG),wvq9Xp1B5W,2025,1.1338,1.4795,Gabriel Pirani
 player,Player finishing (goals - xG),wvq9bOBQWn,2013,-0.0761,-1.9033,Felipe
 player,Player finishing (goals - xG),wvq9bOBQWn,2014,-1.9033,-1.0062,Felipe
 player,Player finishing (goals - xG),wvq9bOBQWn,2015,-1.0062,0.9492,Felipe
 player,Player finishing (goals - xG),wvq9bOBQWn,2016,0.9492,0.7444,Felipe
 player,Player finishing (goals - xG),wvq9bOBQWn,2017,0.7444,-0.3802,Felipe
+player,Player finishing (goals - xG),wvq9eLBwqW,2025,-0.3713,1.9667,Alhassan Yusuf
 player,Player finishing (goals - xG),wvq9eWbBqW,2022,-0.1426,1.7514,Deandre Kerr
 player,Player finishing (goals - xG),wvq9eWbBqW,2023,1.7514,-0.5986,Deandre Kerr
 player,Player finishing (goals - xG),wvq9gPmNMW,2021,-1.0093,-0.8647,Jack Elliott
 player,Player finishing (goals - xG),wvq9gPmNMW,2022,-0.8647,-3.37,Jack Elliott
+player,Player finishing (goals - xG),wvq9gPmNMW,2025,0.5406,-1.977,Jack Elliott
 player,Player finishing (goals - xG),wvq9go6aMW,2018,0.9983,3.4486,Diego Rossi
 player,Player finishing (goals - xG),wvq9go6aMW,2019,3.4486,0.9207,Diego Rossi
 player,Player finishing (goals - xG),wvq9go6aMW,2020,0.9207,-2.487,Diego Rossi
 player,Player finishing (goals - xG),wvq9go6aMW,2024,0.6727,3.5798,Diego Rossi
+player,Player finishing (goals - xG),wvq9go6aMW,2025,3.5798,1.3809,Diego Rossi
 player,Player finishing (goals - xG),wvq9p10l5W,2021,1.5111,-1.7104,Yimmi Chará
 player,Player finishing (goals - xG),wvq9pAjl5W,2019,1.7759,1.3869,Ryan Hollingshead
 player,Player finishing (goals - xG),wvq9pAjl5W,2020,1.3869,0.5327,Ryan Hollingshead
@@ -2052,6 +2273,7 @@ player,Player finishing (goals - xG),wvq9pAjl5W,2021,0.5327,3.3713,Ryan Hollings
 player,Player finishing (goals - xG),wvq9pAjl5W,2022,3.3713,2.2887,Ryan Hollingshead
 player,Player finishing (goals - xG),wvq9pAjl5W,2023,2.2887,-0.5423,Ryan Hollingshead
 player,Player finishing (goals - xG),wvq9pAjl5W,2024,-0.5423,-2.386,Ryan Hollingshead
+player,Player finishing (goals - xG),wvq9pAjl5W,2025,-2.386,-2.0293,Ryan Hollingshead
 player,Player finishing (goals - xG),wvq9wYNMWn,2020,0.6572,-0.6633,Victor Wanyama
 player,Player finishing (goals - xG),wvq9wYNMWn,2021,-0.6633,-1.0172,Victor Wanyama
 player,Player finishing (goals - xG),xW5p4rJ5g1,2014,1.4142,-0.0265,Baggio Husidic
@@ -2069,7 +2291,10 @@ player,Player finishing (goals - xG),xW5prl1KQg,2016,0.7347,-0.181,Dominique Bad
 player,Player finishing (goals - xG),xW5prl1KQg,2017,-0.181,0.1824,Dominique Badji
 player,Player finishing (goals - xG),xW5prl1KQg,2018,0.1824,-0.9562,Dominique Badji
 player,Player finishing (goals - xG),xW5prl1KQg,2022,-3.2864,1.2472,Dominique Badji
+player,Player finishing (goals - xG),xW5pw3PYMg,2025,-1.8418,-1.1818,Conrad Wallem
+player,Player finishing (goals - xG),xW5pw8KGMg,2025,-2.7144,1.1212,Lawrence Ennali
 player,Player finishing (goals - xG),xW5pynPBqg,2024,1.4704,1.2203,Guilherme Biro
+player,Player finishing (goals - xG),xW5pynPBqg,2025,1.2203,1.6151,Guilherme Biro
 player,Player finishing (goals - xG),xW5pyyaJqg,2023,-1.3349,-1.0141,Braian Ojeda
 player,Player finishing (goals - xG),xW5pyyaJqg,2024,-1.0141,0.0635,Braian Ojeda
 player,Player finishing (goals - xG),zeQZ32rMKw,2013,6.2387,-2.4717,Marco Di Vaio
@@ -2082,6 +2307,7 @@ player,Player finishing (goals - xG),zeQZJwX1QK,2013,-0.347,-1.369,Nick DeLeon
 player,Player finishing (goals - xG),zeQZJwX1QK,2014,-1.369,-1.165,Nick DeLeon
 player,Player finishing (goals - xG),zeQZJwX1QK,2015,-1.165,-1.4775,Nick DeLeon
 player,Player finishing (goals - xG),zeQZKbYMKw,2024,7.6971,-3.8336,Luis Suárez
+player,Player finishing (goals - xG),zeQZKbYMKw,2025,-3.8336,3.5211,Luis Suárez
 player,Player finishing (goals - xG),zeQZbngQKw,2013,-1.4276,8.5605,Lee Nguyen
 player,Player finishing (goals - xG),zeQZbngQKw,2014,8.5605,-0.9675,Lee Nguyen
 player,Player finishing (goals - xG),zeQZbngQKw,2015,-0.9675,-1.7075,Lee Nguyen
@@ -2095,6 +2321,7 @@ keeper,Keeper goals prevented per 90,0Oq6woOxQ6,2024,-0.0131,-0.0992,Maarten Pae
 keeper,Keeper goals prevented per 90,0x5g2Z8ZM7,2022,-0.1786,0.0784,Kristijan Kahlina
 keeper,Keeper goals prevented per 90,0x5g2Z8ZM7,2023,0.0784,0.2714,Kristijan Kahlina
 keeper,Keeper goals prevented per 90,0x5g2Z8ZM7,2024,0.2714,0.1633,Kristijan Kahlina
+keeper,Keeper goals prevented per 90,0x5g2Z8ZM7,2025,0.1633,0.0881,Kristijan Kahlina
 keeper,Keeper goals prevented per 90,0x5gZ9mM7O,2018,-0.0928,-0.0644,Brad Guzan
 keeper,Keeper goals prevented per 90,0x5gZ9mM7O,2019,-0.0644,-0.1549,Brad Guzan
 keeper,Keeper goals prevented per 90,0x5gZ9mM7O,2020,-0.1549,0.0836,Brad Guzan
@@ -2126,6 +2353,7 @@ keeper,Keeper goals prevented per 90,4wM4JxWpqj,2023,-0.1145,-0.1201,Jonathan Si
 keeper,Keeper goals prevented per 90,4wM4JxWpqj,2024,-0.1201,-0.129,Jonathan Sirois
 keeper,Keeper goals prevented per 90,7VqG07YAQv,2023,-0.032,-0.0088,Yohei Takaoka
 keeper,Keeper goals prevented per 90,7VqG07YAQv,2024,-0.0088,0.0199,Yohei Takaoka
+keeper,Keeper goals prevented per 90,7VqG07YAQv,2025,0.0199,0.2015,Yohei Takaoka
 keeper,Keeper goals prevented per 90,7VqGmOljMv,2014,0.1706,-0.0663,Steve Clark
 keeper,Keeper goals prevented per 90,7VqGmOljMv,2015,-0.0663,0.0526,Steve Clark
 keeper,Keeper goals prevented per 90,7VqGmOljMv,2019,0.2745,0.0022,Steve Clark
@@ -2140,6 +2368,7 @@ keeper,Keeper goals prevented per 90,7VqGmob3Mv,2019,-0.3682,0.0128,Andre Blake
 keeper,Keeper goals prevented per 90,7VqGmob3Mv,2020,0.0128,0.2554,Andre Blake
 keeper,Keeper goals prevented per 90,7VqGmob3Mv,2021,0.2554,0.2274,Andre Blake
 keeper,Keeper goals prevented per 90,7VqGmob3Mv,2022,0.2274,0.1154,Andre Blake
+keeper,Keeper goals prevented per 90,7VqGmob3Mv,2025,0.1791,-0.0711,Andre Blake
 keeper,Keeper goals prevented per 90,9YqdolyR5v,2022,0.4684,0.1738,Đorđe Petrović
 keeper,Keeper goals prevented per 90,9z5kGga5A3,2013,0.0233,0.1094,Sean Johnson
 keeper,Keeper goals prevented per 90,9z5kGga5A3,2014,0.1094,0.0954,Sean Johnson
@@ -2153,15 +2382,19 @@ keeper,Keeper goals prevented per 90,9z5kGga5A3,2021,-0.0074,-0.0355,Sean Johnso
 keeper,Keeper goals prevented per 90,9z5kGga5A3,2022,-0.0355,-0.1379,Sean Johnson
 keeper,Keeper goals prevented per 90,9z5kGga5A3,2023,-0.1379,-0.1782,Sean Johnson
 keeper,Keeper goals prevented per 90,9z5kGga5A3,2024,-0.1782,0.2379,Sean Johnson
+keeper,Keeper goals prevented per 90,9z5kGga5A3,2025,0.2379,0.0583,Sean Johnson
 keeper,Keeper goals prevented per 90,9z5kjAjMA3,2013,0.0826,0.1052,Raúl Fernández
 keeper,Keeper goals prevented per 90,BLMva87Qxe,2023,0.2263,0.173,Roman Bürki
 keeper,Keeper goals prevented per 90,BLMva87Qxe,2024,0.173,0.0283,Roman Bürki
+keeper,Keeper goals prevented per 90,BLMva87Qxe,2025,0.0283,-0.1031,Roman Bürki
 keeper,Keeper goals prevented per 90,BLMvrNXMxe,2016,0.1579,-0.0666,Tim Howard
 keeper,Keeper goals prevented per 90,BLMvrNXMxe,2017,-0.0666,-0.0587,Tim Howard
 keeper,Keeper goals prevented per 90,BLMvrNXMxe,2018,-0.0587,-0.0538,Tim Howard
 keeper,Keeper goals prevented per 90,EGMP4WVMaY,2024,0.03,-0.0398,Hugo Lloris
+keeper,Keeper goals prevented per 90,EGMP4WVMaY,2025,-0.0398,0.1277,Hugo Lloris
 keeper,Keeper goals prevented per 90,KAqBgD4Qbg,2021,-0.0665,-0.2203,Jonathan Bond
 keeper,Keeper goals prevented per 90,KAqBgD4Qbg,2022,-0.2203,-0.275,Jonathan Bond
+keeper,Keeper goals prevented per 90,KAqBgD4Qbg,2025,-0.2475,0.0634,Jonathan Bond
 keeper,Keeper goals prevented per 90,KPqj8YRM6v,2019,-0.0476,0.0661,Quentin Westberg
 keeper,Keeper goals prevented per 90,KPqjo08PQ6,2015,0.0332,-0.0099,Evan Bush
 keeper,Keeper goals prevented per 90,KPqjo08PQ6,2016,-0.0099,-0.2038,Evan Bush
@@ -2172,6 +2405,7 @@ keeper,Keeper goals prevented per 90,NPqxEKxQ9d,2014,-0.0405,0.1722,David Ousted
 keeper,Keeper goals prevented per 90,NPqxEKxQ9d,2015,0.1722,0.0397,David Ousted
 keeper,Keeper goals prevented per 90,NPqxEKxQ9d,2016,0.0397,-0.1896,David Ousted
 keeper,Keeper goals prevented per 90,NPqxEKxQ9d,2017,-0.1896,-0.2475,David Ousted
+keeper,Keeper goals prevented per 90,NPqxeGOZQ9,2025,-0.0472,0.1835,Daniel
 keeper,Keeper goals prevented per 90,Oa5wYBNWQ1,2017,-0.0652,-0.0425,Jesse Gonzalez
 keeper,Keeper goals prevented per 90,Oa5wYBNWQ1,2018,-0.0425,0.0001,Jesse Gonzalez
 keeper,Keeper goals prevented per 90,Pk5LW37MOW,2013,0.0983,-0.1688,Tally Hall
@@ -2218,12 +2452,15 @@ keeper,Keeper goals prevented per 90,gOMn6lylMw,2021,-0.0076,-0.0449,Joe Willis
 keeper,Keeper goals prevented per 90,gOMn6lylMw,2022,-0.0449,-0.0034,Joe Willis
 keeper,Keeper goals prevented per 90,gOMn6lylMw,2023,-0.0034,-0.1775,Joe Willis
 keeper,Keeper goals prevented per 90,gOMn6lylMw,2024,-0.1775,0.0282,Joe Willis
+keeper,Keeper goals prevented per 90,gOMnRzymMw,2025,0.1052,0.0811,James Pantemis
 keeper,Keeper goals prevented per 90,gOMnlA96qw,2023,-0.0158,-0.2103,Chris Brady
 keeper,Keeper goals prevented per 90,gOMnlA96qw,2024,-0.2103,0.1178,Chris Brady
+keeper,Keeper goals prevented per 90,gOMnlA96qw,2025,0.1178,-0.0086,Chris Brady
 keeper,Keeper goals prevented per 90,gjMNR8xjMK,2018,-0.0489,0.0786,Tyler Miller
 keeper,Keeper goals prevented per 90,gjMNeXBpQK,2022,-0.0985,0.0458,Roman Celentano
 keeper,Keeper goals prevented per 90,gjMNeXBpQK,2023,0.0458,-0.0738,Roman Celentano
 keeper,Keeper goals prevented per 90,gjMNeXBpQK,2024,-0.0738,0.1041,Roman Celentano
+keeper,Keeper goals prevented per 90,gjMNeXBpQK,2025,0.1041,-0.1969,Roman Celentano
 keeper,Keeper goals prevented per 90,gpMOV4DQzy,2013,-0.0913,-0.1563,Troy Perkins
 keeper,Keeper goals prevented per 90,kRQa22wjMK,2020,-0.0128,0.0336,Pedro Gallese
 keeper,Keeper goals prevented per 90,kRQa22wjMK,2021,0.0336,-0.1194,Pedro Gallese
@@ -2233,18 +2470,23 @@ keeper,Keeper goals prevented per 90,kRQa22wjMK,2024,-0.1699,0.0385,Pedro Galles
 keeper,Keeper goals prevented per 90,kRQa2LebMK,2022,0.0701,-0.163,Dayne St. Clair
 keeper,Keeper goals prevented per 90,kRQa2LebMK,2023,-0.163,0.0597,Dayne St. Clair
 keeper,Keeper goals prevented per 90,kRQa2LebMK,2024,0.0597,0.2981,Dayne St. Clair
+keeper,Keeper goals prevented per 90,kRQa2LebMK,2025,0.2981,-0.1912,Dayne St. Clair
 keeper,Keeper goals prevented per 90,kRQaonbo5K,2023,-0.0098,0.0089,Patrick Schulte
 keeper,Keeper goals prevented per 90,kRQaonbo5K,2024,0.0089,0.0042,Patrick Schulte
+keeper,Keeper goals prevented per 90,kRQaonbo5K,2025,0.0042,0.0399,Patrick Schulte
 keeper,Keeper goals prevented per 90,ljqE2keVQx,2021,0.1326,-0.2922,JT Marcinkowski
 keeper,Keeper goals prevented per 90,ljqEjOZEQx,2017,0.0726,-0.2297,Alex Bono
 keeper,Keeper goals prevented per 90,ljqEjOZEQx,2021,-0.1718,0.0243,Alex Bono
 keeper,Keeper goals prevented per 90,ljqEjOpzQx,2017,-0.0123,-0.0493,Zack Steffen
 keeper,Keeper goals prevented per 90,ljqEjOpzQx,2024,-0.3341,0.2272,Zack Steffen
 keeper,Keeper goals prevented per 90,odMXRoXoqY,2024,0.1611,0.0556,Matt Freese
+keeper,Keeper goals prevented per 90,odMXRoXoqY,2025,0.0556,0.1863,Matt Freese
+keeper,Keeper goals prevented per 90,p6qb4pwM0G,2025,0.0723,-0.1056,Rafael Cabral
 keeper,Keeper goals prevented per 90,p6qbeEd350,2021,0.021,0.1203,Brad Stuver
 keeper,Keeper goals prevented per 90,p6qbeEd350,2022,0.1203,0.076,Brad Stuver
 keeper,Keeper goals prevented per 90,p6qbeEd350,2023,0.076,0.0537,Brad Stuver
 keeper,Keeper goals prevented per 90,p6qbeEd350,2024,0.0537,0.1026,Brad Stuver
+keeper,Keeper goals prevented per 90,p6qbeEd350,2025,0.1026,0.216,Brad Stuver
 keeper,Keeper goals prevented per 90,raMy7oNqd2,2013,0.1389,0.0789,Donovan Ricketts
 keeper,Keeper goals prevented per 90,raMy7oNqd2,2014,0.0789,-0.0766,Donovan Ricketts
 keeper,Keeper goals prevented per 90,vzqoOapqap,2013,0.2312,0.1931,Nick Rimando
@@ -2280,6 +2522,7 @@ team,Team xG difference per game (control),0KPqjA456v,2021,-0.3924,-0.4104,SJE
 team,Team xG difference per game (control),0KPqjA456v,2022,-0.4104,-0.2519,SJE
 team,Team xG difference per game (control),0KPqjA456v,2023,-0.2519,-0.4297,SJE
 team,Team xG difference per game (control),0KPqjA456v,2024,-0.4297,0.2893,SJE
+team,Team xG difference per game (control),0KPqjA456v,2025,0.2893,0.298,SJE
 team,Team xG difference per game (control),19vQ2095K6,2013,0.1502,-0.0433,NER
 team,Team xG difference per game (control),19vQ2095K6,2014,-0.0433,-0.0254,NER
 team,Team xG difference per game (control),19vQ2095K6,2015,-0.0254,-0.226,NER
@@ -2292,6 +2535,7 @@ team,Team xG difference per game (control),19vQ2095K6,2021,0.3012,-0.3139,NER
 team,Team xG difference per game (control),19vQ2095K6,2022,-0.3139,-0.1215,NER
 team,Team xG difference per game (control),19vQ2095K6,2023,-0.1215,-0.7508,NER
 team,Team xG difference per game (control),19vQ2095K6,2024,-0.7508,-0.4107,NER
+team,Team xG difference per game (control),19vQ2095K6,2025,-0.4107,-0.1319,NER
 team,Team xG difference per game (control),4wM42l4qjB,2013,-0.8045,-0.4525,CHV
 team,Team xG difference per game (control),9z5k7Yg5A3,2013,0.0739,0.1495,PHI
 team,Team xG difference per game (control),9z5k7Yg5A3,2014,0.1495,-0.235,PHI
@@ -2305,6 +2549,7 @@ team,Team xG difference per game (control),9z5k7Yg5A3,2021,0.126,0.6308,PHI
 team,Team xG difference per game (control),9z5k7Yg5A3,2022,0.6308,0.1154,PHI
 team,Team xG difference per game (control),9z5k7Yg5A3,2023,0.1154,0.0623,PHI
 team,Team xG difference per game (control),9z5k7Yg5A3,2024,0.0623,0.5108,PHI
+team,Team xG difference per game (control),9z5k7Yg5A3,2025,0.5108,0.6226,PHI
 team,Team xG difference per game (control),APk5LGOMOW,2013,-0.0058,-0.1975,MTL
 team,Team xG difference per game (control),APk5LGOMOW,2014,-0.1975,0.0751,MTL
 team,Team xG difference per game (control),APk5LGOMOW,2015,0.0751,-0.0124,MTL
@@ -2317,6 +2562,7 @@ team,Team xG difference per game (control),APk5LGOMOW,2021,0.1836,0.4588,MTL
 team,Team xG difference per game (control),APk5LGOMOW,2022,0.4588,-0.2438,MTL
 team,Team xG difference per game (control),APk5LGOMOW,2023,-0.2438,-0.4247,MTL
 team,Team xG difference per game (control),APk5LGOMOW,2024,-0.4247,-0.3162,MTL
+team,Team xG difference per game (control),APk5LGOMOW,2025,-0.3162,-0.369,MTL
 team,Team xG difference per game (control),EKXMeX3Q64,2013,-0.6054,-0.309,DCU
 team,Team xG difference per game (control),EKXMeX3Q64,2014,-0.309,-0.2468,DCU
 team,Team xG difference per game (control),EKXMeX3Q64,2015,-0.2468,0.1811,DCU
@@ -2329,6 +2575,7 @@ team,Team xG difference per game (control),EKXMeX3Q64,2021,0.4117,-0.4756,DCU
 team,Team xG difference per game (control),EKXMeX3Q64,2022,-0.4756,0.1763,DCU
 team,Team xG difference per game (control),EKXMeX3Q64,2023,0.1763,0.1569,DCU
 team,Team xG difference per game (control),EKXMeX3Q64,2024,0.1569,-0.3178,DCU
+team,Team xG difference per game (control),EKXMeX3Q64,2025,-0.3178,-0.2234,DCU
 team,Team xG difference per game (control),KAqBN0Vqbg,2017,0.1956,0.9073,ATL
 team,Team xG difference per game (control),KAqBN0Vqbg,2018,0.9073,0.3097,ATL
 team,Team xG difference per game (control),KAqBN0Vqbg,2019,0.3097,-0.0963,ATL
@@ -2337,15 +2584,18 @@ team,Team xG difference per game (control),KAqBN0Vqbg,2021,-0.0343,0.1356,ATL
 team,Team xG difference per game (control),KAqBN0Vqbg,2022,0.1356,-0.0035,ATL
 team,Team xG difference per game (control),KAqBN0Vqbg,2023,-0.0035,0.2318,ATL
 team,Team xG difference per game (control),KAqBN0Vqbg,2024,0.2318,-0.1534,ATL
+team,Team xG difference per game (control),KAqBN0Vqbg,2025,-0.1534,-0.1204,ATL
 team,Team xG difference per game (control),NPqxKXZ59d,2022,-0.0682,-0.3903,CLT
 team,Team xG difference per game (control),NPqxKXZ59d,2023,-0.3903,0.0965,CLT
 team,Team xG difference per game (control),NPqxKXZ59d,2024,0.0965,-0.2003,CLT
+team,Team xG difference per game (control),NPqxKXZ59d,2025,-0.2003,-0.1192,CLT
 team,Team xG difference per game (control),NWMWlBK5lz,2019,-0.816,-0.4016,CIN
 team,Team xG difference per game (control),NWMWlBK5lz,2020,-0.4016,-0.575,CIN
 team,Team xG difference per game (control),NWMWlBK5lz,2021,-0.575,0.2808,CIN
 team,Team xG difference per game (control),NWMWlBK5lz,2022,0.2808,0.5319,CIN
 team,Team xG difference per game (control),NWMWlBK5lz,2023,0.5319,0.3519,CIN
 team,Team xG difference per game (control),NWMWlBK5lz,2024,0.3519,-0.2294,CIN
+team,Team xG difference per game (control),NWMWlBK5lz,2025,-0.2294,0.0501,CIN
 team,Team xG difference per game (control),Vj58weDM8n,2015,-0.5451,-0.0764,NYC
 team,Team xG difference per game (control),Vj58weDM8n,2016,-0.0764,0.3411,NYC
 team,Team xG difference per game (control),Vj58weDM8n,2017,0.3411,0.3726,NYC
@@ -2356,6 +2606,7 @@ team,Team xG difference per game (control),Vj58weDM8n,2021,0.6114,0.5511,NYC
 team,Team xG difference per game (control),Vj58weDM8n,2022,0.5511,0.1318,NYC
 team,Team xG difference per game (control),Vj58weDM8n,2023,0.1318,0.0992,NYC
 team,Team xG difference per game (control),Vj58weDM8n,2024,0.0992,0.0978,NYC
+team,Team xG difference per game (control),Vj58weDM8n,2025,0.0978,0.0142,NYC
 team,Team xG difference per game (control),WBLMvYAQxe,2013,0.2752,-0.0608,POR
 team,Team xG difference per game (control),WBLMvYAQxe,2014,-0.0608,0.2694,POR
 team,Team xG difference per game (control),WBLMvYAQxe,2015,0.2694,0.1865,POR
@@ -2368,6 +2619,7 @@ team,Team xG difference per game (control),WBLMvYAQxe,2021,-0.2825,-0.1083,POR
 team,Team xG difference per game (control),WBLMvYAQxe,2022,-0.1083,-0.0652,POR
 team,Team xG difference per game (control),WBLMvYAQxe,2023,-0.0652,0.1811,POR
 team,Team xG difference per game (control),WBLMvYAQxe,2024,0.1811,-0.3552,POR
+team,Team xG difference per game (control),WBLMvYAQxe,2025,-0.3552,-0.1261,POR
 team,Team xG difference per game (control),X0Oq66zq6D,2013,0.0454,-0.1648,CHI
 team,Team xG difference per game (control),X0Oq66zq6D,2014,-0.1648,-0.0213,CHI
 team,Team xG difference per game (control),X0Oq66zq6D,2015,-0.0213,-0.2282,CHI
@@ -2380,6 +2632,7 @@ team,Team xG difference per game (control),X0Oq66zq6D,2021,-0.3262,-0.0698,CHI
 team,Team xG difference per game (control),X0Oq66zq6D,2022,-0.0698,-0.4046,CHI
 team,Team xG difference per game (control),X0Oq66zq6D,2023,-0.4046,-0.101,CHI
 team,Team xG difference per game (control),X0Oq66zq6D,2024,-0.101,0.0659,CHI
+team,Team xG difference per game (control),X0Oq66zq6D,2025,0.0659,0.5332,CHI
 team,Team xG difference per game (control),YgOMngl5wN,2013,0.1107,-0.3335,HOU
 team,Team xG difference per game (control),YgOMngl5wN,2014,-0.3335,-0.1544,HOU
 team,Team xG difference per game (control),YgOMngl5wN,2015,-0.1544,-0.3051,HOU
@@ -2392,6 +2645,7 @@ team,Team xG difference per game (control),YgOMngl5wN,2021,-0.2073,-0.339,HOU
 team,Team xG difference per game (control),YgOMngl5wN,2022,-0.339,0.0021,HOU
 team,Team xG difference per game (control),YgOMngl5wN,2023,0.0021,-0.0686,HOU
 team,Team xG difference per game (control),YgOMngl5wN,2024,-0.0686,-0.0972,HOU
+team,Team xG difference per game (control),YgOMngl5wN,2025,-0.0972,-0.3512,HOU
 team,Team xG difference per game (control),Z2vQ1xlqrA,2013,0.3333,0.1691,SKC
 team,Team xG difference per game (control),Z2vQ1xlqrA,2014,0.1691,0.1253,SKC
 team,Team xG difference per game (control),Z2vQ1xlqrA,2015,0.1253,0.2365,SKC
@@ -2404,6 +2658,7 @@ team,Team xG difference per game (control),Z2vQ1xlqrA,2021,0.2222,-0.1233,SKC
 team,Team xG difference per game (control),Z2vQ1xlqrA,2022,-0.1233,-0.1213,SKC
 team,Team xG difference per game (control),Z2vQ1xlqrA,2023,-0.1213,-0.2006,SKC
 team,Team xG difference per game (control),Z2vQ1xlqrA,2024,-0.2006,-0.8276,SKC
+team,Team xG difference per game (control),Z2vQ1xlqrA,2025,-0.8276,-0.7621,SKC
 team,Team xG difference per game (control),a2lqR4JMr0,2013,-0.0054,-0.1569,RSL
 team,Team xG difference per game (control),a2lqR4JMr0,2014,-0.1569,-0.4402,RSL
 team,Team xG difference per game (control),a2lqR4JMr0,2015,-0.4402,-0.1599,RSL
@@ -2416,6 +2671,7 @@ team,Team xG difference per game (control),a2lqR4JMr0,2021,-0.1451,-0.04,RSL
 team,Team xG difference per game (control),a2lqR4JMr0,2022,-0.04,-0.1651,RSL
 team,Team xG difference per game (control),a2lqR4JMr0,2023,-0.1651,0.277,RSL
 team,Team xG difference per game (control),a2lqR4JMr0,2024,0.277,-0.3502,RSL
+team,Team xG difference per game (control),a2lqR4JMr0,2025,-0.3502,0.0079,RSL
 team,Team xG difference per game (control),a2lqRX2Mr0,2013,-0.0122,0.0966,NYRB
 team,Team xG difference per game (control),a2lqRX2Mr0,2014,0.0966,0.6575,NYRB
 team,Team xG difference per game (control),a2lqRX2Mr0,2015,0.6575,0.2731,NYRB
@@ -2428,6 +2684,7 @@ team,Team xG difference per game (control),a2lqRX2Mr0,2021,0.3049,0.2826,NYRB
 team,Team xG difference per game (control),a2lqRX2Mr0,2022,0.2826,0.4115,NYRB
 team,Team xG difference per game (control),a2lqRX2Mr0,2023,0.4115,0.3368,NYRB
 team,Team xG difference per game (control),a2lqRX2Mr0,2024,0.3368,-0.1436,NYRB
+team,Team xG difference per game (control),a2lqRX2Mr0,2025,-0.1436,0.0556,NYRB
 team,Team xG difference per game (control),eVq3ya6MWO,2018,0.3478,1.286,LAFC
 team,Team xG difference per game (control),eVq3ya6MWO,2019,1.286,0.402,LAFC
 team,Team xG difference per game (control),eVq3ya6MWO,2020,0.402,0.6296,LAFC
@@ -2435,10 +2692,12 @@ team,Team xG difference per game (control),eVq3ya6MWO,2021,0.6296,0.7507,LAFC
 team,Team xG difference per game (control),eVq3ya6MWO,2022,0.7507,0.4767,LAFC
 team,Team xG difference per game (control),eVq3ya6MWO,2023,0.4767,0.5239,LAFC
 team,Team xG difference per game (control),eVq3ya6MWO,2024,0.5239,0.7316,LAFC
+team,Team xG difference per game (control),eVq3ya6MWO,2025,0.7316,0.3667,LAFC
 team,Team xG difference per game (control),gpMOLwl5zy,2021,-0.3598,-0.1783,ATX
 team,Team xG difference per game (control),gpMOLwl5zy,2022,-0.1783,-0.2586,ATX
 team,Team xG difference per game (control),gpMOLwl5zy,2023,-0.2586,-0.5238,ATX
 team,Team xG difference per game (control),gpMOLwl5zy,2024,-0.5238,-0.2284,ATX
+team,Team xG difference per game (control),gpMOLwl5zy,2025,-0.2284,-0.9062,ATX
 team,Team xG difference per game (control),jYQJ19EqGR,2013,0.1016,0.4434,SEA
 team,Team xG difference per game (control),jYQJ19EqGR,2014,0.4434,0.1159,SEA
 team,Team xG difference per game (control),jYQJ19EqGR,2015,0.1159,0.012,SEA
@@ -2451,6 +2710,7 @@ team,Team xG difference per game (control),jYQJ19EqGR,2021,0.3475,-0.1864,SEA
 team,Team xG difference per game (control),jYQJ19EqGR,2022,-0.1864,0.3732,SEA
 team,Team xG difference per game (control),jYQJ19EqGR,2023,0.3732,0.2667,SEA
 team,Team xG difference per game (control),jYQJ19EqGR,2024,0.2667,0.3749,SEA
+team,Team xG difference per game (control),jYQJ19EqGR,2025,0.3749,-0.1916,SEA
 team,Team xG difference per game (control),jYQJ8EW5GR,2015,-0.1312,-0.3706,ORL
 team,Team xG difference per game (control),jYQJ8EW5GR,2016,-0.3706,-0.4086,ORL
 team,Team xG difference per game (control),jYQJ8EW5GR,2017,-0.4086,-0.5267,ORL
@@ -2461,6 +2721,7 @@ team,Team xG difference per game (control),jYQJ8EW5GR,2021,0.0275,-0.2057,ORL
 team,Team xG difference per game (control),jYQJ8EW5GR,2022,-0.2057,0.0145,ORL
 team,Team xG difference per game (control),jYQJ8EW5GR,2023,0.0145,0.095,ORL
 team,Team xG difference per game (control),jYQJ8EW5GR,2024,0.095,0.492,ORL
+team,Team xG difference per game (control),jYQJ8EW5GR,2025,0.492,-0.5208,ORL
 team,Team xG difference per game (control),kRQabn8MKZ,2013,-0.3717,0.1756,TOR
 team,Team xG difference per game (control),kRQabn8MKZ,2014,0.1756,0.2538,TOR
 team,Team xG difference per game (control),kRQabn8MKZ,2015,0.2538,0.3964,TOR
@@ -2473,6 +2734,7 @@ team,Team xG difference per game (control),kRQabn8MKZ,2021,-0.4509,-0.391,TOR
 team,Team xG difference per game (control),kRQabn8MKZ,2022,-0.391,-0.6355,TOR
 team,Team xG difference per game (control),kRQabn8MKZ,2023,-0.6355,-0.1998,TOR
 team,Team xG difference per game (control),kRQabn8MKZ,2024,-0.1998,-0.43,TOR
+team,Team xG difference per game (control),kRQabn8MKZ,2025,-0.43,-0.356,TOR
 team,Team xG difference per game (control),kRQand1MKZ,2017,-0.7624,-0.4268,MIN
 team,Team xG difference per game (control),kRQand1MKZ,2018,-0.4268,0.2354,MIN
 team,Team xG difference per game (control),kRQand1MKZ,2019,0.2354,-0.1288,MIN
@@ -2481,6 +2743,7 @@ team,Team xG difference per game (control),kRQand1MKZ,2021,0.2668,-0.0863,MIN
 team,Team xG difference per game (control),kRQand1MKZ,2022,-0.0863,0.2,MIN
 team,Team xG difference per game (control),kRQand1MKZ,2023,0.2,0.1368,MIN
 team,Team xG difference per game (control),kRQand1MKZ,2024,0.1368,0.0242,MIN
+team,Team xG difference per game (control),kRQand1MKZ,2025,0.0242,0.2067,MIN
 team,Team xG difference per game (control),kaDQ0wRqEv,2013,0.7753,0.8797,LAG
 team,Team xG difference per game (control),kaDQ0wRqEv,2014,0.8797,0.0953,LAG
 team,Team xG difference per game (control),kaDQ0wRqEv,2015,0.0953,0.0252,LAG
@@ -2493,6 +2756,7 @@ team,Team xG difference per game (control),kaDQ0wRqEv,2021,0.0129,0.2093,LAG
 team,Team xG difference per game (control),kaDQ0wRqEv,2022,0.2093,-0.0125,LAG
 team,Team xG difference per game (control),kaDQ0wRqEv,2023,-0.0125,0.204,LAG
 team,Team xG difference per game (control),kaDQ0wRqEv,2024,0.204,-0.3144,LAG
+team,Team xG difference per game (control),kaDQ0wRqEv,2025,-0.3144,-0.3353,LAG
 team,Team xG difference per game (control),lgpMOvnQzy,2013,-0.1116,0.2567,Carlo Cudicini
 team,Team xG difference per game (control),lgpMOvnQzy,2014,0.2567,0.1554,Carlo Cudicini
 team,Team xG difference per game (control),lgpMOvnQzy,2015,0.1554,-0.3476,Carlo Cudicini
@@ -2505,6 +2769,7 @@ team,Team xG difference per game (control),lgpMOvnQzy,2021,-0.3568,-0.278,Carlo 
 team,Team xG difference per game (control),lgpMOvnQzy,2022,-0.278,0.3987,Carlo Cudicini
 team,Team xG difference per game (control),lgpMOvnQzy,2023,0.3987,0.0324,Carlo Cudicini
 team,Team xG difference per game (control),lgpMOvnQzy,2024,0.0324,0.7703,Carlo Cudicini
+team,Team xG difference per game (control),lgpMOvnQzy,2025,0.7703,0.9256,Carlo Cudicini
 team,Team xG difference per game (control),mKAqBBmqbg,2013,0.002,0.0635,FCD
 team,Team xG difference per game (control),mKAqBBmqbg,2014,0.0635,0.1013,FCD
 team,Team xG difference per game (control),mKAqBBmqbg,2015,0.1013,0.3344,FCD
@@ -2517,6 +2782,7 @@ team,Team xG difference per game (control),mKAqBBmqbg,2021,-0.1719,-0.1093,FCD
 team,Team xG difference per game (control),mKAqBBmqbg,2022,-0.1093,0.0172,FCD
 team,Team xG difference per game (control),mKAqBBmqbg,2023,0.0172,-0.4294,FCD
 team,Team xG difference per game (control),mKAqBBmqbg,2024,-0.4294,-0.1781,FCD
+team,Team xG difference per game (control),mKAqBBmqbg,2025,-0.1781,0.3827,FCD
 team,Team xG difference per game (control),mvzqoLZQap,2013,-0.0419,0.2304,CLB
 team,Team xG difference per game (control),mvzqoLZQap,2014,0.2304,0.0581,CLB
 team,Team xG difference per game (control),mvzqoLZQap,2015,0.0581,0.1265,CLB
@@ -2529,6 +2795,7 @@ team,Team xG difference per game (control),mvzqoLZQap,2021,-0.1542,-0.0904,CLB
 team,Team xG difference per game (control),mvzqoLZQap,2022,-0.0904,0.4623,CLB
 team,Team xG difference per game (control),mvzqoLZQap,2023,0.4623,0.3737,CLB
 team,Team xG difference per game (control),mvzqoLZQap,2024,0.3737,0.1643,CLB
+team,Team xG difference per game (control),mvzqoLZQap,2025,0.1643,0.0742,CLB
 team,Team xG difference per game (control),pzeQZ6xQKw,2013,0.0169,-0.196,COL
 team,Team xG difference per game (control),pzeQZ6xQKw,2014,-0.196,-0.2171,COL
 team,Team xG difference per game (control),pzeQZ6xQKw,2015,-0.2171,-0.0916,COL
@@ -2541,18 +2808,23 @@ team,Team xG difference per game (control),pzeQZ6xQKw,2021,0.1296,-0.0156,COL
 team,Team xG difference per game (control),pzeQZ6xQKw,2022,-0.0156,-0.2669,COL
 team,Team xG difference per game (control),pzeQZ6xQKw,2023,-0.2669,0.258,COL
 team,Team xG difference per game (control),pzeQZ6xQKw,2024,0.258,-0.1052,COL
+team,Team xG difference per game (control),pzeQZ6xQKw,2025,-0.1052,0.1249,COL
 team,Team xG difference per game (control),vzqoOgNqap,2020,-0.0864,0.3194,NSH
 team,Team xG difference per game (control),vzqoOgNqap,2021,0.3194,0.3316,NSH
 team,Team xG difference per game (control),vzqoOgNqap,2022,0.3316,0.1411,NSH
 team,Team xG difference per game (control),vzqoOgNqap,2023,0.1411,-0.1824,NSH
 team,Team xG difference per game (control),vzqoOgNqap,2024,-0.1824,0.6208,NSH
+team,Team xG difference per game (control),vzqoOgNqap,2025,0.6208,0.3756,NSH
 team,Team xG difference per game (control),wvq9B9wQWn,2023,-0.0758,-0.2392,STL
 team,Team xG difference per game (control),wvq9B9wQWn,2024,-0.2392,-0.1684,STL
+team,Team xG difference per game (control),wvq9B9wQWn,2025,-0.1684,0.2253,STL
+team,Team xG difference per game (control),zeQZBOzQKw,2025,0.1881,-0.1335,SD
 team,Team xG difference per game (control),zeQZkL1MKw,2020,0.0534,-0.4377,MIA
 team,Team xG difference per game (control),zeQZkL1MKw,2021,-0.4377,-0.1417,MIA
 team,Team xG difference per game (control),zeQZkL1MKw,2022,-0.1417,-0.4363,MIA
 team,Team xG difference per game (control),zeQZkL1MKw,2023,-0.4363,-0.1341,MIA
 team,Team xG difference per game (control),zeQZkL1MKw,2024,-0.1341,0.4959,MIA
+team,Team xG difference per game (control),zeQZkL1MKw,2025,0.4959,0.3832,MIA
 team,Team finishing per game,0KPqjA456v,2013,-0.2637,-0.0516,SJE
 team,Team finishing per game,0KPqjA456v,2014,-0.0516,-0.0884,SJE
 team,Team finishing per game,0KPqjA456v,2015,-0.0884,-0.2549,SJE
@@ -2565,6 +2837,7 @@ team,Team finishing per game,0KPqjA456v,2021,-0.1348,0.2305,SJE
 team,Team finishing per game,0KPqjA456v,2022,0.2305,-0.0558,SJE
 team,Team finishing per game,0KPqjA456v,2023,-0.0558,-0.1429,SJE
 team,Team finishing per game,0KPqjA456v,2024,-0.1429,-0.1978,SJE
+team,Team finishing per game,0KPqjA456v,2025,-0.1978,-0.1982,SJE
 team,Team finishing per game,19vQ2095K6,2013,0.1792,0.1558,NER
 team,Team finishing per game,19vQ2095K6,2014,0.1558,0.077,NER
 team,Team finishing per game,19vQ2095K6,2015,0.077,-0.1657,NER
@@ -2577,6 +2850,7 @@ team,Team finishing per game,19vQ2095K6,2021,0.1986,0.1109,NER
 team,Team finishing per game,19vQ2095K6,2022,0.1109,0.3388,NER
 team,Team finishing per game,19vQ2095K6,2023,0.3388,-0.0449,NER
 team,Team finishing per game,19vQ2095K6,2024,-0.0449,-0.148,NER
+team,Team finishing per game,19vQ2095K6,2025,-0.148,0.0776,NER
 team,Team finishing per game,4wM42l4qjB,2013,-0.0017,-0.1002,CHV
 team,Team finishing per game,9z5k7Yg5A3,2013,-0.0582,-0.0752,PHI
 team,Team finishing per game,9z5k7Yg5A3,2014,-0.0752,0.033,PHI
@@ -2590,6 +2864,7 @@ team,Team finishing per game,9z5k7Yg5A3,2021,0.0349,0.2886,PHI
 team,Team finishing per game,9z5k7Yg5A3,2022,0.2886,0.1397,PHI
 team,Team finishing per game,9z5k7Yg5A3,2023,0.1397,0.1697,PHI
 team,Team finishing per game,9z5k7Yg5A3,2024,0.1697,-0.1628,PHI
+team,Team finishing per game,9z5k7Yg5A3,2025,-0.1628,-0.2132,PHI
 team,Team finishing per game,APk5LGOMOW,2013,0.1466,-0.112,MTL
 team,Team finishing per game,APk5LGOMOW,2014,-0.112,0.1262,MTL
 team,Team finishing per game,APk5LGOMOW,2015,0.1262,0.1321,MTL
@@ -2602,6 +2877,7 @@ team,Team finishing per game,APk5LGOMOW,2021,-0.0085,0.2926,MTL
 team,Team finishing per game,APk5LGOMOW,2022,0.2926,-0.1553,MTL
 team,Team finishing per game,APk5LGOMOW,2023,-0.1553,0.028,MTL
 team,Team finishing per game,APk5LGOMOW,2024,0.028,-0.3231,MTL
+team,Team finishing per game,APk5LGOMOW,2025,-0.3231,-0.3184,MTL
 team,Team finishing per game,EKXMeX3Q64,2013,-0.2742,0.3406,DCU
 team,Team finishing per game,EKXMeX3Q64,2014,0.3406,0.0475,DCU
 team,Team finishing per game,EKXMeX3Q64,2015,0.0475,-0.0184,DCU
@@ -2614,6 +2890,7 @@ team,Team finishing per game,EKXMeX3Q64,2021,0.1019,-0.0391,DCU
 team,Team finishing per game,EKXMeX3Q64,2022,-0.0391,-0.1134,DCU
 team,Team finishing per game,EKXMeX3Q64,2023,-0.1134,-0.1095,DCU
 team,Team finishing per game,EKXMeX3Q64,2024,-0.1095,-0.3983,DCU
+team,Team finishing per game,EKXMeX3Q64,2025,-0.3983,-0.4389,DCU
 team,Team finishing per game,KAqBN0Vqbg,2017,0.5689,-0.1148,ATL
 team,Team finishing per game,KAqBN0Vqbg,2018,-0.1148,-0.055,ATL
 team,Team finishing per game,KAqBN0Vqbg,2019,-0.055,0.2043,ATL
@@ -2622,15 +2899,18 @@ team,Team finishing per game,KAqBN0Vqbg,2021,-0.0506,-0.1771,ATL
 team,Team finishing per game,KAqBN0Vqbg,2022,-0.1771,0.4989,ATL
 team,Team finishing per game,KAqBN0Vqbg,2023,0.4989,-0.3177,ATL
 team,Team finishing per game,KAqBN0Vqbg,2024,-0.3177,-0.4354,ATL
+team,Team finishing per game,KAqBN0Vqbg,2025,-0.4354,-0.3794,ATL
 team,Team finishing per game,NPqxKXZ59d,2022,0.0297,0.2015,CLT
 team,Team finishing per game,NPqxKXZ59d,2023,0.2015,-0.1093,CLT
 team,Team finishing per game,NPqxKXZ59d,2024,-0.1093,0.0303,CLT
+team,Team finishing per game,NPqxKXZ59d,2025,0.0303,0.283,CLT
 team,Team finishing per game,NWMWlBK5lz,2019,-0.2236,-0.4591,CIN
 team,Team finishing per game,NWMWlBK5lz,2020,-0.4591,-0.0512,CIN
 team,Team finishing per game,NWMWlBK5lz,2021,-0.0512,0.0759,CIN
 team,Team finishing per game,NWMWlBK5lz,2022,0.0759,-0.0076,CIN
 team,Team finishing per game,NWMWlBK5lz,2023,-0.0076,0.1137,CIN
 team,Team finishing per game,NWMWlBK5lz,2024,0.1137,0.0896,CIN
+team,Team finishing per game,NWMWlBK5lz,2025,0.0896,0.123,CIN
 team,Team finishing per game,Vj58weDM8n,2015,0.1112,0.3497,NYC
 team,Team finishing per game,Vj58weDM8n,2016,0.3497,0.0897,NYC
 team,Team finishing per game,Vj58weDM8n,2017,0.0897,0.0386,NYC
@@ -2641,6 +2921,7 @@ team,Team finishing per game,Vj58weDM8n,2021,0.0121,-0.0542,NYC
 team,Team finishing per game,Vj58weDM8n,2022,-0.0542,-0.1735,NYC
 team,Team finishing per game,Vj58weDM8n,2023,-0.1735,0.0252,NYC
 team,Team finishing per game,Vj58weDM8n,2024,0.0252,-0.0965,NYC
+team,Team finishing per game,Vj58weDM8n,2025,-0.0965,-0.1249,NYC
 team,Team finishing per game,WBLMvYAQxe,2013,0.2506,0.2707,POR
 team,Team finishing per game,WBLMvYAQxe,2014,0.2707,-0.1263,POR
 team,Team finishing per game,WBLMvYAQxe,2015,-0.1263,-0.1411,POR
@@ -2653,6 +2934,7 @@ team,Team finishing per game,WBLMvYAQxe,2021,0.171,0.0652,POR
 team,Team finishing per game,WBLMvYAQxe,2022,0.0652,0.0832,POR
 team,Team finishing per game,WBLMvYAQxe,2023,0.0832,0.2333,POR
 team,Team finishing per game,WBLMvYAQxe,2024,0.2333,-0.2426,POR
+team,Team finishing per game,WBLMvYAQxe,2025,-0.2426,0.1338,POR
 team,Team finishing per game,X0Oq66zq6D,2013,-0.0756,-0.0346,CHI
 team,Team finishing per game,X0Oq66zq6D,2014,-0.0346,-0.0924,CHI
 team,Team finishing per game,X0Oq66zq6D,2015,-0.0924,0.0166,CHI
@@ -2665,6 +2947,7 @@ team,Team finishing per game,X0Oq66zq6D,2021,-0.1634,-0.157,CHI
 team,Team finishing per game,X0Oq66zq6D,2022,-0.157,-0.039,CHI
 team,Team finishing per game,X0Oq66zq6D,2023,-0.039,-0.2381,CHI
 team,Team finishing per game,X0Oq66zq6D,2024,-0.2381,0.1571,CHI
+team,Team finishing per game,X0Oq66zq6D,2025,0.1571,-0.156,CHI
 team,Team finishing per game,YgOMngl5wN,2013,-0.2065,-0.3023,HOU
 team,Team finishing per game,YgOMngl5wN,2014,-0.3023,0.1903,HOU
 team,Team finishing per game,YgOMngl5wN,2015,0.1903,-0.0119,HOU
@@ -2677,6 +2960,7 @@ team,Team finishing per game,YgOMngl5wN,2021,-0.1665,0.0154,HOU
 team,Team finishing per game,YgOMngl5wN,2022,0.0154,0.227,HOU
 team,Team finishing per game,YgOMngl5wN,2023,0.227,0.022,HOU
 team,Team finishing per game,YgOMngl5wN,2024,0.022,-0.1526,HOU
+team,Team finishing per game,YgOMngl5wN,2025,-0.1526,0.076,HOU
 team,Team finishing per game,Z2vQ1xlqrA,2013,0.1723,0.0314,SKC
 team,Team finishing per game,Z2vQ1xlqrA,2014,0.0314,0.06,SKC
 team,Team finishing per game,Z2vQ1xlqrA,2015,0.06,-0.1078,SKC
@@ -2689,6 +2973,7 @@ team,Team finishing per game,Z2vQ1xlqrA,2021,0.2004,0.0221,SKC
 team,Team finishing per game,Z2vQ1xlqrA,2022,0.0221,0.1894,SKC
 team,Team finishing per game,Z2vQ1xlqrA,2023,0.1894,0.1514,SKC
 team,Team finishing per game,Z2vQ1xlqrA,2024,0.1514,-0.0163,SKC
+team,Team finishing per game,Z2vQ1xlqrA,2025,-0.0163,-0.133,SKC
 team,Team finishing per game,a2lqR4JMr0,2013,0.3257,0.2313,RSL
 team,Team finishing per game,a2lqR4JMr0,2014,0.2313,-0.0625,RSL
 team,Team finishing per game,a2lqR4JMr0,2015,-0.0625,-0.0772,RSL
@@ -2701,6 +2986,7 @@ team,Team finishing per game,a2lqR4JMr0,2021,0.2702,-0.0143,RSL
 team,Team finishing per game,a2lqR4JMr0,2022,-0.0143,0.1776,RSL
 team,Team finishing per game,a2lqR4JMr0,2023,0.1776,0.2331,RSL
 team,Team finishing per game,a2lqR4JMr0,2024,0.2331,-0.3728,RSL
+team,Team finishing per game,a2lqR4JMr0,2025,-0.3728,-0.1806,RSL
 team,Team finishing per game,a2lqRX2Mr0,2013,0.2788,0.0814,NYRB
 team,Team finishing per game,a2lqRX2Mr0,2014,0.0814,0.0393,NYRB
 team,Team finishing per game,a2lqRX2Mr0,2015,0.0393,0.1885,NYRB
@@ -2713,6 +2999,7 @@ team,Team finishing per game,a2lqRX2Mr0,2021,-0.2242,0.0086,NYRB
 team,Team finishing per game,a2lqRX2Mr0,2022,0.0086,-0.3717,NYRB
 team,Team finishing per game,a2lqRX2Mr0,2023,-0.3717,-0.0922,NYRB
 team,Team finishing per game,a2lqRX2Mr0,2024,-0.0922,-0.0818,NYRB
+team,Team finishing per game,a2lqRX2Mr0,2025,-0.0818,-0.6389,NYRB
 team,Team finishing per game,eVq3ya6MWO,2018,0.1783,0.0837,LAFC
 team,Team finishing per game,eVq3ya6MWO,2019,0.0837,0.0297,LAFC
 team,Team finishing per game,eVq3ya6MWO,2020,0.0297,-0.2055,LAFC
@@ -2720,10 +3007,12 @@ team,Team finishing per game,eVq3ya6MWO,2021,-0.2055,0.0902,LAFC
 team,Team finishing per game,eVq3ya6MWO,2022,0.0902,-0.0231,LAFC
 team,Team finishing per game,eVq3ya6MWO,2023,-0.0231,0.0783,LAFC
 team,Team finishing per game,eVq3ya6MWO,2024,0.0783,0.007,LAFC
+team,Team finishing per game,eVq3ya6MWO,2025,0.007,-0.313,LAFC
 team,Team finishing per game,gpMOLwl5zy,2021,-0.2134,0.49,ATX
 team,Team finishing per game,gpMOLwl5zy,2022,0.49,0.2029,ATX
 team,Team finishing per game,gpMOLwl5zy,2023,0.2029,-0.0155,ATX
 team,Team finishing per game,gpMOLwl5zy,2024,-0.0155,-0.2746,ATX
+team,Team finishing per game,gpMOLwl5zy,2025,-0.2746,0.0425,ATX
 team,Team finishing per game,jYQJ19EqGR,2013,-0.1036,0.2622,SEA
 team,Team finishing per game,jYQJ19EqGR,2014,0.2622,0.0585,SEA
 team,Team finishing per game,jYQJ19EqGR,2015,0.0585,-0.122,SEA
@@ -2736,6 +3025,7 @@ team,Team finishing per game,jYQJ19EqGR,2021,0.1811,-0.0129,SEA
 team,Team finishing per game,jYQJ19EqGR,2022,-0.0129,-0.2225,SEA
 team,Team finishing per game,jYQJ19EqGR,2023,-0.2225,0.0146,SEA
 team,Team finishing per game,jYQJ19EqGR,2024,0.0146,-0.0998,SEA
+team,Team finishing per game,jYQJ19EqGR,2025,-0.0998,-0.2488,SEA
 team,Team finishing per game,jYQJ8EW5GR,2015,-0.0206,0.1432,ORL
 team,Team finishing per game,jYQJ8EW5GR,2016,0.1432,0.0813,ORL
 team,Team finishing per game,jYQJ8EW5GR,2017,0.0813,-0.1434,ORL
@@ -2746,6 +3036,7 @@ team,Team finishing per game,jYQJ8EW5GR,2021,0.1666,0.085,ORL
 team,Team finishing per game,jYQJ8EW5GR,2022,0.085,0.353,ORL
 team,Team finishing per game,jYQJ8EW5GR,2023,0.353,0.1783,ORL
 team,Team finishing per game,jYQJ8EW5GR,2024,0.1783,-0.0824,ORL
+team,Team finishing per game,jYQJ8EW5GR,2025,-0.0824,0.178,ORL
 team,Team finishing per game,kRQabn8MKZ,2013,-0.1264,-0.2327,TOR
 team,Team finishing per game,kRQabn8MKZ,2014,-0.2327,0.1972,TOR
 team,Team finishing per game,kRQabn8MKZ,2015,0.1972,0.0259,TOR
@@ -2758,6 +3049,7 @@ team,Team finishing per game,kRQabn8MKZ,2021,-0.0594,0.1461,TOR
 team,Team finishing per game,kRQabn8MKZ,2022,0.1461,-0.197,TOR
 team,Team finishing per game,kRQabn8MKZ,2023,-0.197,-0.1321,TOR
 team,Team finishing per game,kRQabn8MKZ,2024,-0.1321,-0.0816,TOR
+team,Team finishing per game,kRQabn8MKZ,2025,-0.0816,0.0601,TOR
 team,Team finishing per game,kRQand1MKZ,2017,0.1622,0.1079,MIN
 team,Team finishing per game,kRQand1MKZ,2018,0.1079,-0.1437,MIN
 team,Team finishing per game,kRQand1MKZ,2019,-0.1437,0.1928,MIN
@@ -2766,6 +3058,7 @@ team,Team finishing per game,kRQand1MKZ,2021,-0.2554,0.0454,MIN
 team,Team finishing per game,kRQand1MKZ,2022,0.0454,-0.3274,MIN
 team,Team finishing per game,kRQand1MKZ,2023,-0.3274,0.0985,MIN
 team,Team finishing per game,kRQand1MKZ,2024,0.0985,-0.0042,MIN
+team,Team finishing per game,kRQand1MKZ,2025,-0.0042,-0.2372,MIN
 team,Team finishing per game,kaDQ0wRqEv,2013,-0.084,0.185,LAG
 team,Team finishing per game,kaDQ0wRqEv,2014,0.185,0.3177,LAG
 team,Team finishing per game,kaDQ0wRqEv,2015,0.3177,0.1337,LAG
@@ -2778,6 +3071,7 @@ team,Team finishing per game,kaDQ0wRqEv,2021,-0.0421,0.107,LAG
 team,Team finishing per game,kaDQ0wRqEv,2022,0.107,-0.0413,LAG
 team,Team finishing per game,kaDQ0wRqEv,2023,-0.0413,0.1989,LAG
 team,Team finishing per game,kaDQ0wRqEv,2024,0.1989,-0.0865,LAG
+team,Team finishing per game,kaDQ0wRqEv,2025,-0.0865,-0.1979,LAG
 team,Team finishing per game,lgpMOvnQzy,2013,0.3676,-0.159,Carlo Cudicini
 team,Team finishing per game,lgpMOvnQzy,2014,-0.159,0.0562,Carlo Cudicini
 team,Team finishing per game,lgpMOvnQzy,2015,0.0562,0.0382,Carlo Cudicini
@@ -2790,6 +3084,7 @@ team,Team finishing per game,lgpMOvnQzy,2021,0.1328,0.0432,Carlo Cudicini
 team,Team finishing per game,lgpMOvnQzy,2022,0.0432,-0.1394,Carlo Cudicini
 team,Team finishing per game,lgpMOvnQzy,2023,-0.1394,0.0458,Carlo Cudicini
 team,Team finishing per game,lgpMOvnQzy,2024,0.0458,-0.0886,Carlo Cudicini
+team,Team finishing per game,lgpMOvnQzy,2025,-0.0886,-0.0732,Carlo Cudicini
 team,Team finishing per game,mKAqBBmqbg,2013,0.0288,0.1825,FCD
 team,Team finishing per game,mKAqBBmqbg,2014,0.1825,0.1921,FCD
 team,Team finishing per game,mKAqBBmqbg,2015,0.1921,0.0937,FCD
@@ -2802,6 +3097,7 @@ team,Team finishing per game,mKAqBBmqbg,2021,0.0495,0.1553,FCD
 team,Team finishing per game,mKAqBBmqbg,2022,0.1553,0.0473,FCD
 team,Team finishing per game,mKAqBBmqbg,2023,0.0473,0.2383,FCD
 team,Team finishing per game,mKAqBBmqbg,2024,0.2383,0.0624,FCD
+team,Team finishing per game,mKAqBBmqbg,2025,0.0624,0.0019,FCD
 team,Team finishing per game,mvzqoLZQap,2013,-0.0832,0.0457,CLB
 team,Team finishing per game,mvzqoLZQap,2014,0.0457,0.2693,CLB
 team,Team finishing per game,mvzqoLZQap,2015,0.2693,-0.1781,CLB
@@ -2814,6 +3110,7 @@ team,Team finishing per game,mvzqoLZQap,2021,0.0289,0.2197,CLB
 team,Team finishing per game,mvzqoLZQap,2022,0.2197,0.2061,CLB
 team,Team finishing per game,mvzqoLZQap,2023,0.2061,0.4442,CLB
 team,Team finishing per game,mvzqoLZQap,2024,0.4442,-0.1127,CLB
+team,Team finishing per game,mvzqoLZQap,2025,-0.1127,0.1462,CLB
 team,Team finishing per game,pzeQZ6xQKw,2013,0.0945,-0.0386,COL
 team,Team finishing per game,pzeQZ6xQKw,2014,-0.0386,0.0,COL
 team,Team finishing per game,pzeQZ6xQKw,2015,0.0,0.0777,COL
@@ -2826,18 +3123,23 @@ team,Team finishing per game,pzeQZ6xQKw,2021,0.1714,-0.1222,COL
 team,Team finishing per game,pzeQZ6xQKw,2022,-0.1222,-0.2967,COL
 team,Team finishing per game,pzeQZ6xQKw,2023,-0.2967,-0.1049,COL
 team,Team finishing per game,pzeQZ6xQKw,2024,-0.1049,-0.4922,COL
+team,Team finishing per game,pzeQZ6xQKw,2025,-0.4922,-0.2415,COL
 team,Team finishing per game,vzqoOgNqap,2020,0.0381,0.2267,NSH
 team,Team finishing per game,vzqoOgNqap,2021,0.2267,-0.0175,NSH
 team,Team finishing per game,vzqoOgNqap,2022,-0.0175,-0.0954,NSH
 team,Team finishing per game,vzqoOgNqap,2023,-0.0954,-0.241,NSH
 team,Team finishing per game,vzqoOgNqap,2024,-0.241,-0.2848,NSH
+team,Team finishing per game,vzqoOgNqap,2025,-0.2848,0.2343,NSH
 team,Team finishing per game,wvq9B9wQWn,2023,0.4466,-0.0939,STL
 team,Team finishing per game,wvq9B9wQWn,2024,-0.0939,-0.3783,STL
+team,Team finishing per game,wvq9B9wQWn,2025,-0.3783,-0.0251,STL
+team,Team finishing per game,zeQZBOzQKw,2025,0.1878,-0.1074,SD
 team,Team finishing per game,zeQZkL1MKw,2020,-0.2224,0.0525,MIA
 team,Team finishing per game,zeQZkL1MKw,2021,0.0525,0.0832,MIA
 team,Team finishing per game,zeQZkL1MKw,2022,0.0832,0.0922,MIA
 team,Team finishing per game,zeQZkL1MKw,2023,0.0922,0.8234,MIA
 team,Team finishing per game,zeQZkL1MKw,2024,0.8234,0.3248,MIA
+team,Team finishing per game,zeQZkL1MKw,2025,0.3248,0.1635,MIA
 team,Team opponent-shooting per game,0KPqjA456v,2013,-0.0884,0.0577,SJE
 team,Team opponent-shooting per game,0KPqjA456v,2014,0.0577,-0.0091,SJE
 team,Team opponent-shooting per game,0KPqjA456v,2015,-0.0091,0.0042,SJE
@@ -2850,6 +3152,7 @@ team,Team opponent-shooting per game,0KPqjA456v,2021,0.1336,-0.0342,SJE
 team,Team opponent-shooting per game,0KPqjA456v,2022,-0.0342,-0.0838,SJE
 team,Team opponent-shooting per game,0KPqjA456v,2023,-0.0838,-0.0472,SJE
 team,Team opponent-shooting per game,0KPqjA456v,2024,-0.0472,0.0149,SJE
+team,Team opponent-shooting per game,0KPqjA456v,2025,0.0149,0.0239,SJE
 team,Team opponent-shooting per game,19vQ2095K6,2013,0.0738,-0.0915,NER
 team,Team opponent-shooting per game,19vQ2095K6,2014,-0.0915,-0.0091,NER
 team,Team opponent-shooting per game,19vQ2095K6,2015,-0.0091,0.0967,NER
@@ -2862,6 +3165,7 @@ team,Team opponent-shooting per game,19vQ2095K6,2021,-0.017,-0.0719,NER
 team,Team opponent-shooting per game,19vQ2095K6,2022,-0.0719,-0.0435,NER
 team,Team opponent-shooting per game,19vQ2095K6,2023,-0.0435,-0.1582,NER
 team,Team opponent-shooting per game,19vQ2095K6,2024,-0.1582,0.1818,NER
+team,Team opponent-shooting per game,19vQ2095K6,2025,0.1818,-0.1099,NER
 team,Team opponent-shooting per game,4wM42l4qjB,2013,-0.0818,-0.0725,CHV
 team,Team opponent-shooting per game,9z5k7Yg5A3,2013,-0.0893,-0.0531,PHI
 team,Team opponent-shooting per game,9z5k7Yg5A3,2014,-0.0531,-0.1815,PHI
@@ -2875,6 +3179,7 @@ team,Team opponent-shooting per game,9z5k7Yg5A3,2021,0.0547,0.1225,PHI
 team,Team opponent-shooting per game,9z5k7Yg5A3,2022,0.1225,0.2409,PHI
 team,Team opponent-shooting per game,9z5k7Yg5A3,2023,0.2409,-0.0389,PHI
 team,Team opponent-shooting per game,9z5k7Yg5A3,2024,-0.0389,0.1425,PHI
+team,Team opponent-shooting per game,9z5k7Yg5A3,2025,0.1425,0.0906,PHI
 team,Team opponent-shooting per game,APk5LGOMOW,2013,-0.0136,-0.1341,MTL
 team,Team opponent-shooting per game,APk5LGOMOW,2014,-0.1341,-0.1399,MTL
 team,Team opponent-shooting per game,APk5LGOMOW,2015,-0.1399,-0.1834,MTL
@@ -2887,6 +3192,7 @@ team,Team opponent-shooting per game,APk5LGOMOW,2021,0.0934,-0.146,MTL
 team,Team opponent-shooting per game,APk5LGOMOW,2022,-0.146,0.0836,MTL
 team,Team opponent-shooting per game,APk5LGOMOW,2023,0.0836,0.024,MTL
 team,Team opponent-shooting per game,APk5LGOMOW,2024,0.024,-0.0031,MTL
+team,Team opponent-shooting per game,APk5LGOMOW,2025,-0.0031,0.0153,MTL
 team,Team opponent-shooting per game,EKXMeX3Q64,2013,-0.1374,0.0508,DCU
 team,Team opponent-shooting per game,EKXMeX3Q64,2014,0.0508,-0.0927,DCU
 team,Team opponent-shooting per game,EKXMeX3Q64,2015,-0.0927,-0.0473,DCU
@@ -2899,6 +3205,7 @@ team,Team opponent-shooting per game,EKXMeX3Q64,2021,0.0146,-0.0262,DCU
 team,Team opponent-shooting per game,EKXMeX3Q64,2022,-0.0262,-0.0446,DCU
 team,Team opponent-shooting per game,EKXMeX3Q64,2023,-0.0446,-0.2782,DCU
 team,Team opponent-shooting per game,EKXMeX3Q64,2024,-0.2782,-0.0905,DCU
+team,Team opponent-shooting per game,EKXMeX3Q64,2025,-0.0905,-0.033,DCU
 team,Team opponent-shooting per game,KAqBN0Vqbg,2017,0.0368,0.0066,ATL
 team,Team opponent-shooting per game,KAqBN0Vqbg,2018,0.0066,0.2272,ATL
 team,Team opponent-shooting per game,KAqBN0Vqbg,2019,0.2272,-0.1389,ATL
@@ -2907,15 +3214,18 @@ team,Team opponent-shooting per game,KAqBN0Vqbg,2021,0.0901,0.1248,ATL
 team,Team opponent-shooting per game,KAqBN0Vqbg,2022,0.1248,0.0869,ATL
 team,Team opponent-shooting per game,KAqBN0Vqbg,2023,0.0869,0.0268,ATL
 team,Team opponent-shooting per game,KAqBN0Vqbg,2024,0.0268,-0.1455,ATL
+team,Team opponent-shooting per game,KAqBN0Vqbg,2025,-0.1455,0.1305,ATL
 team,Team opponent-shooting per game,NPqxKXZ59d,2022,0.0092,-0.0691,CLT
 team,Team opponent-shooting per game,NPqxKXZ59d,2023,-0.0691,-0.0598,CLT
 team,Team opponent-shooting per game,NPqxKXZ59d,2024,-0.0598,0.2037,CLT
+team,Team opponent-shooting per game,NPqxKXZ59d,2025,0.2037,0.207,CLT
 team,Team opponent-shooting per game,NWMWlBK5lz,2019,0.0653,0.0091,CIN
 team,Team opponent-shooting per game,NWMWlBK5lz,2020,0.0091,-0.0886,CIN
 team,Team opponent-shooting per game,NWMWlBK5lz,2021,-0.0886,-0.0549,CIN
 team,Team opponent-shooting per game,NWMWlBK5lz,2022,-0.0549,0.0161,CIN
 team,Team opponent-shooting per game,NWMWlBK5lz,2023,0.0161,-0.0428,CIN
 team,Team opponent-shooting per game,NWMWlBK5lz,2024,-0.0428,0.4051,CIN
+team,Team opponent-shooting per game,NWMWlBK5lz,2025,0.4051,-0.0757,CIN
 team,Team opponent-shooting per game,Vj58weDM8n,2015,0.0433,0.0013,NYC
 team,Team opponent-shooting per game,Vj58weDM8n,2016,0.0013,-0.0042,NYC
 team,Team opponent-shooting per game,Vj58weDM8n,2017,-0.0042,0.031,NYC
@@ -2926,6 +3236,7 @@ team,Team opponent-shooting per game,Vj58weDM8n,2021,-0.0148,0.0422,NYC
 team,Team opponent-shooting per game,Vj58weDM8n,2022,0.0422,0.0307,NYC
 team,Team opponent-shooting per game,Vj58weDM8n,2023,0.0307,-0.1254,NYC
 team,Team opponent-shooting per game,Vj58weDM8n,2024,-0.1254,0.1353,NYC
+team,Team opponent-shooting per game,Vj58weDM8n,2025,0.1353,0.0463,NYC
 team,Team opponent-shooting per game,WBLMvYAQxe,2013,-0.0635,-0.0093,POR
 team,Team opponent-shooting per game,WBLMvYAQxe,2014,-0.0093,0.1402,POR
 team,Team opponent-shooting per game,WBLMvYAQxe,2015,0.1402,-0.0439,POR
@@ -2938,6 +3249,7 @@ team,Team opponent-shooting per game,WBLMvYAQxe,2021,0.1264,-0.0725,POR
 team,Team opponent-shooting per game,WBLMvYAQxe,2022,-0.0725,-0.0645,POR
 team,Team opponent-shooting per game,WBLMvYAQxe,2023,-0.0645,0.1301,POR
 team,Team opponent-shooting per game,WBLMvYAQxe,2024,0.1301,0.2726,POR
+team,Team opponent-shooting per game,WBLMvYAQxe,2025,0.2726,-0.1295,POR
 team,Team opponent-shooting per game,X0Oq66zq6D,2013,-0.0315,-0.1804,CHI
 team,Team opponent-shooting per game,X0Oq66zq6D,2014,-0.1804,-0.2429,CHI
 team,Team opponent-shooting per game,X0Oq66zq6D,2015,-0.2429,-0.1882,CHI
@@ -2950,6 +3262,7 @@ team,Team opponent-shooting per game,X0Oq66zq6D,2021,-0.0042,-0.0431,CHI
 team,Team opponent-shooting per game,X0Oq66zq6D,2022,-0.0431,0.1425,CHI
 team,Team opponent-shooting per game,X0Oq66zq6D,2023,0.1425,-0.0511,CHI
 team,Team opponent-shooting per game,X0Oq66zq6D,2024,-0.0511,0.0375,CHI
+team,Team opponent-shooting per game,X0Oq66zq6D,2025,0.0375,-0.1051,CHI
 team,Team opponent-shooting per game,YgOMngl5wN,2013,0.019,0.0929,HOU
 team,Team opponent-shooting per game,YgOMngl5wN,2014,0.0929,-0.2008,HOU
 team,Team opponent-shooting per game,YgOMngl5wN,2015,-0.2008,-0.0402,HOU
@@ -2962,6 +3275,7 @@ team,Team opponent-shooting per game,YgOMngl5wN,2021,0.0648,-0.0057,HOU
 team,Team opponent-shooting per game,YgOMngl5wN,2022,-0.0057,0.2021,HOU
 team,Team opponent-shooting per game,YgOMngl5wN,2023,0.2021,0.0593,HOU
 team,Team opponent-shooting per game,YgOMngl5wN,2024,0.0593,0.0286,HOU
+team,Team opponent-shooting per game,YgOMngl5wN,2025,0.0286,0.2835,HOU
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2013,0.073,-0.0381,SKC
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2014,-0.0381,-0.1461,SKC
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2015,-0.1461,-0.073,SKC
@@ -2974,6 +3288,7 @@ team,Team opponent-shooting per game,Z2vQ1xlqrA,2021,0.172,0.0202,SKC
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2022,0.0202,-0.0812,SKC
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2023,-0.0812,-0.1003,SKC
 team,Team opponent-shooting per game,Z2vQ1xlqrA,2024,-0.1003,0.316,SKC
+team,Team opponent-shooting per game,Z2vQ1xlqrA,2025,0.316,-0.0604,SKC
 team,Team opponent-shooting per game,a2lqR4JMr0,2013,-0.0558,0.0602,RSL
 team,Team opponent-shooting per game,a2lqR4JMr0,2014,0.0602,-0.0749,RSL
 team,Team opponent-shooting per game,a2lqR4JMr0,2015,-0.0749,0.1295,RSL
@@ -2986,6 +3301,7 @@ team,Team opponent-shooting per game,a2lqR4JMr0,2021,0.0804,0.0681,RSL
 team,Team opponent-shooting per game,a2lqR4JMr0,2022,0.0681,0.0334,RSL
 team,Team opponent-shooting per game,a2lqR4JMr0,2023,0.0334,0.1848,RSL
 team,Team opponent-shooting per game,a2lqR4JMr0,2024,0.1848,0.2882,RSL
+team,Team opponent-shooting per game,a2lqR4JMr0,2025,0.2882,0.2863,RSL
 team,Team opponent-shooting per game,a2lqRX2Mr0,2013,0.0072,-0.1208,NYRB
 team,Team opponent-shooting per game,a2lqRX2Mr0,2014,-0.1208,-0.0211,NYRB
 team,Team opponent-shooting per game,a2lqRX2Mr0,2015,-0.0211,-0.0133,NYRB
@@ -2998,6 +3314,7 @@ team,Team opponent-shooting per game,a2lqRX2Mr0,2021,0.0179,0.0506,NYRB
 team,Team opponent-shooting per game,a2lqRX2Mr0,2022,0.0506,-0.0669,NYRB
 team,Team opponent-shooting per game,a2lqRX2Mr0,2023,-0.0669,0.0893,NYRB
 team,Team opponent-shooting per game,a2lqRX2Mr0,2024,0.0893,0.0414,NYRB
+team,Team opponent-shooting per game,a2lqRX2Mr0,2025,0.0414,0.0844,NYRB
 team,Team opponent-shooting per game,eVq3ya6MWO,2018,-0.0731,0.0446,LAFC
 team,Team opponent-shooting per game,eVq3ya6MWO,2019,0.0446,-0.01,LAFC
 team,Team opponent-shooting per game,eVq3ya6MWO,2020,-0.01,-0.182,LAFC
@@ -3005,10 +3322,12 @@ team,Team opponent-shooting per game,eVq3ya6MWO,2021,-0.182,0.1069,LAFC
 team,Team opponent-shooting per game,eVq3ya6MWO,2022,0.1069,0.0451,LAFC
 team,Team opponent-shooting per game,eVq3ya6MWO,2023,0.0451,0.0327,LAFC
 team,Team opponent-shooting per game,eVq3ya6MWO,2024,0.0327,0.1704,LAFC
+team,Team opponent-shooting per game,eVq3ya6MWO,2025,0.1704,0.1775,LAFC
 team,Team opponent-shooting per game,gpMOLwl5zy,2021,-0.0331,0.1153,ATX
 team,Team opponent-shooting per game,gpMOLwl5zy,2022,0.1153,-0.2058,ATX
 team,Team opponent-shooting per game,gpMOLwl5zy,2023,-0.2058,0.2137,ATX
 team,Team opponent-shooting per game,gpMOLwl5zy,2024,0.2137,0.1522,ATX
+team,Team opponent-shooting per game,gpMOLwl5zy,2025,0.1522,0.0327,ATX
 team,Team opponent-shooting per game,jYQJ19EqGR,2013,-0.1269,-0.0841,SEA
 team,Team opponent-shooting per game,jYQJ19EqGR,2014,-0.0841,-0.1166,SEA
 team,Team opponent-shooting per game,jYQJ19EqGR,2015,-0.1166,0.0911,SEA
@@ -3021,6 +3340,7 @@ team,Team opponent-shooting per game,jYQJ19EqGR,2021,0.063,0.0327,SEA
 team,Team opponent-shooting per game,jYQJ19EqGR,2022,0.0327,0.0275,SEA
 team,Team opponent-shooting per game,jYQJ19EqGR,2023,0.0275,0.1299,SEA
 team,Team opponent-shooting per game,jYQJ19EqGR,2024,0.1299,0.0736,SEA
+team,Team opponent-shooting per game,jYQJ19EqGR,2025,0.0736,0.0536,SEA
 team,Team opponent-shooting per game,jYQJ8EW5GR,2015,-0.2077,0.0569,ORL
 team,Team opponent-shooting per game,jYQJ8EW5GR,2016,0.0569,-0.1637,ORL
 team,Team opponent-shooting per game,jYQJ8EW5GR,2017,-0.1637,0.0248,ORL
@@ -3031,6 +3351,7 @@ team,Team opponent-shooting per game,jYQJ8EW5GR,2021,0.0502,-0.0608,ORL
 team,Team opponent-shooting per game,jYQJ8EW5GR,2022,-0.0608,0.1755,ORL
 team,Team opponent-shooting per game,jYQJ8EW5GR,2023,0.1755,0.0806,ORL
 team,Team opponent-shooting per game,jYQJ8EW5GR,2024,0.0806,-0.0654,ORL
+team,Team opponent-shooting per game,jYQJ8EW5GR,2025,-0.0654,-0.0378,ORL
 team,Team opponent-shooting per game,kRQabn8MKZ,2013,0.1106,-0.0241,TOR
 team,Team opponent-shooting per game,kRQabn8MKZ,2014,-0.0241,-0.2103,TOR
 team,Team opponent-shooting per game,kRQabn8MKZ,2015,-0.2103,0.0686,TOR
@@ -3043,6 +3364,7 @@ team,Team opponent-shooting per game,kRQabn8MKZ,2021,-0.0625,-0.1163,TOR
 team,Team opponent-shooting per game,kRQabn8MKZ,2022,-0.1163,0.088,TOR
 team,Team opponent-shooting per game,kRQabn8MKZ,2023,0.088,-0.05,TOR
 team,Team opponent-shooting per game,kRQabn8MKZ,2024,-0.05,-0.0093,TOR
+team,Team opponent-shooting per game,kRQabn8MKZ,2025,-0.0093,-0.0057,TOR
 team,Team opponent-shooting per game,kRQand1MKZ,2017,0.0237,-0.1997,MIN
 team,Team opponent-shooting per game,kRQand1MKZ,2018,-0.1997,0.1199,MIN
 team,Team opponent-shooting per game,kRQand1MKZ,2019,0.1199,0.3695,MIN
@@ -3051,6 +3373,7 @@ team,Team opponent-shooting per game,kRQand1MKZ,2021,0.0359,-0.0453,MIN
 team,Team opponent-shooting per game,kRQand1MKZ,2022,-0.0453,0.1084,MIN
 team,Team opponent-shooting per game,kRQand1MKZ,2023,0.1084,-0.0054,MIN
 team,Team opponent-shooting per game,kRQand1MKZ,2024,-0.0054,0.1872,MIN
+team,Team opponent-shooting per game,kRQand1MKZ,2025,0.1872,-0.1543,MIN
 team,Team opponent-shooting per game,kaDQ0wRqEv,2013,-0.0717,-0.2149,LAG
 team,Team opponent-shooting per game,kaDQ0wRqEv,2014,-0.2149,-0.1009,LAG
 team,Team opponent-shooting per game,kaDQ0wRqEv,2015,-0.1009,0.1353,LAG
@@ -3063,6 +3386,7 @@ team,Team opponent-shooting per game,kaDQ0wRqEv,2021,-0.0323,0.1047,LAG
 team,Team opponent-shooting per game,kaDQ0wRqEv,2022,0.1047,-0.0338,LAG
 team,Team opponent-shooting per game,kaDQ0wRqEv,2023,-0.0338,0.1254,LAG
 team,Team opponent-shooting per game,kaDQ0wRqEv,2024,0.1254,0.1021,LAG
+team,Team opponent-shooting per game,kaDQ0wRqEv,2025,0.1021,0.2647,LAG
 team,Team opponent-shooting per game,lgpMOvnQzy,2013,0.0726,-0.0243,Carlo Cudicini
 team,Team opponent-shooting per game,lgpMOvnQzy,2014,-0.0243,-0.1333,Carlo Cudicini
 team,Team opponent-shooting per game,lgpMOvnQzy,2015,-0.1333,-0.0407,Carlo Cudicini
@@ -3075,6 +3399,7 @@ team,Team opponent-shooting per game,lgpMOvnQzy,2021,0.1436,-0.0317,Carlo Cudici
 team,Team opponent-shooting per game,lgpMOvnQzy,2022,-0.0317,-0.112,Carlo Cudicini
 team,Team opponent-shooting per game,lgpMOvnQzy,2023,-0.112,0.0102,Carlo Cudicini
 team,Team opponent-shooting per game,lgpMOvnQzy,2024,0.0102,0.0899,Carlo Cudicini
+team,Team opponent-shooting per game,lgpMOvnQzy,2025,0.0899,0.1114,Carlo Cudicini
 team,Team opponent-shooting per game,mKAqBBmqbg,2013,-0.219,-0.0011,FCD
 team,Team opponent-shooting per game,mKAqBBmqbg,2014,-0.0011,0.1584,FCD
 team,Team opponent-shooting per game,mKAqBBmqbg,2015,0.1584,-0.1269,FCD
@@ -3087,6 +3412,7 @@ team,Team opponent-shooting per game,mKAqBBmqbg,2021,-0.027,0.154,FCD
 team,Team opponent-shooting per game,mKAqBBmqbg,2022,0.154,0.2112,FCD
 team,Team opponent-shooting per game,mKAqBBmqbg,2023,0.2112,0.0134,FCD
 team,Team opponent-shooting per game,mKAqBBmqbg,2024,0.0134,-0.0579,FCD
+team,Team opponent-shooting per game,mKAqBBmqbg,2025,-0.0579,-0.0948,FCD
 team,Team opponent-shooting per game,mvzqoLZQap,2013,-0.1,-0.1367,CLB
 team,Team opponent-shooting per game,mvzqoLZQap,2014,-0.1367,-0.1383,CLB
 team,Team opponent-shooting per game,mvzqoLZQap,2015,-0.1383,-0.1767,CLB
@@ -3099,6 +3425,7 @@ team,Team opponent-shooting per game,mvzqoLZQap,2021,0.1135,-0.0132,CLB
 team,Team opponent-shooting per game,mvzqoLZQap,2022,-0.0132,-0.1121,CLB
 team,Team opponent-shooting per game,mvzqoLZQap,2023,-0.1121,0.1243,CLB
 team,Team opponent-shooting per game,mvzqoLZQap,2024,0.1243,0.0485,CLB
+team,Team opponent-shooting per game,mvzqoLZQap,2025,0.0485,-0.1777,CLB
 team,Team opponent-shooting per game,pzeQZ6xQKw,2013,0.0862,-0.1314,COL
 team,Team opponent-shooting per game,pzeQZ6xQKw,2014,-0.1314,0.0361,COL
 team,Team opponent-shooting per game,pzeQZ6xQKw,2015,0.0361,0.1772,COL
@@ -3111,18 +3438,23 @@ team,Team opponent-shooting per game,pzeQZ6xQKw,2021,0.1952,0.1142,COL
 team,Team opponent-shooting per game,pzeQZ6xQKw,2022,0.1142,-0.0449,COL
 team,Team opponent-shooting per game,pzeQZ6xQKw,2023,-0.0449,0.2097,COL
 team,Team opponent-shooting per game,pzeQZ6xQKw,2024,0.2097,0.0216,COL
+team,Team opponent-shooting per game,pzeQZ6xQKw,2025,0.0216,0.2046,COL
 team,Team opponent-shooting per game,vzqoOgNqap,2020,0.069,0.1386,NSH
 team,Team opponent-shooting per game,vzqoOgNqap,2021,0.1386,0.0665,NSH
 team,Team opponent-shooting per game,vzqoOgNqap,2022,0.0665,0.1532,NSH
 team,Team opponent-shooting per game,vzqoOgNqap,2023,0.1532,0.173,NSH
 team,Team opponent-shooting per game,vzqoOgNqap,2024,0.173,0.0145,NSH
+team,Team opponent-shooting per game,vzqoOgNqap,2025,0.0145,0.2425,NSH
 team,Team opponent-shooting per game,wvq9B9wQWn,2023,-0.1034,-0.1443,STL
 team,Team opponent-shooting per game,wvq9B9wQWn,2024,-0.1443,0.1545,STL
+team,Team opponent-shooting per game,wvq9B9wQWn,2025,0.1545,0.2022,STL
+team,Team opponent-shooting per game,zeQZBOzQKw,2025,0.2048,0.1078,SD
 team,Team opponent-shooting per game,zeQZkL1MKw,2020,-0.0125,0.0563,MIA
 team,Team opponent-shooting per game,zeQZkL1MKw,2021,0.0563,-0.1013,MIA
 team,Team opponent-shooting per game,zeQZkL1MKw,2022,-0.1013,0.1145,MIA
 team,Team opponent-shooting per game,zeQZkL1MKw,2023,0.1145,0.2364,MIA
 team,Team opponent-shooting per game,zeQZkL1MKw,2024,0.2364,0.0943,MIA
+team,Team opponent-shooting per game,zeQZkL1MKw,2025,0.0943,0.2608,MIA
 team,Team goalkeeping per game,0KPqjA456v,2013,0.0428,0.103,SJE
 team,Team goalkeeping per game,0KPqjA456v,2014,0.103,0.0765,SJE
 team,Team goalkeeping per game,0KPqjA456v,2015,0.0765,0.0876,SJE
@@ -3135,6 +3467,7 @@ team,Team goalkeeping per game,0KPqjA456v,2021,0.1289,-0.2859,SJE
 team,Team goalkeeping per game,0KPqjA456v,2022,-0.2859,0.2444,SJE
 team,Team goalkeeping per game,0KPqjA456v,2023,0.2444,-0.4978,SJE
 team,Team goalkeeping per game,0KPqjA456v,2024,-0.4978,-0.1946,SJE
+team,Team goalkeeping per game,0KPqjA456v,2025,-0.1946,0.0822,SJE
 team,Team goalkeeping per game,19vQ2095K6,2013,-0.0502,0.0966,NER
 team,Team goalkeeping per game,19vQ2095K6,2014,0.0966,-0.0424,NER
 team,Team goalkeeping per game,19vQ2095K6,2015,-0.0424,-0.0873,NER
@@ -3147,6 +3480,7 @@ team,Team goalkeeping per game,19vQ2095K6,2021,0.1644,0.2455,NER
 team,Team goalkeeping per game,19vQ2095K6,2022,0.2455,0.1203,NER
 team,Team goalkeeping per game,19vQ2095K6,2023,0.1203,-0.1638,NER
 team,Team goalkeeping per game,19vQ2095K6,2024,-0.1638,0.0828,NER
+team,Team goalkeeping per game,19vQ2095K6,2025,0.0828,0.4583,NER
 team,Team goalkeeping per game,4wM42l4qjB,2013,-0.2296,-0.3453,CHV
 team,Team goalkeeping per game,9z5k7Yg5A3,2013,0.0441,0.0082,PHI
 team,Team goalkeeping per game,9z5k7Yg5A3,2014,0.0082,-0.0283,PHI
@@ -3160,6 +3494,7 @@ team,Team goalkeeping per game,9z5k7Yg5A3,2021,0.1667,0.2522,PHI
 team,Team goalkeeping per game,9z5k7Yg5A3,2022,0.2522,-0.0254,PHI
 team,Team goalkeeping per game,9z5k7Yg5A3,2023,-0.0254,0.0716,PHI
 team,Team goalkeeping per game,9z5k7Yg5A3,2024,0.0716,0.1271,PHI
+team,Team goalkeeping per game,9z5k7Yg5A3,2025,0.1271,-0.1471,PHI
 team,Team goalkeeping per game,APk5LGOMOW,2013,-0.0685,-0.1153,MTL
 team,Team goalkeeping per game,APk5LGOMOW,2014,-0.1153,0.0562,MTL
 team,Team goalkeeping per game,APk5LGOMOW,2015,0.0562,-0.0539,MTL
@@ -3172,6 +3507,7 @@ team,Team goalkeeping per game,APk5LGOMOW,2021,-0.1802,-0.223,MTL
 team,Team goalkeeping per game,APk5LGOMOW,2022,-0.223,-0.1551,MTL
 team,Team goalkeeping per game,APk5LGOMOW,2023,-0.1551,-0.1273,MTL
 team,Team goalkeeping per game,APk5LGOMOW,2024,-0.1273,-0.1224,MTL
+team,Team goalkeeping per game,APk5LGOMOW,2025,-0.1224,-0.2103,MTL
 team,Team goalkeeping per game,EKXMeX3Q64,2013,0.017,0.2411,DCU
 team,Team goalkeeping per game,EKXMeX3Q64,2014,0.2411,0.2038,DCU
 team,Team goalkeeping per game,EKXMeX3Q64,2015,0.2038,0.0611,DCU
@@ -3184,6 +3520,7 @@ team,Team goalkeeping per game,EKXMeX3Q64,2021,-0.3518,-0.4003,DCU
 team,Team goalkeeping per game,EKXMeX3Q64,2022,-0.4003,-0.1359,DCU
 team,Team goalkeeping per game,EKXMeX3Q64,2023,-0.1359,-0.2398,DCU
 team,Team goalkeeping per game,EKXMeX3Q64,2024,-0.2398,-0.1935,DCU
+team,Team goalkeeping per game,EKXMeX3Q64,2025,-0.1935,0.0483,DCU
 team,Team goalkeeping per game,KAqBN0Vqbg,2017,0.1399,-0.1227,ATL
 team,Team goalkeeping per game,KAqBN0Vqbg,2018,-0.1227,-0.0702,ATL
 team,Team goalkeeping per game,KAqBN0Vqbg,2019,-0.0702,-0.1692,ATL
@@ -3192,15 +3529,18 @@ team,Team goalkeeping per game,KAqBN0Vqbg,2021,0.1418,-0.2598,ATL
 team,Team goalkeeping per game,KAqBN0Vqbg,2022,-0.2598,-0.2294,ATL
 team,Team goalkeeping per game,KAqBN0Vqbg,2023,-0.2294,-0.0292,ATL
 team,Team goalkeeping per game,KAqBN0Vqbg,2024,-0.0292,-0.1187,ATL
+team,Team goalkeeping per game,KAqBN0Vqbg,2025,-0.1187,-0.1601,ATL
 team,Team goalkeeping per game,NPqxKXZ59d,2022,-0.2354,0.052,CLT
 team,Team goalkeeping per game,NPqxKXZ59d,2023,0.052,0.3079,CLT
 team,Team goalkeeping per game,NPqxKXZ59d,2024,0.3079,0.2016,CLT
+team,Team goalkeeping per game,NPqxKXZ59d,2025,0.2016,0.0998,CLT
 team,Team goalkeeping per game,NWMWlBK5lz,2019,-0.3491,-0.2984,CIN
 team,Team goalkeeping per game,NWMWlBK5lz,2020,-0.2984,-0.3734,CIN
 team,Team goalkeeping per game,NWMWlBK5lz,2021,-0.3734,-0.1548,CIN
 team,Team goalkeeping per game,NWMWlBK5lz,2022,-0.1548,0.0184,CIN
 team,Team goalkeeping per game,NWMWlBK5lz,2023,0.0184,-0.0993,CIN
 team,Team goalkeeping per game,NWMWlBK5lz,2024,-0.0993,0.1466,CIN
+team,Team goalkeeping per game,NWMWlBK5lz,2025,0.1466,-0.2738,CIN
 team,Team goalkeeping per game,Vj58weDM8n,2015,0.0965,-0.0687,NYC
 team,Team goalkeeping per game,Vj58weDM8n,2016,-0.0687,-0.0442,NYC
 team,Team goalkeeping per game,Vj58weDM8n,2017,-0.0442,-0.0598,NYC
@@ -3211,6 +3551,7 @@ team,Team goalkeeping per game,Vj58weDM8n,2021,-0.0205,-0.0392,NYC
 team,Team goalkeeping per game,Vj58weDM8n,2022,-0.0392,-0.1066,NYC
 team,Team goalkeeping per game,Vj58weDM8n,2023,-0.1066,0.148,NYC
 team,Team goalkeeping per game,Vj58weDM8n,2024,0.148,0.1281,NYC
+team,Team goalkeeping per game,Vj58weDM8n,2025,0.1281,0.1526,NYC
 team,Team goalkeeping per game,WBLMvYAQxe,2013,0.1259,0.0936,POR
 team,Team goalkeeping per game,WBLMvYAQxe,2014,0.0936,-0.2245,POR
 team,Team goalkeeping per game,WBLMvYAQxe,2015,-0.2245,-0.0897,POR
@@ -3223,6 +3564,7 @@ team,Team goalkeeping per game,WBLMvYAQxe,2021,0.0733,0.145,POR
 team,Team goalkeeping per game,WBLMvYAQxe,2022,0.145,-0.2477,POR
 team,Team goalkeeping per game,WBLMvYAQxe,2023,-0.2477,-0.2504,POR
 team,Team goalkeeping per game,WBLMvYAQxe,2024,-0.2504,0.0311,POR
+team,Team goalkeeping per game,WBLMvYAQxe,2025,0.0311,0.0924,POR
 team,Team goalkeeping per game,X0Oq66zq6D,2013,-0.0559,0.1151,CHI
 team,Team goalkeeping per game,X0Oq66zq6D,2014,0.1151,0.0038,CHI
 team,Team goalkeeping per game,X0Oq66zq6D,2015,0.0038,-0.0709,CHI
@@ -3235,6 +3577,7 @@ team,Team goalkeeping per game,X0Oq66zq6D,2021,-0.0063,0.0345,CHI
 team,Team goalkeeping per game,X0Oq66zq6D,2022,0.0345,-0.0812,CHI
 team,Team goalkeeping per game,X0Oq66zq6D,2023,-0.0812,-0.2275,CHI
 team,Team goalkeeping per game,X0Oq66zq6D,2024,-0.2275,0.0336,CHI
+team,Team goalkeeping per game,X0Oq66zq6D,2025,0.0336,-0.0074,CHI
 team,Team goalkeeping per game,YgOMngl5wN,2013,0.1063,-0.0453,HOU
 team,Team goalkeeping per game,YgOMngl5wN,2014,-0.0453,0.0178,HOU
 team,Team goalkeeping per game,YgOMngl5wN,2015,0.0178,0.1513,HOU
@@ -3247,6 +3590,7 @@ team,Team goalkeeping per game,YgOMngl5wN,2021,-0.191,0.0058,HOU
 team,Team goalkeeping per game,YgOMngl5wN,2022,0.0058,-0.0195,HOU
 team,Team goalkeeping per game,YgOMngl5wN,2023,-0.0195,0.1932,HOU
 team,Team goalkeeping per game,YgOMngl5wN,2024,0.1932,-0.1906,HOU
+team,Team goalkeeping per game,YgOMngl5wN,2025,-0.1906,0.08,HOU
 team,Team goalkeeping per game,Z2vQ1xlqrA,2013,-0.108,0.0729,SKC
 team,Team goalkeeping per game,Z2vQ1xlqrA,2014,0.0729,0.0491,SKC
 team,Team goalkeeping per game,Z2vQ1xlqrA,2015,0.0491,0.062,SKC
@@ -3259,6 +3603,7 @@ team,Team goalkeeping per game,Z2vQ1xlqrA,2021,-0.0652,-0.3013,SKC
 team,Team goalkeeping per game,Z2vQ1xlqrA,2022,-0.3013,-0.1046,SKC
 team,Team goalkeeping per game,Z2vQ1xlqrA,2023,-0.1046,-0.1741,SKC
 team,Team goalkeeping per game,Z2vQ1xlqrA,2024,-0.1741,-0.2369,SKC
+team,Team goalkeeping per game,Z2vQ1xlqrA,2025,-0.2369,-0.1916,SKC
 team,Team goalkeeping per game,a2lqR4JMr0,2013,0.1766,0.2771,RSL
 team,Team goalkeeping per game,a2lqR4JMr0,2014,0.2771,0.2835,RSL
 team,Team goalkeeping per game,a2lqR4JMr0,2015,0.2835,0.0488,RSL
@@ -3271,6 +3616,7 @@ team,Team goalkeeping per game,a2lqR4JMr0,2021,-0.1173,-0.0726,RSL
 team,Team goalkeeping per game,a2lqR4JMr0,2022,-0.0726,-0.0753,RSL
 team,Team goalkeeping per game,a2lqR4JMr0,2023,-0.0753,-0.2243,RSL
 team,Team goalkeeping per game,a2lqR4JMr0,2024,-0.2243,0.0818,RSL
+team,Team goalkeeping per game,a2lqR4JMr0,2025,0.0818,-0.1137,RSL
 team,Team goalkeeping per game,a2lqRX2Mr0,2013,0.2262,0.0898,NYRB
 team,Team goalkeeping per game,a2lqRX2Mr0,2014,0.0898,-0.0876,NYRB
 team,Team goalkeeping per game,a2lqRX2Mr0,2015,-0.0876,0.0223,NYRB
@@ -3283,6 +3629,7 @@ team,Team goalkeeping per game,a2lqRX2Mr0,2021,0.0779,-0.136,NYRB
 team,Team goalkeeping per game,a2lqRX2Mr0,2022,-0.136,-0.0317,NYRB
 team,Team goalkeeping per game,a2lqRX2Mr0,2023,-0.0317,-0.1869,NYRB
 team,Team goalkeeping per game,a2lqRX2Mr0,2024,-0.1869,0.2134,NYRB
+team,Team goalkeeping per game,a2lqRX2Mr0,2025,0.2134,0.0871,NYRB
 team,Team goalkeeping per game,eVq3ya6MWO,2018,-0.0706,0.0562,LAFC
 team,Team goalkeeping per game,eVq3ya6MWO,2019,0.0562,-0.2111,LAFC
 team,Team goalkeeping per game,eVq3ya6MWO,2020,-0.2111,-0.2421,LAFC
@@ -3290,10 +3637,12 @@ team,Team goalkeeping per game,eVq3ya6MWO,2021,-0.2421,-0.0948,LAFC
 team,Team goalkeeping per game,eVq3ya6MWO,2022,-0.0948,-0.0576,LAFC
 team,Team goalkeeping per game,eVq3ya6MWO,2023,-0.0576,0.0122,LAFC
 team,Team goalkeeping per game,eVq3ya6MWO,2024,0.0122,-0.1149,LAFC
+team,Team goalkeeping per game,eVq3ya6MWO,2025,-0.1149,0.0924,LAFC
 team,Team goalkeeping per game,gpMOLwl5zy,2021,-0.0114,0.0435,ATX
 team,Team goalkeeping per game,gpMOLwl5zy,2022,0.0435,0.0849,ATX
 team,Team goalkeeping per game,gpMOLwl5zy,2023,0.0849,0.0609,ATX
 team,Team goalkeeping per game,gpMOLwl5zy,2024,0.0609,0.1155,ATX
+team,Team goalkeeping per game,gpMOLwl5zy,2025,0.1155,0.2133,ATX
 team,Team goalkeeping per game,jYQJ19EqGR,2013,0.0406,-0.1214,SEA
 team,Team goalkeeping per game,jYQJ19EqGR,2014,-0.1214,0.1775,SEA
 team,Team goalkeeping per game,jYQJ19EqGR,2015,0.1775,0.0189,SEA
@@ -3306,6 +3655,7 @@ team,Team goalkeeping per game,jYQJ19EqGR,2021,0.0261,0.1079,SEA
 team,Team goalkeeping per game,jYQJ19EqGR,2022,0.1079,0.0571,SEA
 team,Team goalkeeping per game,jYQJ19EqGR,2023,0.0571,0.0006,SEA
 team,Team goalkeeping per game,jYQJ19EqGR,2024,0.0006,0.0042,SEA
+team,Team goalkeeping per game,jYQJ19EqGR,2025,0.0042,0.3279,SEA
 team,Team goalkeeping per game,jYQJ8EW5GR,2015,-0.0522,-0.0061,ORL
 team,Team goalkeeping per game,jYQJ8EW5GR,2016,-0.0061,-0.0089,ORL
 team,Team goalkeeping per game,jYQJ8EW5GR,2017,-0.0089,-0.2664,ORL
@@ -3316,6 +3666,7 @@ team,Team goalkeeping per game,jYQJ8EW5GR,2021,-0.1266,-0.1126,ORL
 team,Team goalkeeping per game,jYQJ8EW5GR,2022,-0.1126,-0.0724,ORL
 team,Team goalkeeping per game,jYQJ8EW5GR,2023,-0.0724,-0.1774,ORL
 team,Team goalkeeping per game,jYQJ8EW5GR,2024,-0.1774,0.0382,ORL
+team,Team goalkeeping per game,jYQJ8EW5GR,2025,0.0382,0.0277,ORL
 team,Team goalkeeping per game,kRQabn8MKZ,2013,-0.142,-0.1835,TOR
 team,Team goalkeeping per game,kRQabn8MKZ,2014,-0.1835,-0.2113,TOR
 team,Team goalkeeping per game,kRQabn8MKZ,2015,-0.2113,-0.1086,TOR
@@ -3328,6 +3679,7 @@ team,Team goalkeeping per game,kRQabn8MKZ,2021,-0.2213,-0.1094,TOR
 team,Team goalkeeping per game,kRQabn8MKZ,2022,-0.1094,-0.1672,TOR
 team,Team goalkeeping per game,kRQabn8MKZ,2023,-0.1672,-0.2651,TOR
 team,Team goalkeeping per game,kRQabn8MKZ,2024,-0.2651,0.1974,TOR
+team,Team goalkeeping per game,kRQabn8MKZ,2025,0.1974,-0.169,TOR
 team,Team goalkeeping per game,kRQand1MKZ,2017,-0.0705,-0.1284,MIN
 team,Team goalkeeping per game,kRQand1MKZ,2018,-0.1284,-0.0057,MIN
 team,Team goalkeeping per game,kRQand1MKZ,2019,-0.0057,0.0109,MIN
@@ -3336,6 +3688,7 @@ team,Team goalkeeping per game,kRQand1MKZ,2021,-0.0766,0.0567,MIN
 team,Team goalkeeping per game,kRQand1MKZ,2022,0.0567,-0.1869,MIN
 team,Team goalkeeping per game,kRQand1MKZ,2023,-0.1869,-0.0239,MIN
 team,Team goalkeeping per game,kRQand1MKZ,2024,-0.0239,0.2633,MIN
+team,Team goalkeeping per game,kRQand1MKZ,2025,0.2633,0.0965,MIN
 team,Team goalkeeping per game,kaDQ0wRqEv,2013,-0.2079,0.0914,LAG
 team,Team goalkeeping per game,kaDQ0wRqEv,2014,0.0914,-0.0179,LAG
 team,Team goalkeeping per game,kaDQ0wRqEv,2015,-0.0179,0.1176,LAG
@@ -3348,6 +3701,7 @@ team,Team goalkeeping per game,kaDQ0wRqEv,2021,-0.0856,-0.2445,LAG
 team,Team goalkeeping per game,kaDQ0wRqEv,2022,-0.2445,-0.3536,LAG
 team,Team goalkeeping per game,kaDQ0wRqEv,2023,-0.3536,0.0306,LAG
 team,Team goalkeeping per game,kaDQ0wRqEv,2024,0.0306,-0.2012,LAG
+team,Team goalkeeping per game,kaDQ0wRqEv,2025,-0.2012,0.0332,LAG
 team,Team goalkeeping per game,lgpMOvnQzy,2013,0.0244,-0.0439,Carlo Cudicini
 team,Team goalkeeping per game,lgpMOvnQzy,2014,-0.0439,0.1864,Carlo Cudicini
 team,Team goalkeeping per game,lgpMOvnQzy,2015,0.1864,0.056,Carlo Cudicini
@@ -3360,6 +3714,7 @@ team,Team goalkeeping per game,lgpMOvnQzy,2021,0.0804,-0.2335,Carlo Cudicini
 team,Team goalkeeping per game,lgpMOvnQzy,2022,-0.2335,-0.0296,Carlo Cudicini
 team,Team goalkeeping per game,lgpMOvnQzy,2023,-0.0296,-0.0002,Carlo Cudicini
 team,Team goalkeeping per game,lgpMOvnQzy,2024,-0.0002,0.0225,Carlo Cudicini
+team,Team goalkeeping per game,lgpMOvnQzy,2025,0.0225,0.1832,Carlo Cudicini
 team,Team goalkeeping per game,mKAqBBmqbg,2013,0.1,0.0492,FCD
 team,Team goalkeeping per game,mKAqBBmqbg,2014,0.0492,-0.0695,FCD
 team,Team goalkeeping per game,mKAqBBmqbg,2015,-0.0695,0.0223,FCD
@@ -3372,6 +3727,7 @@ team,Team goalkeeping per game,mKAqBBmqbg,2021,-0.1153,0.0647,FCD
 team,Team goalkeeping per game,mKAqBBmqbg,2022,0.0647,-0.0404,FCD
 team,Team goalkeeping per game,mKAqBBmqbg,2023,-0.0404,0.0894,FCD
 team,Team goalkeeping per game,mKAqBBmqbg,2024,0.0894,0.0854,FCD
+team,Team goalkeeping per game,mKAqBBmqbg,2025,0.0854,0.0338,FCD
 team,Team goalkeeping per game,mvzqoLZQap,2013,0.0781,0.1842,CLB
 team,Team goalkeeping per game,mvzqoLZQap,2014,0.1842,-0.0714,CLB
 team,Team goalkeeping per game,mvzqoLZQap,2015,-0.0714,0.0225,CLB
@@ -3384,6 +3740,7 @@ team,Team goalkeeping per game,mvzqoLZQap,2021,-0.1058,0.0898,CLB
 team,Team goalkeeping per game,mvzqoLZQap,2022,0.0898,-0.0268,CLB
 team,Team goalkeeping per game,mvzqoLZQap,2023,-0.0268,-0.001,CLB
 team,Team goalkeeping per game,mvzqoLZQap,2024,-0.001,-0.0413,CLB
+team,Team goalkeeping per game,mvzqoLZQap,2025,-0.0413,0.0456,CLB
 team,Team goalkeeping per game,pzeQZ6xQKw,2013,-0.0506,-0.1929,COL
 team,Team goalkeeping per game,pzeQZ6xQKw,2014,-0.1929,-0.0837,COL
 team,Team goalkeeping per game,pzeQZ6xQKw,2015,-0.0837,0.0425,COL
@@ -3396,15 +3753,20 @@ team,Team goalkeeping per game,pzeQZ6xQKw,2021,-0.0255,-0.2999,COL
 team,Team goalkeeping per game,pzeQZ6xQKw,2022,-0.2999,-0.215,COL
 team,Team goalkeeping per game,pzeQZ6xQKw,2023,-0.215,-0.3923,COL
 team,Team goalkeeping per game,pzeQZ6xQKw,2024,-0.3923,0.3111,COL
+team,Team goalkeeping per game,pzeQZ6xQKw,2025,0.3111,-0.1469,COL
 team,Team goalkeeping per game,vzqoOgNqap,2020,0.0662,-0.0082,NSH
 team,Team goalkeeping per game,vzqoOgNqap,2021,-0.0082,-0.057,NSH
 team,Team goalkeeping per game,vzqoOgNqap,2022,-0.057,0.007,NSH
 team,Team goalkeeping per game,vzqoOgNqap,2023,0.007,-0.1614,NSH
 team,Team goalkeeping per game,vzqoOgNqap,2024,-0.1614,0.0319,NSH
+team,Team goalkeeping per game,vzqoOgNqap,2025,0.0319,0.4416,NSH
 team,Team goalkeeping per game,wvq9B9wQWn,2023,0.2032,0.1244,STL
 team,Team goalkeeping per game,wvq9B9wQWn,2024,0.1244,0.0099,STL
+team,Team goalkeeping per game,wvq9B9wQWn,2025,0.0099,-0.1083,STL
+team,Team goalkeeping per game,zeQZBOzQKw,2025,0.1546,-0.0434,SD
 team,Team goalkeeping per game,zeQZkL1MKw,2020,-0.1685,-0.1417,MIA
 team,Team goalkeeping per game,zeQZkL1MKw,2021,-0.1417,-0.1049,MIA
 team,Team goalkeeping per game,zeQZkL1MKw,2022,-0.1049,-0.0645,MIA
 team,Team goalkeeping per game,zeQZkL1MKw,2023,-0.0645,-0.0139,MIA
 team,Team goalkeeping per game,zeQZkL1MKw,2024,-0.0139,-0.1208,MIA
+team,Team goalkeeping per game,zeQZkL1MKw,2025,-0.1208,-0.1605,MIA

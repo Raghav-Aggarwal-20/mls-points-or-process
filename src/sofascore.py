@@ -31,6 +31,16 @@ def _n(x: float, dp: int = 2) -> str:
     return f"{x:.0f}" if float(x).is_integer() else f"{x:.{dp}f}"
 
 
+def _stale_note(s, t: dict) -> str:
+    """Flag when the hand-entered Sofascore figures cover fewer games than the ASA data."""
+    sofa_games = s("Nashville SC", "matches")
+    asa_games = float(t["team_xg_2026"].set_index("team_id").loc[NSH, "count_games"])
+    if sofa_games >= asa_games:
+        return ""
+    return (f" *Sofascore figures cover {sofa_games:.0f} games; ASA figures cover {asa_games:.0f}, "
+            "so side-by-side numbers are not like for like.*")
+
+
 def section(t: dict, keepers: pd.DataFrame) -> str:
     if not CSV.exists():
         return f"{START}\n_No `{CSV.name}` found: Sofascore context omitted._\n{END}"
@@ -57,7 +67,7 @@ def section(t: dict, keepers: pd.DataFrame) -> str:
         "## Second opinion: Sofascore",
         "",
         f"*Context from Sofascore's MLS 2026 pages, read manually on {captured} (`data/{CSV.name}`). "
-        "These figures do not enter any calculation.*",
+        "These figures do not enter any calculation.*" + _stale_note(s, t),
         "",
         f"- **Two models agree on Schwake.** ASA has him at +{sch.goals_prevented:.1f} goals prevented; "
         f"Sofascore at +{_n(s('Brian Schwake', 'goals_prevented'))}. Different models, same verdict: elite "

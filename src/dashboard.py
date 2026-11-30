@@ -7,18 +7,23 @@ charts are drawn in the browser from the embedded JSON so they can follow light/
 from __future__ import annotations
 
 import html
+import shutil
 import re
 import json
 
 import pandas as pd
 import plotly.offline
 
+from src.analysis import MEMO_DATE
 from src.fetch import DATA, ROOT
 
 OUT = ROOT / "output"
 DOCS = ROOT / "docs"
 SOFASCORE = DATA / "sofascore_manual.csv"
 REPO = "https://github.com/Raghav-Aggarwal-20/nashville-playoff-check"
+SITE = "https://raghav-aggarwal-20.github.io/nashville-playoff-check/"
+DESC = ("Nashville SC's 2026 MLS season decomposed into chance quality, finishing and goalkeeping, "
+        "and a test of whether points or xG predicts MLS playoff games since 2013.")
 
 
 def _pct(x: float) -> str:
@@ -44,6 +49,9 @@ def _load() -> dict:
         "players": pd.read_csv(OUT / "players_2026.csv"),
         "hist": pd.read_csv(OUT / "spotlight_player_history.csv"),
         "keepers": pd.read_csv(OUT / "keepers_2026.csv"),
+        "ptest": pd.read_csv(OUT / "playoff_test.csv"),
+        "venue": pd.read_csv(OUT / "playoff_by_venue.csv"),
+        "after": pd.read_csv(OUT / "nashville_after_memo.csv"),
         "sofa": pd.read_csv(SOFASCORE) if SOFASCORE.exists() else None,
     }
 
@@ -59,6 +67,33 @@ SHORT = {
     "Team opponent-shooting per game": "Team opponent shooting /game",
     "Team goalkeeping per game": "Team goalkeeping /game",
 }
+
+
+def _playoff_rows(d: dict) -> dict:
+    t = d["ptest"].set_index("predictor")
+    top = [("Home team", "Home team", "home"),
+           ("More regular-season points per game", "Team with more points per game", "points"),
+           ("Better regular-season xG difference per game", "Team with better xG difference", "xg")]
+    rows = [dict(label=lab, kind=kind, rate=t.loc[key, "win_rate"], lo=t.loc[key, "ci_low"],
+                 hi=t.loc[key, "ci_high"], n=int(t.loc[key, "games"])) for key, lab, kind in top]
+    rows += [dict(label=r.home_team.replace("Home team", "Home team,"), kind="venue", rate=r.home_win_rate,
+                  lo=r.ci_low, hi=r.ci_high, n=int(r.games)) for r in d["venue"].itertuples()]
+    return {c: [r[c] for r in rows] for c in rows[0]}
+
+
+def _after_table(d: dict) -> str:
+    a = d["after"]
+    body = "".join(
+        f"<tr><th>{r.date[5:]} · {html.escape(r.stage)}</th><td>{'vs' if r.venue == 'home' else '@'} "
+        f"{html.escape(r.opponent)}</td><td>{r.nsh_score}-{r.opp_score}</td><td>{r.nsh_xg:.2f}</td>"
+        f"<td>{r.opp_xg:.2f}</td></tr>" for r in a.itertuples())
+    tot = a.groupby("stage", sort=False)[["nsh_shot_goals", "opp_shot_goals", "nsh_xg", "opp_xg"]].sum()
+    lines = "".join(
+        f"<li><b>{html.escape(st)}:</b> {r.nsh_shot_goals:.0f} goals from {r.nsh_xg:.1f} xG; conceded "
+        f"{r.opp_shot_goals:.0f} from {r.opp_xg:.1f} xG (shot goals; own goals excluded).</li>"
+        for st, r in tot.iterrows())
+    return ("<table><thead><tr><th>Date</th><th>Opponent</th><th>Score</th><th>xG</th><th>Opp xG</th></tr>"
+            f"</thead><tbody>{body}</tbody></table><ul class='notes takeaways'>{lines}</ul>")
 
 
 def _payload(d: dict) -> dict:
@@ -87,6 +122,7 @@ def _payload(d: dict) -> dict:
                      "g_minus_xg", "prior_seasons", "prior_g_minus_xg"]},
         "history": {name: {c: g[c].tolist() for c in ["season_name", "goals", "xgoals", "g_minus_xg", "shots"]}
                     for name, g in d["hist"].groupby("player")},
+        "playoff": _playoff_rows(d),
         "keepers": {c: k[c].tolist() for c in
                     ["keeper", "team", "is_nashville", "minutes_played", "shots_faced", "goals_conceded",
                      "xgoals_gk_faced", "goals_prevented", "gp_p90"]},
@@ -119,8 +155,8 @@ def _kpis(d: dict) -> str:
          f"{k['xpoints']} expected points, {_ordinal(k['rank_xpoints'])}"),
         (f"{_signed(sch.goals_prevented)}", f"{k['keeper']['name']} goals prevented",
          f"{_ordinal(k['keeper']['rank'])} among MLS keepers"),
-        (f"{_pct(k['p_win_90_actual'])} → {_pct(k['p_win_90_projected'])}", "win in 90 minutes",
-         "actual 2026 rates vs regressed rates"),
+        (_pct(k["playoffs"]["home_win_rate"]), "of MLS playoff games won at home",
+         f"{k['playoffs']['games']} games, {k['playoffs']['seasons']}"),
     ]
     return "\n".join(
         f'<div class="kpi"><div class="kpi-v">{html.escape(v)}</div><div class="kpi-l">{html.escape(l)}</div>'
@@ -128,20 +164,29 @@ def _kpis(d: dict) -> str:
 
 
 def _answer(d: dict) -> str:
-    k, parts = d["key"], d["parts"]
+    k, parts, team, after = d["key"], d["parts"], d["team"], d["after"]
     g = parts.set_index(parts.component.str.split(":").str[0]).goals
-    xgd_rank = _ordinal(k["rank_xgd_pg"])
+    n = team[team.is_nashville].iloc[0]
+    po, pk = after[after.stage == "Playoffs"], k["playoffs"]
+    seasons = d["rtab"].seasons.iloc[0].replace("-", "–")
+    first = "finished first on points" if int(n.rank_points) == 1 else f"finished {_ordinal(int(n.rank_points))} on points"
+    scores = " and ".join(f"{r.nsh_score}-{r.opp_score}" for r in po.itertuples())
     return (
-        f"<p>About a quarter comes from chance quality, the part that tends to hold up. Nashville's <b>+{k['goal_difference']}</b> goal difference rests on a "
-        f"<b>{_signed(g['xG difference (chance creation - chance conceded)'])}</b> xG difference. The other "
-        f"<b>{_signed(k['conversion_goals'])}</b> came from finishing ({_signed(g['Finishing'])}), opponents "
-        f"missing or misplacing shots ({_signed(g['Opponent shooting'])}) and goalkeeping "
-        f"({_signed(g['Goalkeeping'])}, of which {k['keeper']['name'].split()[-1]} "
-        f"{_signed(k['keeper']['goals_prevented'])}).</p>"
-        f"<p>Across MLS 2013–2025, finishing above xG has not carried into the next season "
-        f"(r = {k['r_player_finishing']:.2f}) and shot-stopping only weakly (r = {k['r_keeper_gp90']:.2f}). "
-        f"On chance quality Nashville are a good team, {xgd_rank} in xG difference per game, rather than the "
-        f"dominant one the table shows.</p>")
+        f"<p>Nashville {first} with <b>{k['points']}</b> from <b>{k['xpoints']}</b> expected points. Only "
+        f"<b>{_pct(1 - k['conversion_share'])}</b> of their <b>+{k['goal_difference']}</b> goal difference came "
+        f"from chance quality ({_signed(g['xG difference (chance creation - chance conceded)'])} xG difference); "
+        f"the rest came from finishing ({_signed(g['Finishing'])}), opponents missing or misplacing shots "
+        f"({_signed(g['Opponent shooting'])}) and goalkeeping ({_signed(g['Goalkeeping'])}, of which "
+        f"{k['keeper']['name'].split()[-1]} {_signed(k['keeper']['goals_prevented'])}). Across MLS {seasons}, "
+        f"finishing above xG has not carried into the next season (r = {k['r_player_finishing']:.2f}) and "
+        f"shot-stopping only weakly (r = {k['r_keeper_gp90']:.2f}).</p>"
+        f"<p>In <b>{pk['games']}</b> MLS playoff games since {pk['seasons'][:4]}, the home team won "
+        f"<b>{_pct(pk['home_win_rate'])}</b>. The team with more regular-season points won {_pct(pk['points_win_rate'])} "
+        f"and the team with the better xG difference {_pct(pk['xg_win_rate'])}, but the points edge is mostly "
+        "venue: the better-placed team hosts. Once you know who is at home, neither measure adds much.</p>"
+        f"<p>Then the playoffs: Nashville out-created {po.opponent_name.iloc[0]} "
+        f"<b>{po.nsh_xg.sum():.1f}</b> to <b>{po.opp_xg.sum():.1f}</b> in xG across {len(po)} games and lost "
+        f"{scores}.</p>")
 
 
 def _projection_table(d: dict) -> str:
@@ -172,6 +217,11 @@ def _playoff_takeaways(d: dict) -> str:
         "<b>Single games are short samples.</b> Variance can still help, but planning should not assume it.",
     ]
     return "<ul class='notes takeaways'>" + "".join(f"<li>{x}</li>" for x in lines) + "</ul>"
+
+
+def _sofa_games_note(v, k: dict) -> str:
+    g = float(v["Nashville SC", "matches"])
+    return f", after {g:.0f} games (ASA figures cover {k['games']})" if g < k["games"] else ""
 
 
 def _sofascore(d: dict) -> str:
@@ -230,7 +280,8 @@ def _sofascore(d: dict) -> str:
     return (f"<table class='cmp'><thead><tr><th></th><th>ASA</th><th>Sofascore</th></tr></thead>"
             f"<tbody>{cmp_rows}</tbody></table><ul class='notes takeaways'>{tk}</ul>"
             f"<div class='minis'>{ext}</div>"
-            f"<p class='muted'>Hand-entered from Sofascore on {html.escape(str(s.captured.max()))}. Context only: "
+            f"<p class='muted'>Hand-entered from Sofascore on {html.escape(str(s.captured.max()))}"
+            f"{_sofa_games_note(v, k)}. Context only: "
             "none of these figures enters any calculation. Goals conceded differ because Sofascore counts the "
             "own goal and ASA's xG tables count shot goals only.</p>")
 
@@ -417,7 +468,21 @@ function keepers(){
       yaxis:Object.assign(base().yaxis,{tickfont:{size:10.5,color:css('--ink2')}})}),CFG);
 }
 
-function drawAll(){waterfall();league();persistence();players();history();keepers();}
+function playoff(){
+  const P=D.playoff, n=P.label.length, y=P.label.slice().reverse();
+  const col=P.kind.map(k=>k==='points'?css('--orange'):k==='xg'?css('--blue'):css('--ink2')).reverse();
+  const r=P.rate.slice().reverse(), lo=P.lo.slice().reverse(), hi=P.hi.slice().reverse(), nn=P.n.slice().reverse();
+  Plotly.react('c-playoff',[{x:r,y:y,mode:'markers',marker:{size:12,color:col},
+    error_x:{type:'data',symmetric:false,array:hi.map((h,i)=>h-r[i]),arrayminus:lo.map((l,i)=>r[i]-l),
+             color:css('--ink2'),thickness:1.5,width:0},
+    customdata:y.map((_,i)=>[Math.round(lo[i]*100),Math.round(hi[i]*100),nn[i]]),
+    hovertemplate:'<b>%{y}</b><br>won %{x:.0%} of games (95% interval %{customdata[0]}–%{customdata[1]}%)<br>%{customdata[2]} games<extra></extra>'}],
+    base({xaxis:Object.assign(base().xaxis,{title:{text:'Share of playoff games won'},tickformat:'.0%',range:[.3,1]}),
+          yaxis:Object.assign(base().yaxis,{tickfont:{color:css('--ink2'),size:12}}),
+          shapes:[{type:'line',x0:.5,x1:.5,yref:'paper',y0:0,y1:1,line:{color:css('--axis'),width:1}},
+                  {type:'line',xref:'paper',x0:0,x1:1,y0:3.5,y1:3.5,line:{color:css('--grid'),width:1}}]}),CFG);
+}
+function drawAll(){waterfall();league();persistence();players();history();keepers();playoff();}
 document.querySelectorAll('.seg').forEach(seg=>seg.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
   seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -435,15 +500,20 @@ def build() -> None:
     plotly_js = plotly.offline.get_plotlyjs()
     page = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nashville Playoff Check</title>
-<meta name="description" content="How much of Nashville SC's 2026 MLS season is repeatable chance quality, and how much is finishing and goalkeeping that may cool off.">
+<title>Points or Process</title>
+<meta name="description" content="{DESC}">
+<meta property="og:title" content="Points or process? Nashville SC 2026 and the MLS playoffs">
+<meta property="og:description" content="{DESC}">
+<meta property="og:image" content="{SITE}preview.png">
+<meta property="og:url" content="{SITE}">
+<meta name="twitter:card" content="summary_large_image">
 <style>{CSS}</style>
 <script>{plotly_js}</script>
 </head><body><div class="wrap">
 <header>
-<h1>Nashville playoff check: how much of 2026 will travel?</h1>
-<p class="sub">MLS 2026 regular season, data through {k['as_of']} ({k['games']} of 34 games). Source: American Soccer Analysis.</p>
-<p class="q">The question: how much of Nashville's results come from chance creation and prevention that will hold up in the playoffs, and how much from finishing and goalkeeping that may cool off?</p>
+<h1>Points or process? Nashville SC 2026 and the MLS playoffs</h1>
+<p class="sub">MLS 2026: full regular season ({k['games']} games) and playoff games through {d['after'].date.max()}. Source: American Soccer Analysis.</p>
+<p class="q">The question: how much of a record-setting regular season comes from chance quality, and in the MLS playoffs, is the regular-season table or the underlying xG the better guide?</p>
 <div class="answer">{_answer(d)}</div>
 </header>
 <section class="kpis">{_kpis(d)}</section>
@@ -454,7 +524,7 @@ def build() -> None:
 
 <div class="grid2">
 <div class="card"><h2>Does it repeat?</h2>
-<p class="lede">Correlation between one season and the next, MLS 2013–2025, with 95% confidence intervals. Blue rows are controls that measure chance quality.</p>
+<p class="lede">Correlation between one season and the next, MLS {d['rtab'].seasons.iloc[0].replace('-', '–')}, with 95% confidence intervals. Blue rows are controls that measure chance quality.</p>
 <div class="seg" data-key="persist" role="group" aria-label="Persistence view"><button data-val="r" aria-pressed="true">All metrics</button><button data-val="sens" aria-pressed="false">Sensitivity to filters</button></div>
 <div id="c-persist" class="chart"></div></div>
 <div class="card"><h2>League context</h2>
@@ -476,21 +546,30 @@ def build() -> None:
 <div class="seg" data-key="keep" role="group" aria-label="Keeper measure"><button data-val="total" aria-pressed="true">Season total</button><button data-val="p90" aria-pressed="false">Per 90 minutes</button></div>
 <div id="c-keepers" class="chart" style="height:auto"></div></div>
 
+<div class="card"><h2>Points or xG: who wins MLS playoff games?</h2>
+<p class="lede">Top: how often each team wins. Bottom: the home team's win rate, split by which regular-season measure it led on. MLS playoff games {k['playoffs']['seasons']} with a winner (shootouts count).</p>
+<div id="c-playoff" class="chart" style="height:400px"></div>
+<p class="muted">The team with more points usually hosts, so its edge is mostly home advantage. Games in the same series are not independent, so intervals are slightly too narrow.</p></div>
+
 <div class="grid2">
-<div class="card"><h2>What this means for a playoff game</h2>
-<p class="lede">Per-game rates and the chance of winning a 90-minute game against an average opponent (independent Poisson).</p>
+<div class="card"><h2>What the regular season implied</h2>
+<p class="lede">Full-season per-game rates and the chance of winning a 90-minute game against an average opponent (independent Poisson).</p>
 {_projection_table(d)}
 <p class="muted">Projected keeps each conversion term only in proportion to its year-to-year r. Excludes home advantage and extra time.</p></div>
+<div class="card"><h2>What happened next</h2>
+<p class="lede">Nashville's games after the original pre-playoff memo ({MEMO_DATE}): score and xG.</p>
+{_after_table(d)}</div>
+</div>
+
 <div class="card ctx"><h2>Second opinion: Sofascore <span class="tag">CONTEXT ONLY</span></h2>
 <p class="lede">A second data provider, to check the main figures.</p>
 {_sofascore(d)}</div>
-</div>
 
 <div class="card"><h2>Method and caveats</h2><ul class="notes">
-<li><b>Decomposition:</b> goal difference = xG difference + finishing (goals − xG) + opponent shooting (opponent xG − keeper xG faced) + goalkeeping (keeper xG faced − goals conceded). Own goals are excluded by ASA (1 for, 1 against).</li>
-<li><b>Persistence:</b> season N vs N+1, MLS 2013–2025. Players 900+ minutes and 20+ shots in both seasons; keepers 1,500+ minutes. Year-to-year r includes roster turnover.</li>
+<li><b>Decomposition:</b> goal difference = xG difference + finishing (goals − xG) + opponent shooting (opponent xG − keeper xG faced) + goalkeeping (keeper xG faced − goals conceded). Own goals are excluded by ASA.</li>
+<li><b>Persistence:</b> season N vs N+1, MLS {d['rtab'].seasons.iloc[0].replace('-', '–')}. Players 900+ minutes and 20+ shots in both seasons; keepers 1,500+ minutes. Year-to-year r includes roster turnover.</li>
 <li><b>Opponent shooting</b> includes blocked shots, so part of it may be Nashville defending.</li>
-<li>The season is {k['games']} of 34 games complete; figures will move slightly after Decision Day.</li>
+<li><b>Playoff test:</b> regular-season points and xG difference per game for both teams in every MLS playoff game since {k['playoffs']['seasons'][:4]}; the July–August 2020 MLS is Back tournament is excluded; two-legged first legs that ended level have no winner and are dropped.</li>
 </ul></div>
 
 <footer>Analysis by Raghav Aggarwal · <a href="https://github.com/Raghav-Aggarwal-20">GitHub</a> ·
@@ -502,6 +581,7 @@ def build() -> None:
     DOCS.mkdir(exist_ok=True)
     (DOCS / "index.html").write_text(page)
     (DOCS / ".nojekyll").write_text("")
+    shutil.copyfile(OUT / "04_playoff_predictors.png", DOCS / "preview.png")  # link-preview image
 
 
 if __name__ == "__main__":

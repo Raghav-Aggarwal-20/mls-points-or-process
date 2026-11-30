@@ -1,8 +1,8 @@
 level,metric,n_pairs,r,ci_low,ci_high,seasons
-player,Player xG per 90 (control),1045,0.799,0.776,0.82,2013-2025
-player,Player finishing (goals - xG),1045,0.035,-0.025,0.096,2013-2025
-keeper,Keeper goals prevented per 90,179,0.231,0.087,0.365,2013-2025
-team,Team xG difference per game (control),285,0.401,0.299,0.494,2013-2025
-team,Team finishing per game,285,0.04,-0.076,0.156,2013-2025
-team,Team opponent-shooting per game,285,0.079,-0.037,0.193,2013-2025
-team,Team goalkeeping per game,285,0.177,0.062,0.287,2013-2025
+player,Player xG per 90 (control),1158,0.798,0.776,0.818,2013-2026
+player,Player finishing (goals - xG),1158,0.048,-0.009,0.106,2013-2026
+keeper,Keeper goals prevented per 90,195,0.195,0.056,0.326,2013-2026
+team,Team xG difference per game (control),315,0.43,0.336,0.516,2013-2026
+team,Team finishing per game,315,0.105,-0.006,0.213,2013-2026
+team,Team opponent-shooting per game,315,0.09,-0.021,0.198,2013-2026
+team,Team goalkeeping per game,315,0.176,0.067,0.281,2013-2026

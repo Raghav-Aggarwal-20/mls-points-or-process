@@ -23,7 +23,8 @@ def main(refresh: bool = False):
     OUT.mkdir(exist_ok=True)
     print("1/5 fetch")
     t = fetch(refresh=refresh)
-    as_of = pd.to_datetime(t["games_2026"].date_time_utc.str.replace(" UTC", "")).max().strftime("%Y-%m-%d")
+    rs = t["games_2026"][~t["games_2026"].knockout_game.astype(bool)]
+    as_of = pd.to_datetime(rs.date_time_utc.str.replace(" UTC", "")).max().strftime("%Y-%m-%d")
 
     print("2/5 sanity checks")
     check_notes = run_checks(t, verbose=False)
@@ -36,6 +37,10 @@ def main(refresh: bool = False):
     players = analysis.player_table(t)
     keepers = analysis.keeper_table(t)
     hist = analysis.player_history(t, players[players.player.isin(SPOTLIGHT)].player_id.tolist())
+    pgames = analysis.playoff_games(t)
+    ptest = analysis.playoff_test(pgames)
+    venue = analysis.playoff_by_venue(pgames)
+    after = analysis.what_happened(t)
 
     print("4/5 CSVs")
     _, names = analysis._names(t)
@@ -49,6 +54,10 @@ def main(refresh: bool = False):
     rtab.to_csv(OUT / "persistence_summary.csv", index=False)
     sens.to_csv(OUT / "persistence_sensitivity.csv", index=False)
     proj.to_csv(OUT / "projection.csv", index=False)
+    pgames.to_csv(OUT / "playoff_games.csv", index=False)
+    ptest.round(3).to_csv(OUT / "playoff_test.csv", index=False)
+    venue.round(3).to_csv(OUT / "playoff_by_venue.csv", index=False)
+    after.to_csv(OUT / "nashville_after_memo.csv", index=False)
 
     print("5/5 charts + summary")
     n = team[team.is_nashville].iloc[0]
@@ -62,8 +71,20 @@ def main(refresh: bool = False):
     }
     charts.persistence_panels(pairs, rtab, marks, OUT / "02_does_it_repeat.png")
     charts.league_context(team, OUT / "03_league_context.png", as_of)
+    charts.playoff_predictors(ptest, venue, OUT / "04_playoff_predictors.png")
 
     key = _key_numbers(n, parts, rtab, proj, sp, sk, as_of)
+    pt = ptest.set_index("predictor")
+    by_stage = after.groupby("stage")[["nsh_shot_goals", "opp_shot_goals", "nsh_xg", "opp_xg",
+                                       "nsh_score", "opp_score"]].sum().round(2)
+    key["playoffs"] = {
+        "games": int(len(pgames)), "seasons": f"{pgames.season_name.min()}-{pgames.season_name.max()}",
+        "home_win_rate": round(float(pt.loc["Home team", "win_rate"]), 3),
+        "points_win_rate": round(float(pt.loc["More regular-season points per game", "win_rate"]), 3),
+        "xg_win_rate": round(float(pt.loc["Better regular-season xG difference per game", "win_rate"]), 3),
+        "disagree_games": int(pt.loc["Points leader, when points and xG disagree", "games"]),
+        "after_memo": {stage: {k: float(v) for k, v in row.items()} for stage, row in by_stage.iterrows()},
+    }
     (OUT / "key_numbers.json").write_text(json.dumps(key, indent=2))
     (OUT / "summary.md").write_text(_summary(key, check_notes, rtab, proj))
     sofascore.write_into_readme(sofascore.section(t, keepers))

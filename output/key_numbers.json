@@ -1,56 +1,82 @@
 {
-  "as_of": "2026-10-21",
-  "games": 30,
-  "points": 67,
-  "xpoints": 46.6,
-  "rank_xpoints": 8,
-  "goal_difference": 41,
-  "xg_difference": 10.0,
-  "conversion_goals": 31.0,
-  "conversion_share": 0.757,
+  "as_of": "2026-11-08",
+  "games": 34,
+  "points": 77,
+  "xpoints": 54.3,
+  "rank_xpoints": 7,
+  "goal_difference": 44,
+  "xg_difference": 12.8,
+  "conversion_goals": 31.2,
+  "conversion_share": 0.71,
   "components": {
-    "xG difference (chance creation - chance conceded)": 10.0,
-    "Finishing: goals scored above xG": 11.2,
-    "Opponent shooting: opp. xG that never became on-target danger": 7.7,
-    "Goalkeeping: goals prevented on shots on target": 12.1
+    "xG difference (chance creation - chance conceded)": 12.8,
+    "Finishing: goals scored above xG": 8.0,
+    "Opponent shooting: opp. xG that never became on-target danger": 8.2,
+    "Goalkeeping: goals prevented on shots on target": 15.0
   },
   "rank_goals_against": 1,
-  "rank_xgoals_against": 4,
-  "rank_xgd_pg": 5,
+  "rank_xgoals_against": 3,
+  "rank_xgd_pg": 6,
   "r_player_xg90": 0.8,
-  "r_player_finishing": 0.04,
-  "r_keeper_gp90": 0.23,
-  "r_team_finishing": 0.04,
-  "r_team_opp_shooting": 0.08,
-  "gd_pg_actual": 1.37,
-  "gd_pg_projected": 0.46,
-  "p_win_90_actual": 0.69,
-  "p_win_90_projected": 0.48,
+  "r_player_finishing": 0.05,
+  "r_keeper_gp90": 0.2,
+  "r_team_finishing": 0.1,
+  "r_team_opp_shooting": 0.09,
+  "gd_pg_actual": 1.29,
+  "gd_pg_projected": 0.51,
+  "p_win_90_actual": 0.68,
+  "p_win_90_projected": 0.49,
   "players": {
     "Sam Surridge": {
-      "goals": 17.0,
-      "xgoals": 15.71,
+      "goals": 21.0,
+      "xgoals": 20.08,
       "pen_goals": 3.0,
-      "np_goals": 14.0,
-      "np_xg": 13.36,
-      "g_minus_xg": 1.29,
+      "np_goals": 18.0,
+      "np_xg": 17.73,
+      "g_minus_xg": 0.92,
       "prior_g_minus_xg": -0.97
     },
     "Hany Mukhtar": {
-      "goals": 16.0,
-      "xgoals": 12.65,
+      "goals": 17.0,
+      "xgoals": 14.98,
       "pen_goals": 0.0,
-      "np_goals": 16.0,
-      "np_xg": 12.65,
-      "g_minus_xg": 3.35,
+      "np_goals": 17.0,
+      "np_xg": 14.98,
+      "g_minus_xg": 2.02,
       "prior_g_minus_xg": 3.66
     }
   },
   "keeper": {
     "name": "Brian Schwake",
-    "goals_conceded": 22,
-    "xg_faced": 32.9,
-    "goals_prevented": 10.9,
+    "goals_conceded": 24,
+    "xg_faced": 37.8,
+    "goals_prevented": 13.8,
     "rank": 2
+  },
+  "playoffs": {
+    "games": 246,
+    "seasons": "2013-2026",
+    "home_win_rate": 0.695,
+    "points_win_rate": 0.596,
+    "xg_win_rate": 0.541,
+    "disagree_games": 91,
+    "after_memo": {
+      "Playoffs": {
+        "nsh_shot_goals": 0.0,
+        "opp_shot_goals": 1.0,
+        "nsh_xg": 3.26,
+        "opp_xg": 1.25,
+        "nsh_score": 0.0,
+        "opp_score": 2.0
+      },
+      "Regular season": {
+        "nsh_shot_goals": 5.0,
+        "opp_shot_goals": 2.0,
+        "nsh_xg": 8.28,
+        "opp_xg": 5.46,
+        "nsh_score": 7.0,
+        "opp_score": 2.0
+      }
+    }
   }
 }

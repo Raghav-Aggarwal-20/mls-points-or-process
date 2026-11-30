@@ -1,0 +1,8 @@
+predictor,games,correct,win_rate,ci_low,ci_high
+Home team,246,171,0.695,0.635,0.749
+More regular-season points per game,228,136,0.596,0.532,0.658
+Better regular-season xG difference per game,246,133,0.541,0.478,0.602
+"Points leader, when points and xG disagree",91,54,0.593,0.491,0.689
+"xG leader, when points and xG disagree",91,37,0.407,0.311,0.509
+More points per game (no shootouts),195,119,0.61,0.54,0.676
+Better xG difference per game (no shootouts),209,113,0.541,0.473,0.607

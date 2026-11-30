@@ -76,6 +76,10 @@ PULLS = {
     "team_xg_2026_pens": lambda asa: asa.get_team_xgoals(**_base(season_name=SEASON, shot_pattern="Penalty")),
     "player_xg_2026_pens": lambda asa: asa.get_player_xgoals(
         **_base(season_name=SEASON, shot_pattern="Penalty", team_ids=NSH)),
+    # every MLS game since 2013, incl. playoffs (knockout_game), for the points-vs-xG playoff test
+    "games_all": lambda asa: asa.get_games(leagues=LEAGUE, season_name=HISTORY),
+    # game-level xG for Nashville's 2026 games, for the "what happened next" check
+    "nsh_game_xg_2026": lambda asa: asa.get_game_xgoals(leagues=LEAGUE, season_name=SEASON, team_ids=NSH),
     "team_xg_hist": lambda asa: asa.get_team_xgoals(**_base(season_name=HISTORY, split_by_seasons=True)),
     "player_xg_hist": lambda asa: asa.get_player_xgoals(**_base(season_name=HISTORY, split_by_seasons=True)),
     "keeper_xg_hist": lambda asa: asa.get_goalkeeper_xgoals(**_base(season_name=HISTORY, split_by_seasons=True)),
