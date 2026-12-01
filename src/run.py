@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 from pathlib import Path
 
 import pandas as pd
@@ -40,6 +41,9 @@ def main(refresh: bool = False):
     pgames = analysis.playoff_games(t)
     ptest = analysis.playoff_test(pgames)
     venue = analysis.playoff_by_venue(pgames)
+    model, model_fit = analysis.playoff_model(pgames)
+    era_fit = {name: analysis.playoff_model(pgames[mask])[1] for name, mask in
+               [("2013-2022", pgames.season_name.astype(int) <= 2022), ("2023-2026", pgames.season_name.astype(int) >= 2023)]}
     after = analysis.what_happened(t)
 
     print("4/5 CSVs")
@@ -59,6 +63,7 @@ def main(refresh: bool = False):
             "home_xgd_pg", "away_xgd_pg"]].round(4).to_csv(OUT / "playoff_games.csv", index=False)
     ptest.round(3).to_csv(OUT / "playoff_test.csv", index=False)
     venue.round(3).to_csv(OUT / "playoff_by_venue.csv", index=False)
+    model.round(4).to_csv(OUT / "playoff_model.csv", index=False)
     after.to_csv(OUT / "nashville_after_memo.csv", index=False)
 
     print("5/5 charts + summary")
@@ -85,6 +90,11 @@ def main(refresh: bool = False):
         "points_win_rate": round(float(pt.loc["More regular-season points per game", "win_rate"]), 3),
         "xg_win_rate": round(float(pt.loc["Better regular-season xG difference per game", "win_rate"]), 3),
         "disagree_games": int(pt.loc["Points leader, when points and xG disagree", "games"]),
+        "model": {**{k: round(v, 4) for k, v in model_fit.items()},
+                  "xg_coef_p": round(float(model.p_value[2]), 4), "points_coef_p": round(float(model.p_value[1]), 4),
+                  "home_win_prob_xg_gap_0_5": round(_p_home(model.coef, 0, 0.5), 4),
+                  "home_win_prob_points_gap_0_5": round(_p_home(model.coef, 0.5, 0), 4),
+                  "by_era": {e: {k: round(v, 4) for k, v in f.items()} for e, f in era_fit.items()}},
         "after_memo": {stage: {k: float(v) for k, v in row.items()} for stage, row in by_stage.iterrows()},
     }
     (OUT / "key_numbers.json").write_text(json.dumps(key, indent=2))
@@ -92,6 +102,10 @@ def main(refresh: bool = False):
     sofascore.write_into_readme(sofascore.section(t, keepers))
     dashboard.build()
     print("\n" + (OUT / "summary.md").read_text())
+
+
+def _p_home(coef, ppg_gap: float, xgd_gap: float) -> float:
+    return float(1 / (1 + math.exp(-(coef[0] + coef[1] * ppg_gap + coef[2] * xgd_gap))))
 
 
 def _key_numbers(n, parts, rtab, proj, sp, sk, as_of) -> dict:

@@ -4,10 +4,10 @@
 
 **The answer:**
 - **The season.** Nashville took 77 points from 54.3 expected points, the biggest gap in MLS. Only 29% of their +44 goal difference came from chance quality (+12.8 xG difference). The rest came from finishing (+8.0), opponents missing or misplacing shots (+8.2) and goalkeeping (+15.0, of which Brian Schwake +13.8). Across MLS 2013-2026, finishing above xG has not carried into the next season (r = 0.05), and shot-stopping only weakly (r = 0.20).
-- **The playoffs.** In 246 MLS playoff games since 2013, the home team won 70%. The team with more regular-season points won 60% and the team with the better xG difference 54%, but the points edge is mostly venue, because the better-placed team hosts. Once you know who is at home, neither measure adds much.
+- **The playoffs.** In 246 MLS playoff games since 2013, the home team won 70%. The team with more regular-season points won 60% and the team with the better xG difference 54%, but the points edge is mostly venue, because the better-placed team hosts. A logistic model with venue and both gaps shows the order that matters: venue first, then xG. A home xG-difference edge of 0.5 per game lifts the home win rate from 70% to 80% (p = 0.003); once xG is in the model, the points gap adds nothing (p = 0.38).
 - **The series.** Nashville out-created FC Cincinnati 3.3 to 1.2 in xG across two games and lost both 0-1.
 
-**Interactive dashboard:** [raghav-aggarwal-20.github.io/nashville-playoff-check](https://raghav-aggarwal-20.github.io/nashville-playoff-check/)
+**Interactive dashboard:** [raghav-aggarwal-20.github.io/mls-points-or-process](https://raghav-aggarwal-20.github.io/mls-points-or-process/)
 
 *Full 2026 regular season (34 games) and playoff games through 2026-11-28. Source: American Soccer Analysis.*
 
@@ -87,7 +87,15 @@ Points look like the better guide until venue is held fixed. Higher seeds host, 
 | Better on xG only | 23 | 78% |
 | Worse on both | 37 | 65% |
 
-Home teams win about seven in ten whichever measure they lead on. With samples this size, neither points nor xG difference adds a clear signal on top of venue.
+Home teams win about seven in ten whichever measure they lead on. The table only uses the direction of each gap, so a logistic model uses their size, with venue as the intercept:
+
+| P(home team wins), 246 games | Coefficient (log-odds) | 95% CI | p |
+|---|---|---|---|
+| Home advantage, teams level on both | 0.84 (home wins 70%) | 0.54 to 1.13 | <0.001 |
+| Points per game gap | -0.46 | -1.47 to 0.56 | 0.38 |
+| xG difference per game gap | 1.13 (odds x3.1 per 1.0) | 0.39 to 1.88 | 0.003 |
+
+Together the two gaps add to venue alone (likelihood-ratio p = 0.008). A home edge of 0.5 xG difference per game takes the home win rate from 70% to 80%; the same edge in points per game does nothing once xG is known (65%, inside the noise). The signal comes mainly from the best-of-three era: for 2023-2026 the gaps add to venue with p = 0.009, for 2013-2022 with p = 0.20. The two gaps correlate at 0.38.
 
 ## Part 3: what happened next
 
@@ -104,7 +112,7 @@ Shot goals only, so Cincinnati's Game 1 winner, a 6th-minute Nashville own goal,
 
 1. **Decomposition.** Goal difference = xG difference + finishing + opponent shooting + goalkeeping, an exact identity built from two xG measures. ASA's pre-shot xG values every shot by location and situation; its keeper xG faced values only shots on target, by placement. Opponent xG minus keeper xG faced is chance quality opponents lost to misses, blocks and poor placement. Keeper xG faced minus goals conceded is the keepers' contribution.
 2. **Persistence.** Each measure is correlated between consecutive regular seasons, 2013 to 2026. Players: 900+ minutes and 20+ shots in both seasons. Keepers: 1,500+ minutes. 95% intervals use the Fisher z-transform.
-3. **Playoff test.** For every MLS playoff game since 2013, both teams' regular-season points and xG difference per game. A game's winner is the team that won in play, or the shootout. The July-August 2020 MLS is Back tournament is excluded, and two-legged first legs that ended level have no winner. Intervals are Wilson 95% intervals.
+3. **Playoff test.** For every MLS playoff game since 2013, both teams' regular-season points and xG difference per game. A game's winner is the team that won in play, or the shootout. The July-August 2020 MLS is Back tournament is excluded, and two-legged first legs that ended level have no winner. Intervals are Wilson 95% intervals. The model is a logistic regression of a home win on an intercept, the points-per-game gap and the xG-difference-per-game gap (Newton-Raphson, with a self-check that the venue-only model reproduces the raw home win rate).
 4. **Projection.** Each conversion term is multiplied by its r and added back to xG; win, draw and loss probabilities use independent Poisson goals against an average opponent. Full-season figures are in the dashboard.
 
 ## Data and checks
@@ -117,7 +125,7 @@ Shot goals only, so Cincinnati's Game 1 winner, a 6th-minute Nashville own goal,
 ## Caveats
 
 - **Correlated games.** Games in the same playoff series are not independent, so the playoff intervals are slightly too narrow.
-- **Small sample.** The "better on xG only" group has 23 games.
+- **Small sample.** The "better on xG only" group has 23 games, and the 2013-2022 model alone is not significant.
 - **Blocked shots.** Opponent shooting includes blocked shots, so part of the +8.2 may be Nashville defending rather than opponent error.
 - **Roster turnover.** Year-to-year r includes roster turnover and may understate persistence for a settled squad.
 - **Model differences.** Different providers' xG models differ; see the Sofascore section.

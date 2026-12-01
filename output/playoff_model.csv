@@ -1,0 +1,4 @@
+term,coef,se,ci_low,ci_high,odds_ratio,p_value
+Home advantage (intercept),0.8357,0.1501,0.5414,1.13,2.3064,0.0
+Points per game gap (home - away),-0.455,0.5182,-1.4706,0.5606,0.6345,0.3799
+xG difference per game gap (home - away),1.1336,0.3784,0.3919,1.8752,3.1067,0.0027

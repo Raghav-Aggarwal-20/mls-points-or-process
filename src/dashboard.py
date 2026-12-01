@@ -20,8 +20,8 @@ from src.fetch import DATA, ROOT
 OUT = ROOT / "output"
 DOCS = ROOT / "docs"
 SOFASCORE = DATA / "sofascore_manual.csv"
-REPO = "https://github.com/Raghav-Aggarwal-20/nashville-playoff-check"
-SITE = "https://raghav-aggarwal-20.github.io/nashville-playoff-check/"
+REPO = "https://github.com/Raghav-Aggarwal-20/mls-points-or-process"
+SITE = "https://raghav-aggarwal-20.github.io/mls-points-or-process/"
 DESC = ("Nashville SC's 2026 MLS season decomposed into chance quality, finishing and goalkeeping, "
         "and a test of whether points or xG predicts MLS playoff games since 2013.")
 
@@ -183,7 +183,11 @@ def _answer(d: dict) -> str:
         f"<p>In <b>{pk['games']}</b> MLS playoff games since {pk['seasons'][:4]}, the home team won "
         f"<b>{_pct(pk['home_win_rate'])}</b>. The team with more regular-season points won {_pct(pk['points_win_rate'])} "
         f"and the team with the better xG difference {_pct(pk['xg_win_rate'])}, but the points edge is mostly "
-        "venue: the better-placed team hosts. Once you know who is at home, neither measure adds much.</p>"
+        "venue: the better-placed team hosts. A logistic model with venue and both gaps puts venue first and xG "
+        f"second: a home edge of 0.5 xG difference per game lifts the home win rate from "
+        f"{_pct(pk['model']['home_win_prob_level'])} to {_pct(pk['model']['home_win_prob_xg_gap_0_5'])} "
+        f"(p = {pk['model']['xg_coef_p']:.3f}), and once xG is known the points gap adds nothing "
+        f"(p = {pk['model']['points_coef_p']:.2f}).</p>"
         f"<p>Then the playoffs: Nashville out-created {po.opponent_name.iloc[0]} "
         f"<b>{po.nsh_xg.sum():.1f}</b> to <b>{po.opp_xg.sum():.1f}</b> in xG across {len(po)} games and lost "
         f"{scores}.</p>")

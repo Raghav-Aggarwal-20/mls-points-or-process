@@ -60,6 +60,33 @@
     "points_win_rate": 0.596,
     "xg_win_rate": 0.541,
     "disagree_games": 91,
+    "model": {
+      "games": 246,
+      "home_win_prob_level": 0.6976,
+      "lr_stat": 9.6217,
+      "lr_p": 0.0081,
+      "gap_correlation": 0.3752,
+      "xg_coef_p": 0.0027,
+      "points_coef_p": 0.3799,
+      "home_win_prob_xg_gap_0_5": 0.8026,
+      "home_win_prob_points_gap_0_5": 0.6475,
+      "by_era": {
+        "2013-2022": {
+          "games": 141,
+          "home_win_prob_level": 0.7239,
+          "lr_stat": 3.1837,
+          "lr_p": 0.2036,
+          "gap_correlation": 0.4364
+        },
+        "2023-2026": {
+          "games": 105,
+          "home_win_prob_level": 0.6982,
+          "lr_stat": 9.5175,
+          "lr_p": 0.0086,
+          "gap_correlation": 0.3246
+        }
+      }
+    },
     "after_memo": {
       "Playoffs": {
         "nsh_shot_goals": 0.0,

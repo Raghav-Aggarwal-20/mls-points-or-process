@@ -328,3 +328,43 @@ def playoff_by_venue(games: pd.DataFrame) -> pd.DataFrame:
         rows.append(dict(home_team=label, games=len(d), home_wins=int(d.home_won.sum()),
                          home_win_rate=d.home_won.mean(), ci_low=lo, ci_high=hi))
     return pd.DataFrame(rows)
+
+
+def _logit(X: np.ndarray, y: np.ndarray, iters: int = 50) -> tuple[np.ndarray, np.ndarray, float]:
+    """Logistic regression by Newton-Raphson: coefficients, standard errors, log-likelihood."""
+    b = np.zeros(X.shape[1])
+    for _ in range(iters):
+        p = 1 / (1 + np.exp(-X @ b))
+        H = X.T @ (X * (p * (1 - p))[:, None])
+        step = np.linalg.solve(H, X.T @ (y - p))
+        b += step
+        if np.abs(step).max() < 1e-10:
+            break
+    p = 1 / (1 + np.exp(-X @ b))
+    se = np.sqrt(np.diag(np.linalg.inv(X.T @ (X * (p * (1 - p))[:, None]))))
+    ll = float(np.sum(y * np.log(p) + (1 - y) * np.log(1 - p)))
+    return b, se, ll
+
+
+def playoff_model(games: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
+    """P(home team wins) ~ home advantage + points-per-game gap + xG-difference-per-game gap.
+
+    The intercept is the home edge when the two teams were level on both measures. A likelihood-ratio
+    test asks whether the two gaps together add anything to venue alone.
+    """
+    y = games.home_won.astype(float).to_numpy()
+    gaps = np.column_stack([games.home_ppg - games.away_ppg, games.home_xgd_pg - games.away_xgd_pg])
+    X = np.column_stack([np.ones(len(y)), gaps])
+    b, se, ll = _logit(X, y)
+    b0, _, ll0 = _logit(X[:, :1], y)
+    assert abs(1 / (1 + math.exp(-b0[0])) - y.mean()) < 1e-9  # home-only model must reproduce the raw rate
+    lr = 2 * (ll - ll0)
+    z = b / se
+    p = [math.erfc(abs(v) / math.sqrt(2)) for v in z]
+    terms = ["Home advantage (intercept)", "Points per game gap (home - away)", "xG difference per game gap (home - away)"]
+    table = pd.DataFrame({"term": terms, "coef": b, "se": se, "ci_low": b - 1.96 * se, "ci_high": b + 1.96 * se,
+                          "odds_ratio": np.exp(b), "p_value": p})
+    summary = {"games": int(len(y)), "home_win_prob_level": float(1 / (1 + math.exp(-b[0]))),
+               "lr_stat": float(lr), "lr_p": float(math.exp(-lr / 2)),  # chi-square with 2 df
+               "gap_correlation": float(np.corrcoef(gaps.T)[0, 1])}
+    return table, summary
