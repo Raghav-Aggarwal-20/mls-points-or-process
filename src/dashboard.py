@@ -50,6 +50,7 @@ def _load() -> dict:
         "hist": pd.read_csv(OUT / "spotlight_player_history.csv"),
         "keepers": pd.read_csv(OUT / "keepers_2026.csv"),
         "ptest": pd.read_csv(OUT / "playoff_test.csv"),
+        "games": pd.read_csv(OUT / "playoff_games.csv"),
         "venue": pd.read_csv(OUT / "playoff_by_venue.csv"),
         "after": pd.read_csv(OUT / "nashville_after_memo.csv"),
         "sofa": pd.read_csv(SOFASCORE) if SOFASCORE.exists() else None,
@@ -67,18 +68,6 @@ SHORT = {
     "Team opponent-shooting per game": "Team opponent shooting /game",
     "Team goalkeeping per game": "Team goalkeeping /game",
 }
-
-
-def _playoff_rows(d: dict) -> dict:
-    t = d["ptest"].set_index("predictor")
-    top = [("Home team", "Home team", "home"),
-           ("More regular-season points per game", "Team with more points per game", "points"),
-           ("Better regular-season xG difference per game", "Team with better xG difference", "xg")]
-    rows = [dict(label=lab, kind=kind, rate=t.loc[key, "win_rate"], lo=t.loc[key, "ci_low"],
-                 hi=t.loc[key, "ci_high"], n=int(t.loc[key, "games"])) for key, lab, kind in top]
-    rows += [dict(label=r.home_team.replace("Home team", "Home team,"), kind="venue", rate=r.home_win_rate,
-                  lo=r.ci_low, hi=r.ci_high, n=int(r.games)) for r in d["venue"].itertuples()]
-    return {c: [r[c] for r in rows] for c in rows[0]}
 
 
 def _after_table(d: dict) -> str:
@@ -109,8 +98,12 @@ def _payload(d: dict) -> dict:
             "shares": parts.share_of_gd.tolist() + [1.0],
         },
         "league": {c: team[c].tolist() for c in
-                   ["team", "is_nashville", "xgoal_difference_pg", "goal_difference_pg", "points", "xpoints",
-                    "goals_for", "xgoals_for", "goals_against", "xgoals_against"]},
+                   ["team", "team_name", "points", "xpoints", "goal_difference", "xgoal_difference", "finishing",
+                    "opp_shooting", "goalkeeping", "rank_points_minus_xpoints", "goals_for", "xgoals_for",
+                    "goals_against", "xgoals_against"]},
+        "games": {"season": d["games"].season_name.tolist(), "won": d["games"].home_won.tolist(),
+                  "hp": d["games"].home_ppg.tolist(), "ap": d["games"].away_ppg.tolist(),
+                  "hx": d["games"].home_xgd_pg.tolist(), "ax": d["games"].away_xgd_pg.tolist()},
         "persistence": {
             "metric": [SHORT.get(m, m) for m in d["rtab"].metric],
             "control": d["rtab"].metric.str.contains("control").tolist(),
@@ -122,7 +115,6 @@ def _payload(d: dict) -> dict:
                      "g_minus_xg", "prior_seasons", "prior_g_minus_xg"]},
         "history": {name: {c: g[c].tolist() for c in ["season_name", "goals", "xgoals", "g_minus_xg", "shots"]}
                     for name, g in d["hist"].groupby("player")},
-        "playoff": _playoff_rows(d),
         "scenarios": {"label": ["Evenly matched", "Home side +0.5 xG difference", "Away side +0.5 xG difference"],
                       "prob": [d["key"]["playoffs"]["model"][k] for k in
                                ("home_win_prob_level", "home_win_prob_xg_gap_0_5", "home_win_prob_xg_gap_minus_0_5")]},
@@ -342,6 +334,10 @@ border:1px solid var(--border);border-radius:999px;padding:1px 9px;margin-left:8
 .notes{color:var(--ink2);font-size:13.5px}
 .notes li{margin:0 0 6px}
 .takeaways{padding-left:18px;margin:4px 0 10px}
+
+.pick{font-size:13px;color:var(--ink2);display:inline-flex;gap:8px;align-items:center}
+.pick select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--ink)}
+.grid2.inner{gap:8px}.grid2.inner .chart{min-width:0}
 footer{margin-top:28px;color:var(--muted);font-size:13px;border-top:1px solid var(--grid);padding-top:14px}
 a{color:var(--blue)}
 @media (max-width:900px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.kpi:last-child{grid-column:span 2}}
@@ -353,7 +349,8 @@ const D = JSON.parse(document.getElementById('data').textContent);
 const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const CFG = {displayModeBar:false, responsive:true};
 const f1 = x => (x>=0?'+':'') + x.toFixed(1), f2 = x => (x>=0?'+':'') + x.toFixed(2);
-const state = {persist:'r', keep:'total'};
+const state = {persist:'r', keep:'total', team:'NSH', era:'all'};
+const ord = n => n+((n%100>=11&&n%100<=13)?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));
 
 function base(extra){
   const ink=css('--ink2'), grid=css('--grid'), axis=css('--axis');
@@ -381,31 +378,41 @@ function waterfall(){
 }
 
 function league(){
-  const L=D.league, n=L.team.length, idx=[...Array(n).keys()];
-  const nsh=idx.filter(i=>L.is_nashville[i]), oth=idx.filter(i=>!L.is_nashville[i]);
+  const L=D.league, idx=[...Array(L.team.length).keys()];
+  const sel=idx.filter(i=>L.team[i]===state.team), oth=idx.filter(i=>L.team[i]!==state.team);
   const pick=(ids,k)=>ids.map(i=>L[k][i]);
-  const cd=ids=>ids.map(i=>[L.team[i],L.points[i],L.xpoints[i].toFixed(1),L.goals_for[i],L.xgoals_for[i].toFixed(1),
-                             L.goals_against[i],L.xgoals_against[i].toFixed(1)]);
-  const ht='<b>%{customdata[0]}</b><br>GD/game %{y:+.2f} · xGD/game %{x:+.2f}<br>Points %{customdata[1]} · xPts %{customdata[2]}'+
-           '<br>GF %{customdata[3]} (xG %{customdata[4]}) · GA %{customdata[5]} (xGA %{customdata[6]})<extra></extra>';
-  const byX=oth.slice().sort((a,b)=>L.xgoal_difference_pg[b]-L.xgoal_difference_pg[a]);
-  const byY=oth.slice().sort((a,b)=>L.goal_difference_pg[b]-L.goal_difference_pg[a]);
-  const labelled=new Set([...byX.slice(0,2),...byX.slice(-1),...byY.slice(-1)]);
-  const all=L.xgoal_difference_pg.concat(L.goal_difference_pg), lo=Math.min(...all)-.15, hi=Math.max(...all)+.15;
+  const cd=ids=>ids.map(i=>[L.team_name[i],L.points[i],L.xpoints[i].toFixed(1),f1(L.points[i]-L.xpoints[i]),L.team[i]]);
+  const ht='<b>%{customdata[0]}</b><br>%{customdata[1]} points · %{customdata[2]} expected<br>%{customdata[3]} against expectation<br>Click to load<extra></extra>';
+  const all=L.points.concat(L.xpoints), lo=Math.min(...all)-4, hi=Math.max(...all)+4;
   Plotly.react('c-league',[
     {x:[lo,hi],y:[lo,hi],mode:'lines',line:{color:css('--axis'),width:1},hoverinfo:'skip'},
-    {x:pick(oth,'xgoal_difference_pg'),y:pick(oth,'goal_difference_pg'),mode:'markers+text',
-     text:oth.map(i=>labelled.has(i)?L.team[i]:''),
-     textposition:'top center',textfont:{size:11,color:css('--ink2')},
-     marker:{size:10,color:css('--context')},customdata:cd(oth),hovertemplate:ht},
-    {x:pick(nsh,'xgoal_difference_pg'),y:pick(nsh,'goal_difference_pg'),mode:'markers+text',text:['Nashville'],
-     textposition:'middle left',textfont:{size:12,color:css('--ink')},
-     marker:{size:15,color:css('--blue'),line:{color:css('--surface'),width:2}},customdata:cd(nsh),hovertemplate:ht}],
-    base({xaxis:Object.assign(base().xaxis,{title:{text:'Expected goal difference per game (xG)'},range:[lo,hi]}),
-          yaxis:Object.assign(base().yaxis,{title:{text:'Actual goal difference per game'},range:[lo,hi]}),
-          annotations:[{x:hi,y:hi,xanchor:'right',yanchor:'top',text:'actual = expected',showarrow:false,
-                        font:{size:10,color:css('--muted')}}]}),CFG);
+    {x:pick(oth,'xpoints'),y:pick(oth,'points'),mode:'markers',marker:{size:10,color:css('--context')},customdata:cd(oth),hovertemplate:ht},
+    {x:pick(sel,'xpoints'),y:pick(sel,'points'),mode:'markers+text',text:pick(sel,'team'),textposition:'middle left',
+     textfont:{size:12,color:css('--ink')},marker:{size:16,color:css('--blue'),line:{color:css('--surface'),width:2}},customdata:cd(sel),hovertemplate:ht}],
+    base({xaxis:Object.assign(base().xaxis,{title:{text:'Expected points'},range:[lo,hi]}),
+          yaxis:Object.assign(base().yaxis,{title:{text:'Points'},range:[lo,hi]}),
+          annotations:[{x:hi,y:hi,xanchor:'right',yanchor:'top',text:'points = expected',showarrow:false,font:{size:10,color:css('--muted')}}]}),CFG);
 }
+
+function teamPanel(){
+  const L=D.league, i=L.team.indexOf(state.team);
+  if(i<0) return;
+  const sel=document.getElementById('team-sel'); if(sel) sel.value=state.team;
+  const line=document.getElementById('team-line');
+  if(line) line.textContent=`${L.team_name[i]}: ${L.points[i]} points from ${L.xpoints[i].toFixed(1)} expected (${f1(L.points[i]-L.xpoints[i])}, ${ord(L.rank_points_minus_xpoints[i])} in MLS against expectation). Of a ${f1(L.goal_difference[i]).replace('.0','')} goal difference, ${f1(L.xgoal_difference[i])} came from chance quality and ${f1(L.finishing[i]+L.opp_shooting[i]+L.goalkeeping[i])} from conversion.`;
+  const labels=['xG difference','Finishing','Opponent shooting','Goalkeeping','Goal difference'];
+  const vals=[L.xgoal_difference[i],L.finishing[i],L.opp_shooting[i],L.goalkeeping[i],L.goal_difference[i]];
+  let run=0; const bases=[], ys=[];
+  vals.forEach((v,k)=>{ if(k===4){bases.push(0);ys.push(v);} else {bases.push(run);ys.push(v);run+=v;} });
+  const col=[css('--blue'),css('--orange'),css('--orange'),css('--orange'),css('--ink2')];
+  const ext=[0,...bases,...bases.map((b,k)=>b+ys[k])], lo=Math.min(...ext), hi=Math.max(...ext), pad=(hi-lo)*.15||1;
+  Plotly.react('c-team',[{type:'bar',x:labels,y:ys,base:bases,marker:{color:col},text:vals.map((v,k)=>k===4?f1(v).replace('.0',''):f1(v)),
+    textposition:'outside',textfont:{color:css('--ink'),size:12},cliponaxis:false,
+    hovertemplate:'<b>%{x}</b><br>%{text} goals<extra></extra>'}],
+    base({bargap:.3,yaxis:Object.assign(base().yaxis,{title:{text:'Goals'},range:[lo-(lo<0?pad:0),hi+pad]}),
+          xaxis:Object.assign(base().xaxis,{tickfont:{color:css('--ink2'),size:11}})}),CFG);
+}
+function setTeam(t){ state.team=t; league(); teamPanel(); }
 
 function persistence(){
   const el='c-persist';
@@ -476,16 +483,31 @@ function keepers(){
       yaxis:Object.assign(base().yaxis,{tickfont:{size:10.5,color:css('--ink2')}})}),CFG);
 }
 
+function eraRows(era){
+  const G=D.games, idx=[...Array(G.season.length).keys()].filter(i=>era==='all'||(era==='pre'?G.season[i]<=2022:G.season[i]>=2023));
+  const g=idx.map(i=>({won:G.won[i],hp:G.hp[i],ap:G.ap[i],hx:G.hx[i],ax:G.ax[i]}));
+  const wilson=(k,n)=>{ if(!n) return [0,0]; const z=1.96,p=k/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d; return [c-h,c+h]; };
+  const row=(label,kind,set,ok)=>{ const k=set.filter(ok).length,n=set.length,[lo,hi]=wilson(k,n); return {label,kind,n,k,rate:n?k/n:0,lo,hi}; };
+  return [
+    row('Home team','home',g,r=>r.won),
+    row('Team with more points per game','points',g.filter(r=>r.hp!==r.ap),r=>r.won===(r.hp>r.ap)),
+    row('Team with better xG difference','xg',g.filter(r=>r.hx!==r.ax),r=>r.won===(r.hx>r.ax)),
+    row('Home team, better on both','venue',g.filter(r=>r.hp>r.ap&&r.hx>r.ax),r=>r.won),
+    row('Home team, better on points only','venue',g.filter(r=>r.hp>r.ap&&r.hx<r.ax),r=>r.won),
+    row('Home team, better on xG only','venue',g.filter(r=>r.hp<r.ap&&r.hx>r.ax),r=>r.won),
+    row('Home team, worse on both','venue',g.filter(r=>r.hp<r.ap&&r.hx<r.ax),r=>r.won),
+  ];
+}
 function playoff(){
-  const P=D.playoff, n=P.label.length, y=P.label.slice().reverse();
-  const col=P.kind.map(k=>k==='points'?css('--orange'):k==='xg'?css('--blue'):css('--ink2')).reverse();
-  const r=P.rate.slice().reverse(), lo=P.lo.slice().reverse(), hi=P.hi.slice().reverse(), nn=P.n.slice().reverse();
-  Plotly.react('c-playoff',[{x:r,y:y,mode:'markers',marker:{size:12,color:col},
-    error_x:{type:'data',symmetric:false,array:hi.map((h,i)=>h-r[i]),arrayminus:lo.map((l,i)=>r[i]-l),
-             color:css('--ink2'),thickness:1.5,width:0},
-    customdata:y.map((_,i)=>[Math.round(lo[i]*100),Math.round(hi[i]*100),nn[i]]),
-    hovertemplate:'<b>%{y}</b><br>won %{x:.0%} of games (95% interval %{customdata[0]}–%{customdata[1]}%)<br>%{customdata[2]} games<extra></extra>'}],
-    base({xaxis:Object.assign(base().xaxis,{title:{text:'Share of playoff games won'},tickformat:'.0%',range:[.3,1]}),
+  const R=eraRows(state.era).slice().reverse(), pct=v=>Math.round(v*100)+'%';
+  const line=document.getElementById('era-line'), top=eraRows(state.era);
+  if(line) line.textContent=`In ${top[0].n} games, the home team won ${pct(top[0].rate)}, the team with more points ${pct(top[1].rate)} and the team with the better xG difference ${pct(top[2].rate)}.`;
+  const col=R.map(r=>r.kind==='points'?css('--orange'):r.kind==='xg'?css('--blue'):css('--ink2'));
+  Plotly.react('c-playoff',[{x:R.map(r=>r.rate),y:R.map(r=>r.label),mode:'markers',marker:{size:12,color:col},
+    error_x:{type:'data',symmetric:false,array:R.map(r=>r.hi-r.rate),arrayminus:R.map(r=>r.rate-r.lo),color:css('--ink2'),thickness:1.5,width:0},
+    customdata:R.map(r=>[Math.round(r.lo*100),Math.round(r.hi*100),r.n,r.k]),
+    hovertemplate:'<b>%{y}</b><br>won %{customdata[3]} of %{customdata[2]} (%{x:.0%})<br>95% interval %{customdata[0]}–%{customdata[1]}%<extra></extra>'}],
+    base({xaxis:Object.assign(base().xaxis,{title:{text:'Share of playoff games won'},tickformat:'.0%',range:[.2,1]}),
           yaxis:Object.assign(base().yaxis,{tickfont:{color:css('--ink2'),size:12}}),
           shapes:[{type:'line',x0:.5,x1:.5,yref:'paper',y0:0,y1:1,line:{color:css('--axis'),width:1}},
                   {type:'line',xref:'paper',x0:0,x1:1,y0:3.5,y1:3.5,line:{color:css('--grid'),width:1}}]}),CFG);
@@ -500,14 +522,18 @@ function scenarios(){
           yaxis:Object.assign(base().yaxis,{tickfont:{color:css('--ink2'),size:12}}),
           shapes:[{type:'line',x0:.5,x1:.5,yref:'paper',y0:0,y1:1,line:{color:css('--axis'),width:1}}]}),CFG);
 }
-function drawAll(){scenarios();waterfall();league();persistence();players();history();keepers();playoff();}
+function drawAll(){scenarios();waterfall();league();teamPanel();persistence();players();history();keepers();playoff();}
 document.querySelectorAll('.seg').forEach(seg=>seg.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
   seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
-  state[seg.dataset.key]=b.dataset.val; ({persist:persistence,keep:keepers})[seg.dataset.key]();
+  state[seg.dataset.key]=b.dataset.val; ({persist:persistence,keep:keepers,era:playoff})[seg.dataset.key]();
 }));
 window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',drawAll);
+(()=>{ const sel=document.getElementById('team-sel'), L=D.league;
+  [...L.team.keys()].sort((a,b)=>L.team_name[a].localeCompare(L.team_name[b])).forEach(i=>sel.add(new Option(L.team_name[i],L.team[i])));
+  sel.addEventListener('change',()=>setTeam(sel.value)); })();
 drawAll();
+document.getElementById('c-league').on('plotly_click',ev=>{ const p=ev.points&&ev.points[0]; if(p&&p.customdata) setTeam(p.customdata[4]); });
 """
 
 
@@ -540,15 +566,17 @@ def build() -> None:
 <p class="lede"><span style="color:var(--blue);font-weight:600">Blue</span> is chance quality (xG difference). <span style="color:var(--orange);font-weight:600">Orange</span> is conversion: what happened to those chances. Hover for detail.</p>
 <div id="c-waterfall" class="chart"></div></div>
 
-<div class="grid2">
 <div class="card"><h2>Does it repeat?</h2>
 <p class="lede">Correlation between one season and the next, MLS {d['rtab'].seasons.iloc[0].replace('-', '–')}, with 95% confidence intervals. Blue rows are controls that measure chance quality.</p>
 <div class="seg" data-key="persist" role="group" aria-label="Persistence view"><button data-val="r" aria-pressed="true">All metrics</button><button data-val="sens" aria-pressed="false">Sensitivity to filters</button></div>
 <div id="c-persist" class="chart"></div></div>
-<div class="card"><h2>League context</h2>
-<p class="lede">Every MLS team: actual vs expected goal difference per game. Teams above the line are outscoring their chances.</p>
-<div id="c-league" class="chart"></div></div>
-</div>
+
+<div class="card" id="explore"><h2>Explore any team</h2>
+<p class="lede">Every MLS team in 2026: points against expected points. Teams above the line took more points than their chances suggest. Pick a team or click a dot.</p>
+<label class="pick">Team <select id="team-sel" aria-label="Team"></select></label>
+<p class="lede" id="team-line" style="margin-top:10px"></p>
+<div class="grid2 inner"><div id="c-league" class="chart"></div><div id="c-team" class="chart"></div></div>
+<p class="muted">Right: the selected team's goal difference split into xG difference (blue) and conversion: finishing, opponent shooting and goalkeeping (orange).</p></div>
 
 <div class="grid2">
 <div class="card"><h2>Nashville scorers: goals vs xG</h2>
@@ -566,6 +594,8 @@ def build() -> None:
 
 <div class="card"><h2>Points or xG: who wins MLS playoff games?</h2>
 <p class="lede">Top: how often each team wins. Bottom: the home team's win rate, split by which regular-season measure it led on. MLS playoff games {k['playoffs']['seasons']} with a winner (shootouts count).</p>
+<div class="seg" data-key="era" role="group" aria-label="Playoff era"><button data-val="all" aria-pressed="true">All years</button><button data-val="pre" aria-pressed="false">2013–2022</button><button data-val="bo3" aria-pressed="false">Best-of-three era, 2023–2026</button></div>
+<p class="lede" id="era-line"></p>
 <div id="c-playoff" class="chart" style="height:400px"></div>
 <p class="muted">The team with more points usually hosts, so its edge is mostly home advantage. Games in the same series are not independent, so intervals are slightly too narrow.</p>
 <h2 style="margin-top:18px">What moves a home team's chances</h2>
