@@ -51,7 +51,7 @@ Creating chances repeats; converting them does not. The finishing result holds u
 <!-- sofascore:start -->
 ## Second opinion: Sofascore
 
-*Context from Sofascore's MLS 2026 pages, read manually on 2026-10-23 (`data/sofascore_manual.csv`). These figures do not enter any calculation.* *Sofascore figures cover 30 games; ASA figures cover 34, so side-by-side numbers are not like for like.*
+*Context from Sofascore's MLS 2026 pages, read manually on 2026-10-23 (`data/sofascore_manual.csv`). These figures do not enter any calculation.* *Sofascore figures cover 30 games; ASA figures cover 34 regular-season games, so side-by-side numbers are not like for like.*
 
 - **Two models agree on Schwake.** ASA has him at +13.8 goals prevented; Sofascore at +8.96. Different models, same verdict: elite shot-stopping this season.
 - **Penalties.** He saved 2 of 4. ASA values a penalty at 0.78 xG (3.91 xG on the 5 penalties Nashville faced), so 2 saves from 4 is worth about +1.1 goals against an average keeper (8% of his +13.8 ASA total). Penalty saves are the least repeatable part of a keeper's record: a handful of kicks, mostly decided by a guess.

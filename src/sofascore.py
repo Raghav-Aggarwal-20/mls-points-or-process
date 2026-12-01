@@ -35,10 +35,11 @@ def _stale_note(s, t: dict) -> str:
     """Flag when the hand-entered Sofascore figures cover fewer games than the ASA data."""
     sofa_games = s("Nashville SC", "matches")
     asa_games = float(t["team_xg_2026"].set_index("team_id").loc[NSH, "count_games"])
-    if sofa_games >= asa_games:
+    if sofa_games == asa_games:
         return ""
-    return (f" *Sofascore figures cover {sofa_games:.0f} games; ASA figures cover {asa_games:.0f}, "
-            "so side-by-side numbers are not like for like.*")
+    extra = " (Sofascore's count includes playoff games)" if sofa_games > asa_games else ""
+    return (f" *Sofascore figures cover {sofa_games:.0f} games{extra}; ASA figures cover {asa_games:.0f} "
+            "regular-season games, so side-by-side numbers are not like for like.*")
 
 
 def section(t: dict, keepers: pd.DataFrame) -> str:

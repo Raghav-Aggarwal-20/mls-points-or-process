@@ -225,7 +225,9 @@ def _playoff_takeaways(d: dict) -> str:
 
 def _sofa_games_note(v, k: dict) -> str:
     g = float(v["Nashville SC", "matches"])
-    return f", after {g:.0f} games (ASA figures cover {k['games']})" if g < k["games"] else ""
+    if g == k["games"]:
+        return ""
+    return f", covering {g:.0f} games{' including playoffs' if g > k['games'] else ''} (ASA: {k['games']} regular-season games)"
 
 
 def _sofascore(d: dict) -> str:
