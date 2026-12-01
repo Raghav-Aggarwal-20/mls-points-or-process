@@ -157,7 +157,7 @@ def _summary(k: dict, checks: list[str], rtab: pd.DataFrame, proj: pd.DataFrame)
     if SOFASCORE.exists():
         lines.append(pd.read_csv(SOFASCORE).to_markdown(index=False))
     else:
-        lines.append(f"_{SOFASCORE.name} not found: copy data/sofascore_manual.template.csv and fill it in._")
+        lines.append(f"_{SOFASCORE.name} not found: Sofascore context omitted._")
     return "\n".join(lines) + "\n"
 
 

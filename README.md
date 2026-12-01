@@ -8,7 +8,7 @@
 - **The series.** Nashville out-created FC Cincinnati 3.3 to 1.2 in xG across two games and lost both 0-1.
 
 **Interactive dashboard:** [raghav-aggarwal-20.github.io/mls-points-or-process](https://raghav-aggarwal-20.github.io/mls-points-or-process/) (opens for anyone)  
-**League explorer (Claude sign-in required):** [Points or Process on Claude](https://claude.ai/artifact/7x88hmr3qTw66yR1JtUiZP), with a team picker for all 30 clubs, a clickable league scatter and a playoff-era switch, and every figure traced to its source file
+**Also on Claude (sign-in required):** [the same explorer](https://claude.ai/artifact/7x88hmr3qTw66yR1JtUiZP), where every figure links to the file it came from
 
 *Full 2026 regular season (34 games) and playoff games through 2026-11-28. Source: American Soccer Analysis.*
 
@@ -94,7 +94,7 @@ Home teams win about seven in ten whichever measure they lead on. That table onl
 
 **What moves a home team's chances.** Two evenly matched teams: the home side wins 70%. Give the home side an edge of 0.5 xG difference per game and it wins 80%; give that edge to the away side and the home win chance falls to 57%. The same edge in points per game has no reliable effect once xG is known (p = 0.38, against 0.003 for xG). An edge of 0.5 is large but realistic: the typical gap between two playoff teams is about 0.3.
 
-The signal comes mainly from the best-of-three era: for 2023-2026 the two gaps add to venue with p = 0.009, for 2013-2022 with p = 0.20.
+The signal comes mainly from the best-of-three era: for 2023-2026 the two gaps add to venue with p = 0.009, for 2013-2022 with p = 0.20. Why the earlier era shows less is not settled here; the smaller sample is one reason.
 
 <details>
 <summary>Model details</summary>
@@ -135,7 +135,8 @@ Shot goals only, so Cincinnati's Game 1 winner, a 6th-minute Nashville own goal,
 
 ## Caveats
 
-- **Correlated games.** Games in the same playoff series are not independent, so the playoff intervals are slightly too narrow.
+- **Correlated games.** Games in the same playoff series are not independent, so the playoff intervals and p-values are somewhat optimistic.
+- **Venue includes seeding.** The home team is usually the higher seed, so the home-advantage term also absorbs anything about being the higher seed that the two gaps miss.
 - **Small sample.** The "better on xG only" group has 23 games, and the 2013-2022 model alone is not significant.
 - **Blocked shots.** Opponent shooting includes blocked shots, so part of the +8.2 may be Nashville defending rather than opponent error.
 - **Roster turnover.** Year-to-year r includes roster turnover and may understate persistence for a settled squad.
