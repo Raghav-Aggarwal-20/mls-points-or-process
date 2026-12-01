@@ -7,7 +7,8 @@
 - **The playoffs.** In 246 MLS playoff games since 2013, the home team won 70%. The team with more regular-season points won 60% and the team with the better xG difference 54%, but the points edge is mostly venue, because the better-placed team hosts. A logistic model with venue and both gaps shows the order that matters: venue first, then xG. A home xG-difference edge of 0.5 per game lifts the home win rate from 70% to 80% (p = 0.003); once xG is in the model, the points gap adds nothing (p = 0.38).
 - **The series.** Nashville out-created FC Cincinnati 3.3 to 1.2 in xG across two games and lost both 0-1.
 
-**Interactive dashboard:** [raghav-aggarwal-20.github.io/mls-points-or-process](https://raghav-aggarwal-20.github.io/mls-points-or-process/)
+**Interactive dashboard:** [raghav-aggarwal-20.github.io/mls-points-or-process](https://raghav-aggarwal-20.github.io/mls-points-or-process/) (opens for anyone)  
+**League explorer (Claude sign-in required):** [Points or Process on Claude](https://claude.ai/artifact/7x88hmr3qTw66yR1JtUiZP), with a team picker for all 30 clubs, a clickable league scatter and a playoff-era switch, and every figure traced to its source file
 
 *Full 2026 regular season (34 games) and playoff games through 2026-11-28. Source: American Soccer Analysis.*
 
