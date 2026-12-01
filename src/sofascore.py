@@ -50,18 +50,12 @@ def section(t: dict, keepers: pd.DataFrame) -> str:
     captured = df.captured.max()
 
     sch = keepers[keepers.keeper == "Brian Schwake"].iloc[0]
-    pens = t["team_xg_2026_pens"].set_index("team_id").loc[NSH]
-    pen_xg_each = pens.xgoals_against / pens.shots_against
-    faced, saved = s("Brian Schwake", "penalties_faced"), s("Brian Schwake", "penalties_saved")
-    pen_value = pen_xg_each * faced - (faced - saved)
-
     sur_g, sur_xg, sur_xgot = s("Sam Surridge", "goals"), s("Sam Surridge", "xg"), s("Sam Surridge", "xgot")
     muk_g, muk_xg, muk_xgot = s("Hany Mukhtar", "goals"), s("Hany Mukhtar", "xg"), s("Hany Mukhtar", "xgot")
     starts = s("Brian Schwake", "matches_started")
     per_start = (f", exactly 90 x his {_n(starts)} starts"
                  if s("Brian Schwake", "minutes") == 90 * starts else "")
-    run_outs = df[(df.entity == "Brian Schwake") & (df.metric == "successful_run_outs")].iloc[0]
-    run_outs_of = re.search(r"of (\d+)", run_outs.unit)
+    saved_in, let_in = s("Brian Schwake", "saves_inside_box"), s("Brian Schwake", "conceded_inside_box")
 
     lines = [
         START,
@@ -70,40 +64,39 @@ def section(t: dict, keepers: pd.DataFrame) -> str:
         f"*Context from Sofascore's MLS 2026 pages, read manually on {captured} (`data/{CSV.name}`). "
         "These figures do not enter any calculation.*" + _stale_note(s, t),
         "",
-        f"- **Two models agree on Schwake.** ASA has him at +{sch.goals_prevented:.1f} goals prevented; "
-        f"Sofascore at +{_n(s('Brian Schwake', 'goals_prevented'))}. Different models, same verdict: elite "
-        "shot-stopping this season.",
-        f"- **Penalties.** He saved {_n(saved)} of {_n(faced)}. ASA values a penalty at {pen_xg_each:.2f} xG "
-        f"({pens.xgoals_against:.2f} xG on the {pens.shots_against:.0f} penalties Nashville faced), so "
-        f"{_n(saved)} saves from {_n(faced)} is worth about +{pen_value:.1f} goals against an average keeper "
-        f"({pen_value / sch.goals_prevented:.0%} of his +{sch.goals_prevented:.1f} ASA total). Penalty saves are the least repeatable part of a keeper's record: a handful of kicks, mostly decided "
-        "by a guess.",
+        f"- **Two models agree on Schwake.** ASA has him at +{sch.goals_prevented:.1f} goals prevented over the "
+        f"regular season; Sofascore at +{_n(s('Brian Schwake', 'goals_prevented'))} over "
+        f"{_n(s('Brian Schwake', 'matches_played'))} matches including the playoffs. Different models, same "
+        f"verdict. Sofascore's average rating has him at {_n(s('Brian Schwake', 'avg_sofascore_rating'))}, "
+        f"ahead of Mukhtar ({_n(s('Hany Mukhtar', 'avg_sofascore_rating'))}) and Surridge "
+        f"({_n(s('Sam Surridge', 'avg_sofascore_rating'))}).",
+        f"- **Where he stops shots.** He saved {_n(saved_in)} shots from inside the box and conceded "
+        f"{_n(let_in)} there ({saved_in / (saved_in + let_in):.0%} saved), and saved "
+        f"{_n(s('Brian Schwake', 'saves_outside_box'))} from outside it.",
+        f"- **Penalties.** Opponents scored {_n(s('Nashville SC', 'penalty_goals_conceded'))} of the "
+        f"{_n(s('Nashville SC', 'penalties_committed'))} penalties Nashville gave away. Penalty saves and misses "
+        "are the least repeatable part of a keeper's record: a handful of kicks, mostly decided by a guess.",
         f"- **Errors.** Nashville made {_n(s('Nashville SC', 'errors_leading_to_shot'))} errors that led to a "
-        f"shot and {_n(s('Nashville SC', 'errors_leading_to_goal'))} that led to a goal. That many errors "
-        "without a goal conceded is not something to plan on repeating.",
+        f"shot and {_n(s('Nashville SC', 'errors_leading_to_goal'))} that led to a goal. Conceding that rarely "
+        "from errors is not something to plan on repeating.",
         f"- **Surridge: {_n(sur_g)} goals vs {_n(sur_xgot)} xGOT.** xGOT (expected goals on target) adds "
-        f"shot placement to xG. His {_n(sur_xg)} xG becomes {_n(sur_xgot)} once placement is counted, "
-        f"leaving only {sur_g - sur_xgot:+.1f} unexplained. His goals come from where he puts the ball, not "
-        "from keeper mistakes.",
+        f"shot placement to xG. His {_n(sur_xg)} xG becomes {_n(sur_xgot)} once placement is counted, so "
+        f"placement explains all of his finishing ({sur_g - sur_xgot:+.1f} beyond it). His goals come from "
+        "where he puts the ball, not from keeper mistakes.",
         f"- **Mukhtar: {_n(muk_g)} goals vs {_n(muk_xgot)} xGOT,** about {muk_g - muk_xgot:+.1f} beyond "
         f"placement (his placement adds only {muk_xgot - muk_xg:+.1f} to {_n(muk_xg)} xG). Goals above xGOT "
         "are shots keepers should have saved, the part most likely to even out.",
-        f"- **Schwake beyond shot-stopping:** {_n(s('Brian Schwake', 'high_claims'))} high claims, "
-        f"{_n(s('Brian Schwake', 'crosses_not_claimed'))} crosses not claimed, "
-        f"{_n(s('Brian Schwake', 'successful_run_outs'))}/{run_outs_of.group(1) if run_outs_of else '?'} "
-        "successful run-outs. That is value goals prevented doesn't capture: it only measures shots on "
-        "target, not the shots that never happen because he took the cross.",
         f"- **Woodwork.** Nashville hit the post or bar {_n(s('Nashville SC', 'hit_woodwork'))} times. xG "
         "already counts those chances, and they went in the books as misses, so the finishing term "
         "(goals minus xG) already reflects them.",
         "",
-        "Where the two sources differ, it is definitional:",
+        "Where the two sources differ, it is mostly scope:",
         "",
-        f"- **Goals conceded:** Sofascore has Schwake on {_n(s('Brian Schwake', 'goals_conceded'))}; ASA on "
-        f"{sch.goals_conceded:.0f}. Sofascore matches the scoreboard, which includes the one own goal; ASA's xG "
-        "tables count shot goals only.",
+        f"- **Goals conceded:** Sofascore has Schwake on {_n(s('Brian Schwake', 'goals_conceded'))}, over "
+        f"{_n(s('Brian Schwake', 'matches_played'))} matches including the playoffs and counting own goals; "
+        f"ASA has {sch.goals_conceded:.0f} shot goals over the regular season.",
         f"- **Minutes:** Sofascore {_n(s('Brian Schwake', 'minutes'))}{per_start}; "
-        f"ASA {sch.minutes_played:.0f}, which includes stoppage time.",
+        f"ASA {sch.minutes_played:.0f} for the regular season, including stoppage time.",
         END,
     ]
     return "\n".join(lines)

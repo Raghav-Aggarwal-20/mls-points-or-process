@@ -51,20 +51,20 @@ Creating chances repeats; converting them does not. The finishing result holds u
 <!-- sofascore:start -->
 ## Second opinion: Sofascore
 
-*Context from Sofascore's MLS 2026 pages, read manually on 2026-10-23 (`data/sofascore_manual.csv`). These figures do not enter any calculation.* *Sofascore figures cover 30 games; ASA figures cover 34 regular-season games, so side-by-side numbers are not like for like.*
+*Context from Sofascore's MLS 2026 pages, read manually on 2026-11-30 (`data/sofascore_manual.csv`). These figures do not enter any calculation.* *Sofascore figures cover 36 games (Sofascore's count includes playoff games); ASA figures cover 34 regular-season games, so side-by-side numbers are not like for like.*
 
-- **Two models agree on Schwake.** ASA has him at +13.8 goals prevented; Sofascore at +8.96. Different models, same verdict: elite shot-stopping this season.
-- **Penalties.** He saved 2 of 4. ASA values a penalty at 0.78 xG (3.91 xG on the 5 penalties Nashville faced), so 2 saves from 4 is worth about +1.1 goals against an average keeper (8% of his +13.8 ASA total). Penalty saves are the least repeatable part of a keeper's record: a handful of kicks, mostly decided by a guess.
-- **Errors.** Nashville made 20 errors that led to a shot and 0 that led to a goal. That many errors without a goal conceded is not something to plan on repeating.
-- **Surridge: 17 goals vs 16.79 xGOT.** xGOT (expected goals on target) adds shot placement to xG. His 13.76 xG becomes 16.79 once placement is counted, leaving only +0.2 unexplained. His goals come from where he puts the ball, not from keeper mistakes.
-- **Mukhtar: 16 goals vs 13.78 xGOT,** about +2.2 beyond placement (his placement adds only +0.8 to 12.98 xG). Goals above xGOT are shots keepers should have saved, the part most likely to even out.
-- **Schwake beyond shot-stopping:** 20 high claims, 0 crosses not claimed, 11/11 successful run-outs. That is value goals prevented doesn't capture: it only measures shots on target, not the shots that never happen because he took the cross.
-- **Woodwork.** Nashville hit the post or bar 12 times. xG already counts those chances, and they went in the books as misses, so the finishing term (goals minus xG) already reflects them.
+- **Two models agree on Schwake.** ASA has him at +13.8 goals prevented over the regular season; Sofascore at +11.55 over 35 matches including the playoffs. Different models, same verdict. Sofascore's average rating has him at 7.43, ahead of Mukhtar (7.26) and Surridge (7.05).
+- **Where he stops shots.** He saved 65 shots from inside the box and conceded 22 there (75% saved), and saved 28 from outside it.
+- **Penalties.** Opponents scored 2 of the 5 penalties Nashville gave away. Penalty saves and misses are the least repeatable part of a keeper's record: a handful of kicks, mostly decided by a guess.
+- **Errors.** Nashville made 21 errors that led to a shot and 1 that led to a goal. Conceding that rarely from errors is not something to plan on repeating.
+- **Surridge: 21 goals vs 22.06 xGOT.** xGOT (expected goals on target) adds shot placement to xG. His 18.10 xG becomes 22.06 once placement is counted, so placement explains all of his finishing (-1.1 beyond it). His goals come from where he puts the ball, not from keeper mistakes.
+- **Mukhtar: 17 goals vs 15.58 xGOT,** about +1.4 beyond placement (his placement adds only +0.2 to 15.36 xG). Goals above xGOT are shots keepers should have saved, the part most likely to even out.
+- **Woodwork.** Nashville hit the post or bar 18 times. xG already counts those chances, and they went in the books as misses, so the finishing term (goals minus xG) already reflects them.
 
-Where the two sources differ, it is definitional:
+Where the two sources differ, it is mostly scope:
 
-- **Goals conceded:** Sofascore has Schwake on 23; ASA on 24. Sofascore matches the scoreboard, which includes the one own goal; ASA's xG tables count shot goals only.
-- **Minutes:** Sofascore 2610, exactly 90 x his 29 starts; ASA 3339, which includes stoppage time.
+- **Goals conceded:** Sofascore has Schwake on 27, over 35 matches including the playoffs and counting own goals; ASA has 24 shot goals over the regular season.
+- **Minutes:** Sofascore 3150, exactly 90 x his 35 starts; ASA 3339 for the regular season, including stoppage time.
 <!-- sofascore:end -->
 
 ## Part 2: points or xG in the playoffs?

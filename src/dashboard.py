@@ -251,14 +251,13 @@ def _sofascore(d: dict) -> str:
         ("Nashville xG per game", f"{n.xgoals_for_pg:.2f}", f(v["Nashville SC", "xg_per_game"])),
         ("Schwake goals conceded", f"{sch['goals_conceded']}", f(v["Brian Schwake", "goals_conceded"])),
     ]
-    unit = s[(s.entity == "Brian Schwake") & (s.metric == "successful_run_outs")].unit.iloc[0]
-    m = re.search(r"of (\d+)", str(unit))
-    runouts_of = f"/{m.group(1)}" if m else ""
     extra = [
-        ("Penalties saved", f"{f(v['Brian Schwake', 'penalties_saved'])} of {f(v['Brian Schwake', 'penalties_faced'])}"),
-        ("High claims / crosses not claimed",
-         f"{f(v['Brian Schwake', 'high_claims'])} / {f(v['Brian Schwake', 'crosses_not_claimed'])}"),
-        ("Successful run-outs", f"{f(v['Brian Schwake', 'successful_run_outs'])}{runouts_of}"),
+        ("Average rating: Schwake / Mukhtar / Surridge",
+         f"{f(v['Brian Schwake', 'avg_sofascore_rating'])} / {f(v['Hany Mukhtar', 'avg_sofascore_rating'])} / "
+         f"{f(v['Sam Surridge', 'avg_sofascore_rating'])}"),
+        ("Schwake saves / save rate", f"{f(v['Brian Schwake', 'saves'])} / {f(v['Brian Schwake', 'save_pct'])}%"),
+        ("Penalties conceded / given away",
+         f"{f(v['Nashville SC', 'penalty_goals_conceded'])} / {f(v['Nashville SC', 'penalties_committed'])}"),
         ("Errors leading to shot / goal",
          f"{f(v['Nashville SC', 'errors_leading_to_shot'])} / {f(v['Nashville SC', 'errors_leading_to_goal'])}"),
         ("Woodwork hit", f(v["Nashville SC", "hit_woodwork"])),
@@ -270,17 +269,17 @@ def _sofascore(d: dict) -> str:
     muk_g, muk_xgot = v["Hany Mukhtar", "goals"], v["Hany Mukhtar", "xgot"]
     takeaways = [
         f"<b>Errors:</b> {f(v['Nashville SC', 'errors_leading_to_shot'])} Nashville errors led to shots and "
-        f"{f(v['Nashville SC', 'errors_leading_to_goal'])} to goals. That run is unlikely to last.",
-        f"<b>Penalties:</b> Schwake saved {f(v['Brian Schwake', 'penalties_saved'])} of the "
-        f"{f(v['Brian Schwake', 'penalties_faced'])} penalties he faced, the least repeatable part of his record.",
+        f"{f(v['Nashville SC', 'errors_leading_to_goal'])} to a goal. That rate is unlikely to last.",
+        f"<b>Penalties:</b> opponents scored {f(v['Nashville SC', 'penalty_goals_conceded'])} of the "
+        f"{f(v['Nashville SC', 'penalties_committed'])} penalties Nashville gave away, the least repeatable part of a "
+        "keeper's record.",
         f"<b>Surridge:</b> {f(sur_g)} goals against {f(sur_xgot)} xGOT. His goals come from shot placement, "
         "not keeper mistakes.",
         f"<b>Mukhtar:</b> {f(muk_g)} goals against {f(muk_xgot)} xGOT, about {muk_g - muk_xgot:+.1f} above "
         "what his placement explains, the part most likely to even out.",
-        f"<b>Schwake off the line:</b> {f(v['Brian Schwake', 'high_claims'])} high claims, "
-        f"{f(v['Brian Schwake', 'crosses_not_claimed'])} crosses not claimed and "
-        f"{f(v['Brian Schwake', 'successful_run_outs'])}{runouts_of} run-outs. Goals prevented does not "
-        "measure this value.",
+        f"<b>Schwake:</b> saved {f(v['Brian Schwake', 'saves_inside_box'])} shots from inside the box and conceded "
+        f"{f(v['Brian Schwake', 'conceded_inside_box'])} there, and his {f(v['Brian Schwake', 'avg_sofascore_rating'])} "
+        "average rating is above both strikers'.",
     ]
     tk = "".join(f"<li>{t}</li>" for t in takeaways)
     return (f"<table class='cmp'><thead><tr><th></th><th>ASA</th><th>Sofascore</th></tr></thead>"
@@ -288,8 +287,8 @@ def _sofascore(d: dict) -> str:
             f"<div class='minis'>{ext}</div>"
             f"<p class='muted'>Hand-entered from Sofascore on {html.escape(str(s.captured.max()))}"
             f"{_sofa_games_note(v, k)}. Context only: "
-            "none of these figures enters any calculation. Goals conceded differ because Sofascore counts the "
-            "own goal and ASA's xG tables count shot goals only.</p>")
+            "none of these figures enters any calculation. Goals conceded differ because Sofascore includes the "
+            "playoffs and own goals, while ASA counts regular-season shot goals.</p>")
 
 
 # ------------------------------------------------------------------ page
