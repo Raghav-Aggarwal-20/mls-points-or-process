@@ -87,7 +87,16 @@ Points look like the better guide until venue is held fixed. Higher seeds host, 
 | Better on xG only | 23 | 78% |
 | Worse on both | 37 | 65% |
 
-Home teams win about seven in ten whichever measure they lead on. The table only uses the direction of each gap, so a logistic model uses their size, with venue as the intercept:
+Home teams win about seven in ten whichever measure they lead on. That table only uses which team was ahead, so a logistic model uses how far ahead, with venue built in:
+
+![Playoff scenarios](output/05_playoff_scenarios.png)
+
+**What moves a home team's chances.** Two evenly matched teams: the home side wins 70%. Give the home side an edge of 0.5 xG difference per game and it wins 80%; give that edge to the away side and the home win chance falls to 57%. The same edge in points per game has no reliable effect once xG is known (p = 0.38, against 0.003 for xG). An edge of 0.5 is large but realistic: the typical gap between two playoff teams is about 0.3.
+
+The signal comes mainly from the best-of-three era: for 2023-2026 the two gaps add to venue with p = 0.009, for 2013-2022 with p = 0.20.
+
+<details>
+<summary>Model details</summary>
 
 | P(home team wins), 246 games | Coefficient (log-odds) | 95% CI | p |
 |---|---|---|---|
@@ -95,7 +104,8 @@ Home teams win about seven in ten whichever measure they lead on. The table only
 | Points per game gap | -0.46 | -1.47 to 0.56 | 0.38 |
 | xG difference per game gap | 1.13 (odds x3.1 per 1.0) | 0.39 to 1.88 | 0.003 |
 
-Together the two gaps add to venue alone (likelihood-ratio p = 0.008). A home edge of 0.5 xG difference per game takes the home win rate from 70% to 80%; the same edge in points per game does nothing once xG is known (65%, inside the noise). The signal comes mainly from the best-of-three era: for 2023-2026 the gaps add to venue with p = 0.009, for 2013-2022 with p = 0.20. The two gaps correlate at 0.38.
+Together the two gaps add to venue alone (likelihood-ratio p = 0.008). The two gaps correlate at 0.38.
+</details>
 
 ## Part 3: what happened next
 

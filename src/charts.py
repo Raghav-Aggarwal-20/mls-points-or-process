@@ -160,3 +160,26 @@ def playoff_predictors(test: pd.DataFrame, venue: pd.DataFrame, path: Path):
            "2020 MLS is Back excluded. Games in the same series are not independent.")
     fig.savefig(path)
     plt.close(fig)
+
+
+def playoff_scenarios(probs: dict, points_p: float, path: Path):
+    """Home win chance from the logistic model in three plain scenarios."""
+    labels, vals = list(probs), list(probs.values())
+    colors = [INK2] + [BLUE] * (len(vals) - 1)
+    fig, ax = plt.subplots(figsize=(8.5, 4.4))
+    y = np.arange(len(vals))[::-1]
+    ax.barh(y, vals, height=0.5, color=colors, zorder=3)
+    for yi, v in zip(y, vals):
+        ax.text(v + 0.012, yi, f"{v:.0%}", va="center", fontsize=11, fontweight="bold", color=INK)
+    ax.axvline(0.5, color=AXIS, lw=1, zorder=2)
+    ax.set_yticks(y, labels)
+    ax.tick_params(axis="y", colors=INK2, length=0)
+    ax.set_xlim(0, 1)
+    ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
+    ax.set_xlabel("Chance the home team wins")
+    ax.grid(axis="y", visible=False)
+    _title(fig, "In MLS playoff games, an xG edge moves the odds; a points edge does not",
+           f"Logistic model of 246 playoff games since 2013. A points edge of the same size has no reliable effect (p = {points_p:.2f}).",
+           "Source: American Soccer Analysis. Model: home win ~ venue + points-per-game gap + xG-difference-per-game gap.")
+    fig.savefig(path)
+    plt.close(fig)

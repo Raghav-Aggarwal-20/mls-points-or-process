@@ -79,6 +79,10 @@ def main(refresh: bool = False):
     charts.persistence_panels(pairs, rtab, marks, OUT / "02_does_it_repeat.png")
     charts.league_context(team, OUT / "03_league_context.png", as_of)
     charts.playoff_predictors(ptest, venue, OUT / "04_playoff_predictors.png")
+    charts.playoff_scenarios({"Evenly matched": _p_home(model.coef, 0, 0),
+                              "Home side +0.5 xG difference per game": _p_home(model.coef, 0, 0.5),
+                              "Away side +0.5 xG difference per game": _p_home(model.coef, 0, -0.5)},
+                             float(model.p_value[1]), OUT / "05_playoff_scenarios.png")
 
     key = _key_numbers(n, parts, rtab, proj, sp, sk, as_of)
     pt = ptest.set_index("predictor")
@@ -93,6 +97,7 @@ def main(refresh: bool = False):
         "model": {**{k: round(v, 4) for k, v in model_fit.items()},
                   "xg_coef_p": round(float(model.p_value[2]), 4), "points_coef_p": round(float(model.p_value[1]), 4),
                   "home_win_prob_xg_gap_0_5": round(_p_home(model.coef, 0, 0.5), 4),
+                  "home_win_prob_xg_gap_minus_0_5": round(_p_home(model.coef, 0, -0.5), 4),
                   "home_win_prob_points_gap_0_5": round(_p_home(model.coef, 0.5, 0), 4),
                   "by_era": {e: {k: round(v, 4) for k, v in f.items()} for e, f in era_fit.items()}},
         "after_memo": {stage: {k: float(v) for k, v in row.items()} for stage, row in by_stage.iterrows()},

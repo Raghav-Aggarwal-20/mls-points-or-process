@@ -123,6 +123,9 @@ def _payload(d: dict) -> dict:
         "history": {name: {c: g[c].tolist() for c in ["season_name", "goals", "xgoals", "g_minus_xg", "shots"]}
                     for name, g in d["hist"].groupby("player")},
         "playoff": _playoff_rows(d),
+        "scenarios": {"label": ["Evenly matched", "Home side +0.5 xG difference", "Away side +0.5 xG difference"],
+                      "prob": [d["key"]["playoffs"]["model"][k] for k in
+                               ("home_win_prob_level", "home_win_prob_xg_gap_0_5", "home_win_prob_xg_gap_minus_0_5")]},
         "keepers": {c: k[c].tolist() for c in
                     ["keeper", "team", "is_nashville", "minutes_played", "shots_faced", "goals_conceded",
                      "xgoals_gk_faced", "goals_prevented", "gp_p90"]},
@@ -487,7 +490,17 @@ function playoff(){
           shapes:[{type:'line',x0:.5,x1:.5,yref:'paper',y0:0,y1:1,line:{color:css('--axis'),width:1}},
                   {type:'line',xref:'paper',x0:0,x1:1,y0:3.5,y1:3.5,line:{color:css('--grid'),width:1}}]}),CFG);
 }
-function drawAll(){waterfall();league();persistence();players();history();keepers();playoff();}
+function scenarios(){
+  const S=D.scenarios, y=S.label.slice().reverse(), x=S.prob.slice().reverse();
+  const col=y.map(l=>l.startsWith('Evenly')?css('--ink2'):css('--blue'));
+  Plotly.react('c-scen',[{type:'bar',orientation:'h',x:x,y:y,marker:{color:col},text:x.map(v=>Math.round(v*100)+'%'),
+    textposition:'outside',textfont:{color:css('--ink'),size:13},cliponaxis:false,
+    hovertemplate:'<b>%{y}</b><br>home team wins %{x:.0%}<extra></extra>'}],
+    base({height:230,bargap:.4,xaxis:Object.assign(base().xaxis,{range:[0,1.08],tickformat:'.0%',title:{text:'Chance the home team wins'}}),
+          yaxis:Object.assign(base().yaxis,{tickfont:{color:css('--ink2'),size:12}}),
+          shapes:[{type:'line',x0:.5,x1:.5,yref:'paper',y0:0,y1:1,line:{color:css('--axis'),width:1}}]}),CFG);
+}
+function drawAll(){scenarios();waterfall();league();persistence();players();history();keepers();playoff();}
 document.querySelectorAll('.seg').forEach(seg=>seg.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b) return;
   seg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
@@ -554,7 +567,11 @@ def build() -> None:
 <div class="card"><h2>Points or xG: who wins MLS playoff games?</h2>
 <p class="lede">Top: how often each team wins. Bottom: the home team's win rate, split by which regular-season measure it led on. MLS playoff games {k['playoffs']['seasons']} with a winner (shootouts count).</p>
 <div id="c-playoff" class="chart" style="height:400px"></div>
-<p class="muted">The team with more points usually hosts, so its edge is mostly home advantage. Games in the same series are not independent, so intervals are slightly too narrow.</p></div>
+<p class="muted">The team with more points usually hosts, so its edge is mostly home advantage. Games in the same series are not independent, so intervals are slightly too narrow.</p>
+<h2 style="margin-top:18px">What moves a home team's chances</h2>
+<p class="lede">Two evenly matched teams: the home side wins <b>{_pct(k['playoffs']['model']['home_win_prob_level'])}</b>. Give the home side an edge of 0.5 xG difference per game and it wins <b>{_pct(k['playoffs']['model']['home_win_prob_xg_gap_0_5'])}</b>; give that edge to the away side and the home win chance falls to <b>{_pct(k['playoffs']['model']['home_win_prob_xg_gap_minus_0_5'])}</b>. The same edge in points per game has no reliable effect once xG is known (p = {k['playoffs']['model']['points_coef_p']:.2f}, against {k['playoffs']['model']['xg_coef_p']:.3f} for xG).</p>
+<div id="c-scen" class="chart" style="height:230px"></div>
+<p class="muted">Logistic model of {k['playoffs']['games']} playoff games: home win ~ venue + points-per-game gap + xG-difference-per-game gap. An edge of 0.5 per game is large but realistic; the typical gap is about 0.3.</p></div>
 
 <div class="grid2">
 <div class="card"><h2>What the regular season implied</h2>

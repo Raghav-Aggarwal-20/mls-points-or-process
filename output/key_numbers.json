@@ -69,6 +69,7 @@
       "xg_coef_p": 0.0027,
       "points_coef_p": 0.3799,
       "home_win_prob_xg_gap_0_5": 0.8026,
+      "home_win_prob_xg_gap_minus_0_5": 0.5668,
       "home_win_prob_points_gap_0_5": 0.6475,
       "by_era": {
         "2013-2022": {
